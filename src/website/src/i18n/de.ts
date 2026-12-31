@@ -6,7 +6,7 @@ export const de = {
     name: "Deutschland in Zahlen",
     namenTeile: ["Deutschland", "in Zahlen"],
     beschreibung:
-      "Daten aus Statistiken und Studien zu Deutschland, verständlich als Grafiken aufbereitet und mit Quellen. Derzeit zu Migration und Kriminalität.",
+      "Grafiken zu Themen, über die Deutschland diskutiert. Transparent, unabhängig, frei verfügbar.",
   },
   adressen: {
     grafiken: "grafiken",

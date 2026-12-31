@@ -4,6 +4,7 @@
 
 apple-touch-icon.png  Symbol auf dem Startbildschirm von Mobilgeräten
 teilen.png            Vorschaubild beim Teilen für Seiten ohne eigene Grafik
+teilen_en.png         dasselbe für die englische Seite
 Die Schrift kommt aus den installierten Paketen (npm install).
 """
 from pathlib import Path
@@ -39,7 +40,7 @@ def symbol():
     bild.convert("RGB").resize((180, 180), Image.LANCZOS).save(WEBSITE / "public" / "apple-touch-icon.png")
 
 
-def teilen():
+def teilen(datei, name, rest, satz):
     breite, hoehe = 1200 * FEIN, 630 * FEIN
     bild = Image.new("RGBA", (breite, hoehe), (*NACHT, 255))
     zeichen(bild, 760 * FEIN, 120 * FEIN, 520 * FEIN, 0.35)
@@ -47,15 +48,16 @@ def teilen():
     stift = ImageDraw.Draw(bild)
     fett, normal = schrift(700, 76 * FEIN), schrift(400, 76 * FEIN)
     x, y = 90 * FEIN, 320 * FEIN
-    stift.text((x, y), "Deutschland ", font=fett, fill=WEISS)
-    stift.text((x + stift.textlength("Deutschland ", font=fett), y), "in Zahlen", font=normal,
+    stift.text((x, y), name + " ", font=fett, fill=WEISS)
+    stift.text((x + stift.textlength(name + " ", font=fett), y), rest, font=normal,
                fill=(210, 220, 228))
-    stift.text((x, 440 * FEIN), "Amtliche Statistik, offen nachgerechnet", font=schrift(400, 36 * FEIN),
+    stift.text((x, 440 * FEIN), satz, font=schrift(400, 36 * FEIN),
                fill=(185, 200, 213))
-    bild.convert("RGB").resize((1200, 630), Image.LANCZOS).save(WEBSITE / "public" / "teilen.png", optimize=True)
+    bild.convert("RGB").resize((1200, 630), Image.LANCZOS).save(WEBSITE / "public" / datei, optimize=True)
 
 
 if __name__ == "__main__":
     symbol()
-    teilen()
-    print("-> public/apple-touch-icon.png, public/teilen.png")
+    teilen("teilen.png", "Deutschland", "in Zahlen", "Statistiken in verständlichen Grafiken")
+    teilen("teilen_en.png", "Germany", "in figures", "Statistics in clear charts")
+    print("-> public/apple-touch-icon.png, public/teilen.png, public/teilen_en.png")

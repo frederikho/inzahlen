@@ -7,7 +7,7 @@ export const en: Texte = {
     name: "Germany in figures",
     namenTeile: ["Germany", "in figures"],
     beschreibung:
-      "Data on Germany from statistics and studies, presented as clear charts with sources. Currently on migration and crime.",
+      "Charts on the issues Germany is debating. Transparent, independent, free to use.",
   },
   adressen: {
     grafiken: "charts",
