@@ -1,0 +1,128 @@
+---
+// Eine Grafik im Fließtext eines Artikels. Titel, Untertitel und Quelle setzt die
+// Website als Text, vom Bild ist nur das Diagramm zu sehen. Es ist dieselbe Datei wie
+// auf der Seite der Grafik; Antippen zeigt sie ganz.
+import { texte, type Sprache } from "../i18n";
+import { dateiAdresse, dateienVon, grafikenIn } from "../lib/grafiken";
+import { adresse } from "../lib/routen";
+import Hinweis from "./Hinweis.astro";
+
+interface Props {
+  sprache: Sprache;
+  slug: string;
+  /** ersetzt im Artikel den Titel der Grafik, wenn er dort nicht passt */
+  titel?: string;
+  /** ersetzt den Untertitel; muss weiter sagen, was, wo und wann gemessen wurde */
+  untertitel?: string;
+}
+const { sprache, slug } = Astro.props;
+const g = texte(sprache).grafik;
+const grafik = grafikenIn(sprache).find((x) => x.slug === slug);
+if (!grafik) throw new Error(`Grafik ${slug} fehlt`);
+const inhalt = grafik.texte[sprache]!;
+const { titel = inhalt.titel, untertitel = inhalt.untertitel } = Astro.props;
+const dateien = dateienVon(grafik, sprache);
+const png = dateiAdresse(grafik, dateien.png);
+
+const { breite, hoehe, ausschnitt } = grafik;
+const [von, bis] = ausschnitt;
+// Das Bild ragt um seinen eigenen Rand (stil.py: RAND, 36 Pixel) über die Textspalte
+// hinaus, damit das Diagramm genau an der Textkante steht
+const rand = (2 * 36) / breite;
+const stil = [
+  `width: ${100 / (1 - 2 * rand)}%`,
+  `margin-left: ${(-100 * rand) / (1 - 2 * rand)}%`,
+  `aspect-ratio: ${breite} / ${hoehe * (bis - von)}`,
+].join("; ");
+---
+
+<figure class="artikelgrafik">
+  <p class="titel">{titel}</p>
+  <p class="untertitel">{untertitel}</p>
+  <a class="ausschnitt" href={png} title={g.vergroessern} data-vergroessern style={stil}>
+    <img
+      src={dateiAdresse(grafik, dateien.svg ?? dateien.png)}
+      alt={titel}
+      style={`margin-top: ${(-100 * von * hoehe) / breite}%`}
+      width={breite / 2}
+      height={hoehe / 2}
+      loading="lazy"
+    />
+  </a>
+  <figcaption>
+    <p>{g.quelle}: {inhalt.quelle}</p>
+    {
+      inhalt.hinweise.length > 0 && (
+        <details>
+          <summary>{g.hinweise}</summary>
+          {inhalt.hinweise.map((h) => (
+            <p><Hinweis sprache={sprache} text={h} /></p>
+          ))}
+        </details>
+      )
+    }
+    <div class="verweise">
+      <a href={png} data-vergroessern>{g.vergroessern}</a>
+      <a href={adresse(sprache, { art: "grafik", slug })}>{texte(sprache).artikel.zurGrafik}</a>
+    </div>
+  </figcaption>
+</figure>
+
+<style>
+  .artikelgrafik {
+    margin: 1.6em 0 2em;
+    padding: 18px 0 6px;
+    border-block: 1px solid var(--linie);
+    /* der überstehende Bildrand darf die Seite auf Handys nicht breiter machen */
+    overflow: clip;
+    overflow-clip-margin: var(--rand);
+  }
+  .titel {
+    margin: 0 0 0.25em;
+    color: var(--ueberschrift);
+    font-size: 1.15rem;
+    font-weight: 700;
+    line-height: 1.3;
+    text-wrap: balance;
+  }
+  .untertitel {
+    margin: 0 0 0.2em;
+    color: var(--text-leise);
+    font-size: 0.95rem;
+    line-height: 1.45;
+  }
+  .ausschnitt {
+    display: block;
+    overflow: hidden;
+  }
+  .ausschnitt img {
+    display: block;
+    width: 100%;
+    max-width: none;
+    height: auto;
+  }
+  figcaption {
+    color: var(--text-leise);
+    font-size: 0.82rem;
+    line-height: 1.45;
+  }
+  figcaption p {
+    margin: 0 0 0.5em;
+    overflow-wrap: anywhere;
+  }
+  summary {
+    padding-block: 10px;
+    cursor: pointer;
+  }
+  .verweise {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 20px;
+    font-size: 0.9rem;
+  }
+  .verweise a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+</style>

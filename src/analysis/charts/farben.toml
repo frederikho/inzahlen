@@ -1,0 +1,293 @@
+# Farbverzeichnis: welche Kategorie in Grafiken welche Farbe hat, in allen Rubriken gleich.
+# Grafiken holen Farben nur hierüber: s.farbe("frauen"). Übersicht: /redaktion/entscheidungen/
+#
+# Neue Kategorie:
+# 1. Nachsehen, ob es sie oder etwas Gleichbedeutendes schon gibt.
+# 2. Sonst hier eintragen, mit einer Farbe aus [palette]. Eine Farbe darf mehrere Kategorien
+#    haben, wenn diese nicht zusammen in einer Grafik vorkommen können. Farben unter `fest`
+#    bekommen keine neue Bedeutung.
+# 3. Dem Nutzer nennen, was eingetragen wurde.
+# Die Farbe einer vorhandenen Kategorie und die Palette nur nach Rücksprache ändern.
+#
+# Für alle Grafiken gilt außerdem:
+# - Helle Töne zeigen dieselbe Gruppe mit einem Nebenwert, etwa Bevölkerung oder unbereinigte Zahlen.
+# - Leere Kreise stehen nur für unsichere Werte, etwa bei wenigen Fällen.
+# - Plus und Minus um eine Nulllinie brauchen keine zweite Farbe, ebenso „gestiegen“ und „gesunken“.
+# - Farbnamen stehen nicht im Text der Grafik, dafür gibt es die Legende.
+
+fest = ["blau", "orange", "tuerkis", "violett"]
+
+# geprüft auf Unterscheidbarkeit bei Farbfehlsichtigkeit. Ausnahme: Türkis und Rosa sind bei Rot- und
+# Grünschwäche kaum zu trennen und dürfen nicht zusammen in einer Grafik stehen. Türkis neben Blau
+# immer direkt beschriften. Die Töne *_1 bis *_3 nur für geordnete Stufen
+[palette]
+blau = "#257de0"
+orange = "#f47230"
+tuerkis = "#1b98a8"
+violett = "#5b3fa8"
+ocker = "#965d14"
+rosa = "#d275a6"
+nacht = "#0f2537"
+schiefer = "#526679"
+blass = "#c3ccd4"
+hellorange = "#f9b999"
+orange_1 = "#ee9564"
+orange_2 = "#cf5314"
+orange_3 = "#7f2c00"
+grau_1 = "#c3ccd4"
+grau_2 = "#8295a8"
+grau_3 = "#334e68"
+
+[[kategorie]]
+id = "deutsche"
+name = "Deutsche"
+farbe = "blau"
+gruppe = "Feste Bedeutung"
+regel = "auch die Vergleichslinie „wie Deutsche“ oder „wie Einheimische“ und Menschen ohne Migrationshintergrund"
+
+[[kategorie]]
+id = "auslaender"
+name = "Ausländer"
+farbe = "orange"
+gruppe = "Feste Bedeutung"
+regel = "auch Staatsbürgerschaften, die hervorgehoben sind oder nur mit Deutschen verglichen werden, und Menschen mit Migrationshintergrund neben solchen ohne; nicht für einzelne Herkunftsgruppen wie „muslimische Mehrheit“, die haben eigene Farben"
+
+[[kategorie]]
+id = "insgesamt"
+name = "Insgesamt"
+farbe = "nacht"
+gruppe = "Feste Bedeutung"
+regel = "auch Verurteilte oder Verdächtige insgesamt je Straftat und die Bevölkerung als Bezugslinie"
+
+[[kategorie]]
+id = "land"
+name = "Einzelnes Land, ohne Hervorhebung"
+farbe = "schiefer"
+gruppe = "Feste Bedeutung"
+regel = "auch Staatsbürgerschaften, wenn „Alle Ausländer“ als eigener Wert daneben steht"
+
+[[kategorie]]
+id = "deutschland"
+name = "Deutschland neben anderen Ländern"
+farbe = "blau"
+gruppe = "Feste Bedeutung"
+regel = "außer bei Werten über Ausländer, die sind orange"
+
+[[kategorie]]
+id = "uebrige"
+name = "Übrige, Vorjahre, Hintergrund"
+farbe = "blass"
+gruppe = "Feste Bedeutung"
+
+[[kategorie]]
+id = "uebrige_auslaender"
+name = "Alle übrigen Ausländer"
+farbe = "hellorange"
+gruppe = "Feste Bedeutung"
+regel = "neben einzelnen Staatsangehörigkeiten"
+
+[[kategorie]]
+id = "verdaechtige"
+name = "Tatverdächtige"
+farbe = "schiefer"
+gruppe = "Kennzahlen"
+regel = "neben Opfern oder Verurteilten"
+
+[[kategorie]]
+id = "verurteilte"
+name = "Verurteilte"
+farbe = "orange"
+gruppe = "Kennzahlen"
+regel = "nur bei Werten über Ausländer"
+
+[[kategorie]]
+id = "opfer"
+name = "Opfer"
+farbe = "orange"
+gruppe = "Kennzahlen"
+regel = "nur bei Werten über Ausländer"
+
+[[kategorie]]
+id = "maenner"
+name = "Männer"
+farbe = "tuerkis"
+gruppe = "Geschlecht"
+
+[[kategorie]]
+id = "frauen"
+name = "Frauen"
+farbe = "violett"
+gruppe = "Geschlecht"
+
+[[kategorie]]
+id = "haeuslich"
+name = "Häusliche Gewalt"
+farbe = "ocker"
+gruppe = "Tatumstände"
+
+[[kategorie]]
+id = "ausserhalb"
+name = "Außerhalb des häuslichen Bereichs"
+farbe = "rosa"
+gruppe = "Tatumstände"
+
+[[kategorie]]
+id = "muslimische_mehrheit"
+name = "Herkunft: Länder mit muslimischer Mehrheit"
+farbe = "ocker"
+gruppe = "Herkunft und Länder"
+
+[[kategorie]]
+id = "lateinamerika"
+name = "Herkunft: Lateinamerika und Karibik"
+farbe = "rosa"
+gruppe = "Herkunft und Länder"
+
+[[kategorie]]
+id = "uebrige_staaten"
+name = "Herkunft: übrige Staaten"
+farbe = "schiefer"
+gruppe = "Herkunft und Länder"
+
+[[kategorie]]
+id = "usa"
+name = "Werte aus den USA"
+farbe = "schiefer"
+gruppe = "Herkunft und Länder"
+regel = "neben Werten aus Deutschland"
+
+[[kategorie]]
+id = "algerien"
+name = "Algerien"
+farbe = "ocker"
+gruppe = "Herkunft und Länder"
+regel = "nur wenn Länder einzeln unterschieden werden (09)"
+
+[[kategorie]]
+id = "aegypten"
+name = "Ägypten"
+farbe = "rosa"
+gruppe = "Herkunft und Länder"
+regel = "als zweite Staatsbürgerschaft neben einer hervorgehobenen in Orange (51)"
+
+[[kategorie]]
+id = "marokko"
+name = "Marokko"
+farbe = "rosa"
+gruppe = "Herkunft und Länder"
+regel = "nur wenn Länder einzeln unterschieden werden (09)"
+
+[[kategorie]]
+id = "gambia"
+name = "Gambia"
+farbe = "nacht"
+gruppe = "Herkunft und Länder"
+regel = "nur wenn Länder einzeln unterschieden werden (09)"
+
+[[kategorie]]
+id = "russlandhintergrund"
+name = "Russlanddeutsche, Menschen mit Russlandhintergrund"
+farbe = "ocker"
+gruppe = "Herkunft und Länder"
+
+[[kategorie]]
+id = "zuzug_kasachstan"
+name = "Russlanddeutsche aus Kasachstan"
+farbe = "grau_3"
+gruppe = "Herkunft und Länder"
+regel = "nur in Stapeln nach Herkunftsstaat (52)"
+
+[[kategorie]]
+id = "zuzug_russland"
+name = "Russlanddeutsche aus Russland"
+farbe = "ocker"
+gruppe = "Herkunft und Länder"
+regel = "nur in Stapeln nach Herkunftsstaat (52)"
+
+[[kategorie]]
+id = "zuzug_uebrige"
+name = "Russlanddeutsche aus übrigen Staaten der früheren Sowjetunion"
+farbe = "blass"
+gruppe = "Herkunft und Länder"
+regel = "nur in Stapeln nach Herkunftsstaat (52)"
+
+[[kategorie]]
+id = "fortzuege"
+name = "Fortzüge"
+farbe = "ocker"
+gruppe = "Wanderung"
+regel = "nur wenn beide Richtungen zu sehen sind, sonst die Farbe der Gruppe"
+
+[[kategorie]]
+id = "zuzuege"
+name = "Zuzüge"
+farbe = "schiefer"
+gruppe = "Wanderung"
+regel = "nur wenn beide Richtungen zu sehen sind, sonst die Farbe der Gruppe"
+
+[[kategorie]]
+id = "reihe_1"
+name = "Erste Reihe"
+farbe = "nacht"
+gruppe = "Reihen ohne feste Bedeutung"
+regel = "etwa zwei Straftaten im Vergleich"
+
+[[kategorie]]
+id = "reihe_2"
+name = "Zweite Reihe"
+farbe = "ocker"
+gruppe = "Reihen ohne feste Bedeutung"
+
+[[kategorie]]
+id = "reihe_3"
+name = "Dritte Reihe"
+farbe = "rosa"
+gruppe = "Reihen ohne feste Bedeutung"
+
+[[kategorie]]
+id = "sorge_kriminalitaet"
+name = "Thema Kriminalität"
+farbe = "ocker"
+gruppe = "Themen in Umfragen"
+
+[[kategorie]]
+id = "sorge_arbeitslosigkeit"
+name = "Thema Arbeitslosigkeit"
+farbe = "rosa"
+gruppe = "Themen in Umfragen"
+
+[[kategorie]]
+id = "stufe_1"
+name = "Rechenschritt 1 (Ausländer)"
+farbe = "orange_1"
+gruppe = "Stufen, von hell nach dunkel"
+
+[[kategorie]]
+id = "stufe_2"
+name = "Rechenschritt 2 (Ausländer)"
+farbe = "orange_2"
+gruppe = "Stufen, von hell nach dunkel"
+
+[[kategorie]]
+id = "stufe_3"
+name = "Rechenschritt 3 (Ausländer)"
+farbe = "orange_3"
+gruppe = "Stufen, von hell nach dunkel"
+
+[[kategorie]]
+id = "bildung_1"
+name = "Bildung: ohne Abschluss"
+farbe = "grau_1"
+gruppe = "Stufen, von hell nach dunkel"
+
+[[kategorie]]
+id = "bildung_2"
+name = "Bildung: mittlerer Abschluss"
+farbe = "grau_2"
+gruppe = "Stufen, von hell nach dunkel"
+
+[[kategorie]]
+id = "bildung_3"
+name = "Bildung: Studium"
+farbe = "grau_3"
+gruppe = "Stufen, von hell nach dunkel"

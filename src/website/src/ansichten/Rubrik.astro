@@ -1,0 +1,74 @@
+---
+import Kreise from "../components/Kreise.astro";
+import Titel from "../components/Titel.astro";
+import Wortbild from "../components/Wortbild.astro";
+import { texte, type Sprache } from "../i18n";
+import { rubriken } from "../inhalte/themen";
+import Basis from "../layouts/Basis.astro";
+import { belegteBereiche, gelisteteGrafiken } from "../lib/grafiken";
+import { adresse } from "../lib/routen";
+
+interface Props {
+  sprache: Sprache;
+  id: string;
+}
+const { sprache, id } = Astro.props;
+const t = texte(sprache);
+const rubrik = rubriken.find((r) => r.id === id)!;
+const grafiken = gelisteteGrafiken(sprache).filter((g) => g.rubrik === id);
+const belegt = belegteBereiche();
+const { titel, text } = rubrik.texte[sprache];
+const [, rest] = t.seite.namenTeile;
+---
+
+<Basis sprache={sprache} route={{ art: "rubrik", id }} titel={`${titel} ${rest}`} beschreibung={text}>
+  <div class="seitenkopf">
+    <Kreise class="kopfschmuck" />
+    <div class="huelle">
+      <p class="pfad"><a href={adresse(sprache, { art: "start" })}>{t.seite.name}</a> / {titel}</p>
+      <Wortbild wort={titel} rest={rest} farbe={rubrik.farbe.dunkel} unterstrichen />
+      <p>{text}</p>
+    </div>
+  </div>
+
+  <div class="huelle abschnitt">
+    {
+      rubrik.bereiche.filter((b) => belegt.has(b.id)).map((bereich) => {
+        const anzahl = grafiken.filter((g) => g.bereich === bereich.id).length;
+        return (
+          <section>
+            <Titel>
+              <a href={adresse(sprache, { art: "bereich", rubrik: id, id: bereich.id })}>
+                {bereich.texte[sprache].titel}
+              </a>
+            </Titel>
+            <p class="leise">{bereich.texte[sprache].text}</p>
+            <p>{anzahl ? t.grafik.anzahl(anzahl) : t.rubrik.leer}</p>
+          </section>
+        );
+      })
+    }
+  </div>
+</Basis>
+
+<style>
+  .seitenkopf :global(.kopfschmuck) {
+    position: absolute;
+    right: 4%;
+    top: -30px;
+    width: 220px;
+  }
+  .seitenkopf p.pfad {
+    margin-bottom: 18px;
+    font-size: 0.9rem;
+  }
+  section + section {
+    margin-top: 40px;
+  }
+  @media (max-width: 860px) {
+    .seitenkopf :global(.kopfschmuck) {
+      right: -70px;
+      opacity: 0.6;
+    }
+  }
+</style>

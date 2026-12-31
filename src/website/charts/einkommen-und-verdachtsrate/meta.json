@@ -1,0 +1,232 @@
+{
+  "slug": "einkommen-und-verdachtsrate",
+  "name": "26_einkommen_zusammenhang",
+  "stand": "2026-12-31",
+  "veroeffentlicht": "2026-12-31",
+  "breite": 1700,
+  "hoehe": 1748,
+  "vorschau": {
+    "breite": 1100,
+    "hoehe": 702
+  },
+  "ausschnitt": [
+    0.2202,
+    0.8412
+  ],
+  "masse": {
+    "en": {
+      "breite": 1700,
+      "hoehe": 1662,
+      "vorschau": {
+        "breite": 1100,
+        "hoehe": 679
+      },
+      "ausschnitt": [
+        0.2015,
+        0.833
+      ]
+    }
+  },
+  "texte": {
+    "de": {
+      "titel": "Ausländergruppen mit niedrigerem Lohn haben höhere Kriminalitätsraten",
+      "untertitel": "Jeder Punkt steht für die Menschen einer Staatsbürgerschaft, die in Deutschland leben. Rate: von der Polizei ermittelte Tatverdächtige je Einwohner, Körperverletzung 2025, im Vergleich zu Deutschen (1×).",
+      "hinweise": [
+        "Auf der senkrechten Achse bedeutet jeder Schritt nach oben eine Verdopplung der Rate.",
+        "Lohn: mittleres Bruttomonatsentgelt (Median) der sozialversicherungspflichtig Vollzeitbeschäftigten der Staatsbürgerschaft. Wer nicht oder in Teilzeit arbeitet, fehlt darin.",
+        "Die schwarze Linie zeigt den Zusammenhang über 90 Staatsbürgerschaften, ohne Deutsche. Der Lohn erklärt rechnerisch rund ein Drittel der Unterschiede. Auch bei gleichem Lohn unterscheiden sich die Raten stark.",
+        "Ein Zusammenhang belegt keine Ursache. Gruppen mit niedrigem Lohn unterscheiden sich auch in [Alter und Geschlecht](grafik:altersaufbau), Aufenthaltsstatus und Beschäftigung. Ob Menschen mit niedrigem Lohn innerhalb einer Gruppe häufiger Straftaten begehen, zeigt die Grafik nicht.",
+        "Gezählt sind auch Tatverdächtige ohne Wohnsitz in Deutschland. In der Einwohnerzahl fehlen sie, die Raten sind deshalb etwas zu hoch.",
+        "Bei kleinen Gruppen beruhen die Werte auf wenigen Fällen, bei Japan auf 25 Tatverdächtigen.",
+        "Die Einwohnerzahlen stammen aus dem Ausländerzentralregister. Mit der amtlichen Bevölkerungsstatistik wären die Raten der Ausländer etwa ein Siebtel höher."
+      ],
+      "quelle": "PKS Bundeskriminalamt, Berichtsjahr 2025, V1.0, Tabelle T62 (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); Statistisches Bundesamt (Destatis), Ausländische Bevölkerung (Ausländerzentralregister), Berichtsjahr 2025 und Bevölkerungsfortschreibung auf Basis Zensus 2022, Berichtsjahr 2025; Statistik der Bundesagentur für Arbeit, Entgelte Dezember 2025 (statistik.arbeitsagentur.de); eigene Berechnung."
+    },
+    "en": {
+      "titel": "Groups of foreigners with lower pay have higher crime rates",
+      "untertitel": "Each dot stands for the people of one citizenship living in Germany. Rate: suspects identified by the police per resident, assault, 2025, compared with Germans (1×).",
+      "hinweise": [
+        "On the vertical axis, each step up means the rate doubles.",
+        "Pay: median gross monthly pay of full-time employees subject to social insurance contributions with that citizenship. People who do not work or who work part-time are not included.",
+        "The black line shows the relationship across 90 citizenships, excluding Germans. Statistically, pay accounts for about a third of the differences. Even at the same pay, rates differ widely.",
+        "Correlation does not prove causation. Groups with low pay also differ in [age and sex](grafik:altersaufbau), residence status and employment. The chart does not show whether, within a group, people with low pay commit offences more often.",
+        "Suspects not resident in Germany are also counted. They are missing from the population figure, so the rates are somewhat too high.",
+        "For small groups the values are based on few cases, for Japan on 25 suspects.",
+        "Population figures come from the Central Register of Foreigners. Using the official population statistics, the rates for foreigners would be about one seventh higher."
+      ],
+      "quelle": "PKS Bundeskriminalamt (police crime statistics), reporting year 2025, V1.0, table T62 (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); Federal Statistical Office of Germany (Destatis), Ausländische Bevölkerung (Central Register of Foreigners), reporting year 2025 and Bevölkerungsfortschreibung (population estimates based on the 2022 census), reporting year 2025; Federal Employment Agency (Statistik der Bundesagentur für Arbeit), pay, December 2025 (statistik.arbeitsagentur.de); own calculation.",
+      "adresse": "pay-and-crime-rate",
+      "seitentitel": "Pay and crime rates of foreigners in Germany by citizenship",
+      "beschreibung": "Crime rate for assault in 2025 and median pay for each citizenship group in Germany: how closely are they related?",
+      "stichworte": [
+        "Afghanistan",
+        "Albania",
+        "Algeria",
+        "Argentina",
+        "Armenia",
+        "Australia",
+        "Austria",
+        "Azerbaijan",
+        "Bangladesh",
+        "Belarus",
+        "Belgium",
+        "Bosnia and Herzegovina",
+        "Brazil",
+        "Bulgaria",
+        "Cameroon",
+        "Canada",
+        "Chile",
+        "China",
+        "Colombia",
+        "Crime rate compared with Germans",
+        "Croatia",
+        "Czech Republic",
+        "Côte d'Ivoire",
+        "Denmark",
+        "Egypt",
+        "Eritrea",
+        "Ethiopia",
+        "Finland",
+        "France",
+        "Georgia",
+        "Germans",
+        "Ghana",
+        "Greece",
+        "Guinea",
+        "Hungary",
+        "India",
+        "Indonesia",
+        "Iran",
+        "Iraq",
+        "Ireland",
+        "Israel",
+        "Italy",
+        "Japan",
+        "Jordan",
+        "Kazakhstan",
+        "Kenya",
+        "Kosovo",
+        "Kyrgyzstan",
+        "Latvia",
+        "Lebanon",
+        "Libya",
+        "Lithuania",
+        "Luxembourg",
+        "Mexico",
+        "Moldova",
+        "Montenegro",
+        "Morocco",
+        "Nepal",
+        "Netherlands",
+        "Nigeria",
+        "North Macedonia",
+        "Pakistan",
+        "Peru",
+        "Philippines",
+        "Poland",
+        "Portugal",
+        "Romania",
+        "Russia",
+        "Serbia",
+        "Slovakia",
+        "Slovenia",
+        "Somalia",
+        "Spain",
+        "Sri Lanka",
+        "Sudan",
+        "Sweden",
+        "Switzerland",
+        "Syria",
+        "Taiwan",
+        "Tajikistan",
+        "Thailand",
+        "The Gambia",
+        "Togo",
+        "Tunisia",
+        "Turkey",
+        "USA",
+        "Ukraine",
+        "United Kingdom",
+        "Uzbekistan",
+        "Venezuela",
+        "Vietnam",
+        "Yemen",
+        "others",
+        "selected citizenships"
+      ]
+    }
+  },
+  "quellen": [
+    {
+      "id": "bka_pks",
+      "anbieter": "Bundeskriminalamt",
+      "inhalt": "Polizeiliche Kriminalstatistik: Tabellen zu Tatverdächtigen, Opfern, Belastungszahlen und Bevölkerung",
+      "lizenz": "Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0)",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Änderungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
+      ],
+      "datenseite": "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
+    },
+    {
+      "id": "destatis",
+      "anbieter": "Statistisches Bundesamt (Destatis)",
+      "inhalt": "Ausländerzentralregister und Bevölkerungsfortschreibung (statistische Berichte)",
+      "lizenz": "Weiterverbreitung mit Quellenangabe gestattet",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Änderungen, Kürzungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.destatis.de/DE/Service/Impressum/copyright-allgemein.html"
+      ],
+      "datenseite": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/_inhalt.html"
+    },
+    {
+      "id": "arbeitsagentur",
+      "anbieter": "Statistik der Bundesagentur für Arbeit",
+      "inhalt": "Beschäftigte, Entgelte und Arbeitslose nach Staatsangehörigkeit",
+      "lizenz": "Eigene Nutzungsbedingungen im Impressumsblatt jeder Datei; zwei Fassungen",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Inhalte nicht verändern oder verfälschen; eigene Berechnungen kennzeichnen",
+        "ältere Fassung: gewerbliche Nutzung bedarf der Genehmigung (ausgenommen Presse, Rundfunk, Fernsehen, wissenschaftliche Publikationen); eine eigene Lizenz darf diese Daten nicht dafür freigeben"
+      ],
+      "links": [
+        "https://statistik.arbeitsagentur.de"
+      ],
+      "datenseite": "https://statistik.arbeitsagentur.de"
+    }
+  ],
+  "dateien": {
+    "de": {
+      "png": "einkommen-und-verdachtsrate.png",
+      "svg": "einkommen-und-verdachtsrate.svg",
+      "csv": "einkommen-und-verdachtsrate.csv",
+      "vorschau": "einkommen-und-verdachtsrate_vorschau.webp",
+      "teilen": "einkommen-und-verdachtsrate_teilen.png"
+    },
+    "en": {
+      "png": "einkommen-und-verdachtsrate_en.png",
+      "svg": "einkommen-und-verdachtsrate_en.svg",
+      "csv": "einkommen-und-verdachtsrate.csv",
+      "vorschau": "einkommen-und-verdachtsrate_en_vorschau.webp",
+      "teilen": "einkommen-und-verdachtsrate_en_teilen.png"
+    }
+  },
+  "pruefsummen": {
+    "einkommen-und-verdachtsrate.csv": "91499f0c659911669119fbd5cb6ffaf823f343311f8cb2756ef4c1e578519a8e",
+    "einkommen-und-verdachtsrate.png": "c53668678fe2f1e5be8e47759d4e566a3d2320aa786c7099bbd4c5389fddd97d",
+    "einkommen-und-verdachtsrate.svg": "4b2d6954e521d392e9126d6a9cae9e7771c6b88d93548e85e3cd4100ce3e7d78",
+    "einkommen-und-verdachtsrate_en.png": "d19c0c5b3db6963b8b85edebac91e9fa218d22ba6e7917b1914d9856e18722d4",
+    "einkommen-und-verdachtsrate_en.svg": "00debcf12112e09f73e692d898eff9a77ebbadb114084d73cd8d38e5ed6f01ee",
+    "einkommen-und-verdachtsrate_en_teilen.png": "2329e22939a8e0e773edc4990bb5ed2195d0f96e5d9c676382331c57ce01ce3d",
+    "einkommen-und-verdachtsrate_en_vorschau.webp": "763e1ec4b9c93efea71094ddb5e9a1756655a28df421bf24d98c4f644539bd23",
+    "einkommen-und-verdachtsrate_teilen.png": "37ede0f2d9a1d3c768c30b351ee067895d75ebd033e5aacdc05b7e2ffd8faa21",
+    "einkommen-und-verdachtsrate_vorschau.webp": "415ca0fae0235eb6c2cc35b5d52d10806b2542168091175847179ce809d871d1"
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "slug": "dunkelfeld-anzeigen",
+  "name": "38_dunkelfeld_anzeigen",
+  "stand": "2026-12-31",
+  "veroeffentlicht": "2026-12-31",
+  "breite": 1700,
+  "hoehe": 2064,
+  "vorschau": {
+    "breite": 1100,
+    "hoehe": 896
+  },
+  "ausschnitt": [
+    0.1865,
+    0.8578
+  ],
+  "masse": {
+    "en": {
+      "breite": 1700,
+      "hoehe": 2102,
+      "vorschau": {
+        "breite": 1100,
+        "hoehe": 921
+      },
+      "ausschnitt": [
+        0.1831,
+        0.8603
+      ]
+    }
+  },
+  "texte": {
+    "de": {
+      "titel": "Wie oft deutsche und ausländische Täter angezeigt werden",
+      "untertitel": "So viel Prozent der erlebten Taten wurden angezeigt, laut Befragungen in Deutschland. „Ausländisch“ heißt: Die Befragten hielten den Täter für ausländisch oder gaben an, dass er einen Migrationshintergrund hat.",
+      "hinweise": [
+        "Jugendliche: Das Kriminologische Forschungsinstitut Niedersachsen ließ Neuntklässler im Unterricht anonyme Fragebögen ausfüllen. 2007/08 waren es 44.610 in ganz Deutschland, in den späteren Studien jeweils rund 9.000 bis 11.000 in Niedersachsen. Wer Gewalt erlebt hatte, gab an, ob die letzte Tat angezeigt wurde. Die Studien sind verschieden angelegt; sie zeigen keine Entwicklung über die Jahre.",
+        "Erwachsene: In Bochum wurden 1.661 zufällig ausgewählte Einwohner ab 14 Jahren persönlich oder am Telefon befragt. Für die Studie 2003 wurden 2.081 Menschen ab 18 Jahren in ganz Deutschland persönlich befragt. 2003 ist das Jahr der Veröffentlichung; wann die Befragung stattfand, steht dort nicht.",
+        "Eingerechnet sind Opfer mit und ohne Migrationshintergrund, bei Jugendlichen so verteilt wie in der Studie 2007/08. Die Prozentwerte für Jugendliche haben wir daraus berechnet. Eine weitere Grafik zeigt, [wie viel häufiger ausländische Täter angezeigt werden](grafik:dunkelfeld-faktor).",
+        "Bei schwerer Körperverletzung zeigten Opfer ohne Migrationshintergrund ausländische Täter etwas häufiger an als deutsche (39,0 gegen 37,6 Prozent), Opfer mit Migrationshintergrund seltener (37,2 gegen 43,8 Prozent). Zusammen gleicht sich das fast aus.",
+        "Dass die Unterschiede zwischen den Gruppen, also nach Herkunft von Tätern und Opfern, nur Zufall sind, ist laut den Studien 2017 und 2024 sehr unwahrscheinlich. Für die Studien 2007/08 und 2015 haben wir dazu keine Angabe gefunden.",
+        "Der Bericht zur Studie 2007/08 sagt nicht, ob die Anzeigequoten für ganz Deutschland oder nur für Westdeutschland gelten.",
+        "Auch die Bekanntschaft spielt eine Rolle: In der Studie 2015 wurden unbekannte Täter in 29,5 Prozent der Fälle angezeigt, Bekannte in 12,7 Prozent. Nach Herkunft getrennt haben wir diese Zahlen in den Berichten nicht gefunden.",
+        "Erwachsene: In Bochum gab es nur 102 Fälle, der Unterschied kann Zufall sein. Für ganz Deutschland lässt er sich nicht mehr sicher nachweisen, wenn man die Art der Tat und ihre Folgen berücksichtigt. Geprüft wurde das nur für Befragte ohne Migrationshintergrund.",
+        "In Bochum zählen laut Studie nur deutsche Opfer; die Fallzahlen (67 Taten deutscher, 35 ausländischer Täter) entsprechen aber allen Opfern, die den Täter gesehen haben. In der Befragung für ganz Deutschland berichten auch Zeugen und Angehörige."
+      ],
+      "quelle": "KFN-Forschungsberichte 107, 144 und 171; Pfeiffer/Baier/Kliem 2018; Mansel/Albrecht 2003; Schwind u. a. 2001; eigene Berechnung."
+    },
+    "en": {
+      "titel": "How often German and foreign offenders are reported to the police",
+      "untertitel": "Percentage of offences experienced that were reported, according to surveys in Germany. “Foreign” means that respondents believed the offender to be foreign or said that they had a migrant background.",
+      "hinweise": [
+        "Young people: the Criminological Research Institute of Lower Saxony had ninth-grade pupils fill in anonymous questionnaires in class. In 2007/08 there were 44,610 throughout Germany, in each of the later studies around 9,000 to 11,000 in Lower Saxony. Those who had experienced violence stated whether the most recent offence was reported. The studies differ in design; they do not show a trend over the years.",
+        "Adults: in Bochum, 1,661 randomly selected residents aged 14 and over were interviewed in person or by telephone. For the 2003 study, 2,081 people aged 18 and over throughout Germany were interviewed in person. 2003 is the year of publication; the study does not say when the survey took place.",
+        "Includes victims with and without a migrant background, distributed as in the 2007/08 study for young people. We calculated the percentages for young people on this basis. Another chart shows [how much more often foreign offenders are reported](grafik:dunkelfeld-faktor).",
+        "For serious assault, victims without a migrant background reported foreign offenders slightly more often than German ones (39.0 versus 37.6 per cent); victims with a migrant background did so less often (37.2 versus 43.8 per cent). Together this almost cancels out.",
+        "According to the 2017 and 2024 studies, it is very unlikely that the differences between the groups, by origin of offenders and victims, are due to chance alone. We found no information on this for the 2007/08 and 2015 studies.",
+        "The report on the 2007/08 study does not say whether the reporting rates apply to all of Germany or only to western Germany.",
+        "Whether victims know the offender also plays a role: in the 2015 study, unknown offenders were reported in 29.5 per cent of cases, acquaintances in 12.7 per cent. We did not find these figures broken down by origin in the reports.",
+        "Adults: in Bochum there were only 102 cases, so the difference may be due to chance. For Germany as a whole it is no longer significant once the type of offence and its consequences are taken into account. This was tested only for respondents without a migrant background.",
+        "According to the study, only German victims are counted in Bochum; however, the numbers of cases (67 offences by German, 35 by foreign offenders) match all victims who saw the offender. In the survey for Germany as a whole, witnesses and relatives also report."
+      ],
+      "quelle": "KFN research reports 107, 144 and 171; Pfeiffer/Baier/Kliem 2018; Mansel/Albrecht 2003; Schwind et al. 2001; own calculation.",
+      "adresse": "reporting-of-crimes",
+      "seitentitel": "Reporting crimes in Germany: foreign and German offenders",
+      "beschreibung": "Percentage of offences reported by victims and witnesses, by origin of the offender. Results from surveys in Germany.",
+      "stichworte": [
+        "Adults: various offences",
+        "Bochum, difference uncertain",
+        "German / foreign",
+        "German offender",
+        "Lower Saxony",
+        "Minor assault",
+        "Robbery",
+        "Serious assault",
+        "Young people: all violent offences",
+        "foreign offender",
+        "nationwide",
+        "nationwide, difference uncertain"
+      ]
+    }
+  },
+  "quellen": [
+    {
+      "id": "kfn_anzeige",
+      "anbieter": "Kriminologisches Forschungsinstitut Niedersachsen (KFN)",
+      "inhalt": "Forschungsberichte 107, 144 und 171 (PDF); einzelne Anzeigequoten von Hand übertragen",
+      "lizenz": "alle Rechte vorbehalten (Berichte 144 und 171); Bericht 107 ohne gefundenen Rechtehinweis",
+      "auszuege": "ja",
+      "bedingungen": [],
+      "links": [
+        "https://www.gesetze-im-internet.de/urhg/__2.html"
+      ]
+    },
+    {
+      "id": "gutachten_gewalt_2018",
+      "anbieter": "Pfeiffer, Baier, Kliem (Gutachten im Auftrag des Bundesfamilienministeriums)",
+      "inhalt": "Zur Entwicklung der Gewalt in Deutschland, Januar 2018 (PDF); einzelne Anzeigequoten von Hand übertragen",
+      "lizenz": "keine Erlaubnis gefunden; Impressum des Ministeriums verlangt schriftliche Zustimmung",
+      "auszuege": "ja",
+      "bedingungen": [],
+      "links": [
+        "https://www.gesetze-im-internet.de/urhg/__2.html"
+      ],
+      "datenseite": "https://www.bmbfsfj.bund.de/resource/blob/121226/0509c2c7fc392aa88766bdfaeaf9d39b/gutachten-zur-entwicklung-der-gewalt-in-deutschland-data.pdf"
+    },
+    {
+      "id": "mansel_albrecht_2003",
+      "anbieter": "Mansel und Albrecht (Nomos; bezogen über JSTOR)",
+      "inhalt": "Die Ethnie des Täters als ein Prädiktor für das Anzeigeverhalten, Soziale Welt 54, 2003 (PDF); einzelne Werte von Hand übertragen",
+      "lizenz": "urheberrechtlich geschützt; Nutzung über JSTOR zu deren Bedingungen",
+      "auszuege": "ja",
+      "bedingungen": [],
+      "links": [
+        "https://www.jstor.org/stable/40878419",
+        "https://www.gesetze-im-internet.de/urhg/__2.html"
+      ],
+      "datenseite": "https://www.jstor.org/stable/40878419"
+    },
+    {
+      "id": "schwind_2001",
+      "anbieter": "Schwind u. a. (Luchterhand; Reihe Polizei + Forschung des Bundeskriminalamts)",
+      "inhalt": "Kriminalitätsphänomene im Langzeitvergleich am Beispiel einer deutschen Großstadt, 2001 (PDF); eine Übersicht von Hand übertragen",
+      "lizenz": "alle Rechte vorbehalten",
+      "auszuege": "ja",
+      "bedingungen": [],
+      "links": [
+        "https://www.gesetze-im-internet.de/urhg/__2.html"
+      ]
+    }
+  ],
+  "dateien": {
+    "de": {
+      "png": "dunkelfeld-anzeigen.png",
+      "svg": "dunkelfeld-anzeigen.svg",
+      "csv": "dunkelfeld-anzeigen.csv",
+      "vorschau": "dunkelfeld-anzeigen_vorschau.webp",
+      "teilen": "dunkelfeld-anzeigen_teilen.png"
+    },
+    "en": {
+      "png": "dunkelfeld-anzeigen_en.png",
+      "svg": "dunkelfeld-anzeigen_en.svg",
+      "csv": "dunkelfeld-anzeigen.csv",
+      "vorschau": "dunkelfeld-anzeigen_en_vorschau.webp",
+      "teilen": "dunkelfeld-anzeigen_en_teilen.png"
+    }
+  },
+  "pruefsummen": {
+    "dunkelfeld-anzeigen.csv": "c4facfa12f613b855cda4b7fe49ff67d1b61247d63b83e2ad6f6a20a1080863d",
+    "dunkelfeld-anzeigen.png": "c72125360903a29c9946310d13cd2e1f8fd400c86b23d54c15c27d88bc244e2f",
+    "dunkelfeld-anzeigen.svg": "1bc9052fb892adbeaf853bdc092eab41bcc9e2d88579c7d5a2f4ac6cd108ca90",
+    "dunkelfeld-anzeigen_en.png": "82c59091579f1c2e0015df108010c06750365ca055c5e3641e920994e7b09a39",
+    "dunkelfeld-anzeigen_en.svg": "5c74006b65e7b12717830ec4753c9d50f092f20a1f4fd27f57633787232c85c0",
+    "dunkelfeld-anzeigen_en_teilen.png": "caee7f11eb954b419d3e17a82b74a7e91df80b43fe88676d3b8fc426383b6915",
+    "dunkelfeld-anzeigen_en_vorschau.webp": "a81af1269b7b67d8a312f851e998d79526cfb461557e1bce6d031958e21860a9",
+    "dunkelfeld-anzeigen_teilen.png": "7578aae0c5f16e3a0843d6a3d98faaba065f2813357e68a5bc2f867b3a75aa39",
+    "dunkelfeld-anzeigen_vorschau.webp": "b5b564cccd51f618dd0410462331007bd7e67f5052f79983a3753c0562c6d418"
+  }
+}

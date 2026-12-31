@@ -1,0 +1,119 @@
+{
+  "slug": "ueberrepraesentation-schrittweise",
+  "name": "06_ueberrepraesentation_schrittweise",
+  "stand": "2026-12-31",
+  "veroeffentlicht": "2026-12-31",
+  "breite": 1700,
+  "hoehe": 1876,
+  "vorschau": {
+    "breite": 1100,
+    "hoehe": 869
+  },
+  "ausschnitt": [
+    0.1785,
+    0.8942
+  ],
+  "masse": {
+    "en": {
+      "breite": 1700,
+      "hoehe": 1746,
+      "vorschau": {
+        "breite": 1100,
+        "hoehe": 810
+      },
+      "ausschnitt": [
+        0.1918,
+        0.909
+      ]
+    }
+  },
+  "texte": {
+    "de": {
+      "titel": "Wie stark sind Ausländer überrepräsentiert? Das hängt davon ab, wie man rechnet",
+      "untertitel": "Kriminalitätsraten von Ausländern in Deutschland 2025 im Vergleich zu Deutschen (1×), schrittweise bereinigt um Wohnsitz, Alter und Geschlecht.",
+      "hinweise": [
+        "Kriminalitätsrate heißt hier: Tatverdächtige laut Polizeilicher Kriminalstatistik je Einwohner, Personen ab 8 Jahren. 3× bedeutet: dreimal so viele Tatverdächtige je Einwohner wie bei Deutschen.",
+        "„Nur mit Wohnsitz in Deutschland“ lässt zum Beispiel Touristen weg, weil sie nicht zu den Einwohnern zählen. „Alters- und geschlechtsbereinigt“ berücksichtigt, dass Ausländer im Schnitt [jünger und häufiger männlich](grafik:altersaufbau) sind.",
+        "Ausländerrechtliche Verstöße sind nicht enthalten, weil sie fast nur Ausländer begehen können.",
+        "Bei „Vergewaltigung, sexuelle Übergriffe und Belästigung“ sind sexueller Missbrauch von Kindern und pornografische Inhalte nicht enthalten. Für alle Sexualdelikte zusammen ist der Abstand kleiner: 2,0× nur mit Wohnsitz in Deutschland, 1,5× zusätzlich alters- und geschlechtsbereinigt.",
+        "Auch der bereinigte Wert berücksichtigt weder [soziale Lage](grafik:einkommen-und-verdachtsrate) noch Wohnort, [Anzeigeverhalten](grafik:dunkelfeld-anzeigen) oder Kontrolldichte. Warum danach noch ein Unterschied bleibt, zeigt die Grafik nicht. Aus ihr folgt auch nicht, dass die Staatsbürgerschaft die Ursache ist."
+      ],
+      "quelle": "PKS Bundeskriminalamt, Berichtsjahr 2025, V1.0, T40/T50, Tatverdächtigenbelastungszahlen und Bevölkerungstabellen (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); eigene Berechnung."
+    },
+    "en": {
+      "titel": "How overrepresented are foreigners among crime suspects? It depends on how you calculate",
+      "untertitel": "Crime rates of foreigners in Germany in 2025 compared with Germans (1×), adjusted step by step for residence, age and sex.",
+      "hinweise": [
+        "Crime rate here means suspects recorded in the police crime statistics per resident, people aged 8 and over. 3× means three times as many suspects per resident as among Germans.",
+        "“Residents of Germany only” leaves out tourists, for example, because they do not count as residents. “Adjusted for age and sex” takes into account that foreigners are [younger on average and more often male](grafik:altersaufbau).",
+        "Immigration offences are excluded because almost only foreigners can commit them.",
+        "“Rape, sexual assault and harassment” does not include child sexual abuse or pornographic content. For all sexual offences together the gap is smaller: 2.0× for residents of Germany only, 1.5× when also adjusted for age and sex.",
+        "Even the adjusted figure does not take into account [social circumstances](grafik:einkommen-und-verdachtsrate), place of residence, [reporting behaviour](grafik:dunkelfeld-anzeigen) or intensity of policing. The chart does not show why a difference remains after adjustment. Nor does it follow that citizenship is the cause."
+      ],
+      "quelle": "PKS Bundeskriminalamt (police crime statistics), reporting year 2025, V1.0, T40/T50, suspect rates and population tables (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); own calculation.",
+      "adresse": "overrepresentation-step-by-step",
+      "seitentitel": "Do foreigners in Germany commit more crime? Rates compared",
+      "beschreibung": "How strongly foreigners are overrepresented among crime suspects in Germany depends on the calculation. Comparison for 2025.",
+      "stichworte": [
+        "All offences excluding immigration offences",
+        "All suspects",
+        "Assault",
+        "Drug offences",
+        "Fraud",
+        "Insult",
+        "Offences against life",
+        "Property damage",
+        "Rape, sexual assault and harassment",
+        "Robbery",
+        "Theft",
+        "also adjusted for age and sex",
+        "residents of Germany only",
+        "same as Germans"
+      ]
+    }
+  },
+  "quellen": [
+    {
+      "id": "bka_pks",
+      "anbieter": "Bundeskriminalamt",
+      "inhalt": "Polizeiliche Kriminalstatistik: Tabellen zu Tatverdächtigen, Opfern, Belastungszahlen und Bevölkerung",
+      "lizenz": "Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0)",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Änderungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
+      ],
+      "datenseite": "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
+    }
+  ],
+  "dateien": {
+    "de": {
+      "png": "ueberrepraesentation-schrittweise.png",
+      "svg": "ueberrepraesentation-schrittweise.svg",
+      "csv": "ueberrepraesentation-schrittweise.csv",
+      "vorschau": "ueberrepraesentation-schrittweise_vorschau.webp",
+      "teilen": "ueberrepraesentation-schrittweise_teilen.png"
+    },
+    "en": {
+      "png": "ueberrepraesentation-schrittweise_en.png",
+      "svg": "ueberrepraesentation-schrittweise_en.svg",
+      "csv": "ueberrepraesentation-schrittweise.csv",
+      "vorschau": "ueberrepraesentation-schrittweise_en_vorschau.webp",
+      "teilen": "ueberrepraesentation-schrittweise_en_teilen.png"
+    }
+  },
+  "pruefsummen": {
+    "ueberrepraesentation-schrittweise.csv": "00d923433b892ed576e03daf94df8f1b0d7f4b50f6323324a4a998f5f67cf627",
+    "ueberrepraesentation-schrittweise.png": "e143bd84cbb93642d08683825194360aa0f0d0ac9c48e249fba26e5df33f995f",
+    "ueberrepraesentation-schrittweise.svg": "ee8a4884fb67831f0ec3bf8841af3321cb65f6509701c51900a2ee2bdf867a19",
+    "ueberrepraesentation-schrittweise_en.png": "e184e23311ba14d2e10aa08be52ea338b0d59972835b699496f0799d702ed958",
+    "ueberrepraesentation-schrittweise_en.svg": "3505d7cc6324d9de6add26ec97ece8a5c348d36c9176b2c2f964d723adbcb3a4",
+    "ueberrepraesentation-schrittweise_en_teilen.png": "8b971458f5e1c792c07a318349650fb5669dc22cb05c2cdbb3d0f5c87643c916",
+    "ueberrepraesentation-schrittweise_en_vorschau.webp": "c39aca380f48d15dd8ec173688d599acf512ecec5d299ffb6b9cbf8112429586",
+    "ueberrepraesentation-schrittweise_teilen.png": "81dcb95038adfae508375f4fb2927e5ea5571168b7f336ebda2758514e165347",
+    "ueberrepraesentation-schrittweise_vorschau.webp": "785d2a60132ab8bd28fd96df72b7de9206398c58bf4fb3a3276a459112a6ce47"
+  }
+}

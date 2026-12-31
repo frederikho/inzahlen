@@ -1,0 +1,6 @@
+pandas>=2.2
+openpyxl>=3.1
+matplotlib>=3.8
+xlsxwriter>=3.1
+pillow>=10
+xlrd>=2.0

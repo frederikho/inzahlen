@@ -1,0 +1,128 @@
+{
+  "slug": "opfer-von-straftaten",
+  "name": "32_opfer_nach_straftat",
+  "stand": "2026-12-31",
+  "veroeffentlicht": "2026-12-31",
+  "breite": 1700,
+  "hoehe": 1222,
+  "vorschau": {
+    "breite": 1100,
+    "hoehe": 478
+  },
+  "ausschnitt": [
+    0.2332,
+    0.8376
+  ],
+  "masse": {
+    "en": {
+      "breite": 1700,
+      "hoehe": 1226,
+      "vorschau": {
+        "breite": 1100,
+        "hoehe": 455
+      },
+      "ausschnitt": [
+        0.2324,
+        0.8059
+      ]
+    }
+  },
+  "texte": {
+    "de": {
+      "titel": "Ausländer werden häufiger Opfer von Straftaten als Deutsche",
+      "untertitel": "Opfer je Einwohner in Deutschland 2023–2025: Ausländer im Vergleich zu Deutschen (1×).",
+      "hinweise": [
+        "Opfer erfasst die Polizei nur bei bestimmten Straftaten, vor allem bei Gewalt- und Sexualdelikten. Diebstahl und Betrug fehlen deshalb.",
+        "„Mord und Totschlag“ enthält auch Versuche und Tötung auf Verlangen. Bei „Vergewaltigung, sexuelle Übergriffe und Belästigung“ ist sexueller Missbrauch von Kindern nicht enthalten.",
+        "Über die Täter sagt die Grafik nichts aus. Eine andere Grafik zeigt, dass [Ausländergruppen mit höherer Kriminalitätsrate auch häufiger Opfer werden](grafik:opfer-und-verdacht-nach-staatsangehoerigkeit).",
+        "Die Jahre 2023 bis 2025 sind zusammengezählt, weil die Zahlen bei seltenen Taten wie Mord und Totschlag von Jahr zu Jahr schwanken.",
+        "Wer mehrmals Opfer wird, zählt mehrmals. Enthalten sind auch Menschen ohne Wohnsitz in Deutschland, aber nur Taten, von denen die Polizei weiß.",
+        "Alter, Geschlecht und Wohnort sind nicht berücksichtigt. Ausländer sind im Schnitt [jünger und häufiger männlich](grafik:altersaufbau). Auch das kann beeinflussen, wie oft jemand Opfer wird."
+      ],
+      "quelle": "PKS Bundeskriminalamt, Berichtsjahre 2023–2025, V1.0, Tabelle T911 (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); Statistisches Bundesamt (Destatis), Bevölkerungsfortschreibung auf Basis Zensus 2022, Berichtsjahre 2022–2024; eigene Berechnung."
+    },
+    "en": {
+      "titel": "Foreigners in Germany become victims of crime more often than Germans",
+      "untertitel": "Victims per resident of Germany, 2023–2025: foreigners compared with Germans (1×).",
+      "hinweise": [
+        "The police record victims only for certain offences, mainly violent and sexual offences. Theft and fraud are therefore missing.",
+        "“Murder and manslaughter” also includes attempts and killing on request. “Rape, sexual assault and harassment” does not include child sexual abuse.",
+        "The chart says nothing about the perpetrators. Another chart shows that [groups of foreigners with higher crime rates also become victims more often](grafik:opfer-und-verdacht-nach-staatsangehoerigkeit).",
+        "The years 2023 to 2025 are combined because the figures for rare offences such as murder and manslaughter fluctuate from year to year.",
+        "Anyone who becomes a victim several times is counted several times. People not resident in Germany are included, but only offences known to the police.",
+        "Age, sex and place of residence are not taken into account. Foreigners are [younger on average and more often male](grafik:altersaufbau). This can also influence how often someone becomes a victim."
+      ],
+      "quelle": "PKS Bundeskriminalamt (police crime statistics), reporting years 2023–2025, V1.0, table T911 (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); Federal Statistical Office of Germany (Destatis), Bevölkerungsfortschreibung (population estimates based on the 2022 census), reporting years 2022–2024; own calculation.",
+      "adresse": "victims-of-crime",
+      "seitentitel": "Foreigners as victims of crime in Germany, 2023–2025",
+      "beschreibung": "How often foreigners become victims of murder, assault, robbery and sexual offences compared with Germans.",
+      "stichworte": [
+        "All offences with recorded victims",
+        "Assault",
+        "Foreigners",
+        "Murder and manslaughter",
+        "Rape, sexual assault and harassment",
+        "Robbery",
+        "same as Germans"
+      ]
+    }
+  },
+  "quellen": [
+    {
+      "id": "bka_pks",
+      "anbieter": "Bundeskriminalamt",
+      "inhalt": "Polizeiliche Kriminalstatistik: Tabellen zu Tatverdächtigen, Opfern, Belastungszahlen und Bevölkerung",
+      "lizenz": "Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0)",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Änderungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
+      ],
+      "datenseite": "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
+    },
+    {
+      "id": "destatis",
+      "anbieter": "Statistisches Bundesamt (Destatis)",
+      "inhalt": "Ausländerzentralregister und Bevölkerungsfortschreibung (statistische Berichte)",
+      "lizenz": "Weiterverbreitung mit Quellenangabe gestattet",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Änderungen, Kürzungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.destatis.de/DE/Service/Impressum/copyright-allgemein.html"
+      ],
+      "datenseite": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/_inhalt.html"
+    }
+  ],
+  "dateien": {
+    "de": {
+      "png": "opfer-von-straftaten.png",
+      "svg": "opfer-von-straftaten.svg",
+      "csv": "opfer-von-straftaten.csv",
+      "vorschau": "opfer-von-straftaten_vorschau.webp",
+      "teilen": "opfer-von-straftaten_teilen.png"
+    },
+    "en": {
+      "png": "opfer-von-straftaten_en.png",
+      "svg": "opfer-von-straftaten_en.svg",
+      "csv": "opfer-von-straftaten.csv",
+      "vorschau": "opfer-von-straftaten_en_vorschau.webp",
+      "teilen": "opfer-von-straftaten_en_teilen.png"
+    }
+  },
+  "pruefsummen": {
+    "opfer-von-straftaten.csv": "2c8cfb5de6e7c875be7804c5b4d85434796ef16abcad4e84e032086c3eea49cf",
+    "opfer-von-straftaten.png": "ecafdb97ee315c9743e1ddab1e0889b9f0470f4d1167e39e87247ee7c25661b5",
+    "opfer-von-straftaten.svg": "203aaa9b01aae6c0ee9563d64e99912cd59f258a6b1ada89520048d0fcf08348",
+    "opfer-von-straftaten_en.png": "2ef3f460eb250c10952a578d228e7784ef6b9c1b4a4ccfd03c580cb4f451ae02",
+    "opfer-von-straftaten_en.svg": "11be60ba31a1cf7f404453fa0db45c1356c5de67ebb0c4828a9b7568d2ad182f",
+    "opfer-von-straftaten_en_teilen.png": "7fa1c8ca501e95c86ca1e9a247312e3240dcc4c366e94b7953068bd9c229fc3f",
+    "opfer-von-straftaten_en_vorschau.webp": "4eb965cf6b67b0189918763fae07ac1c8d945e28e98256e503362a3d3c26befc",
+    "opfer-von-straftaten_teilen.png": "afad4f69e2c5812a88d63b5f9778f5b828b837455c288cc294360d0b2795f3d2",
+    "opfer-von-straftaten_vorschau.webp": "5faf469360e79245080f9eb288d673bfdf74b9d90c0b1aee56316ec91980b39d"
+  }
+}

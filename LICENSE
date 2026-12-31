@@ -1,0 +1,30 @@
+Deutschland in Zahlen (inzahlen.org)
+
+1. Grafiken, Texte und eigene Daten
+
+Unsere Grafiken, unsere Texte und die von uns selbst zusammengestellten Daten
+stehen unter der Lizenz Creative Commons Namensnennung 4.0 International
+(CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+Bei der Weiterverwendung bitte „inzahlen.org“ nennen, auf die Lizenz verweisen
+und Änderungen kennzeichnen.
+
+2. Davon ausgenommen
+
+- Daten anderer Anbieter, auch wenn sie in unseren Grafiken und Tabellen stecken.
+  Für sie gelten die Bedingungen der Anbieter, siehe data/lizenzen.toml und
+  DATENQUELLEN.md. Einzelne Anbieter beschränken die gewerbliche Nutzung.
+- Schriften: IBM Plex Sans unter der SIL Open Font License 1.1, siehe
+  src/analysis/charts/fonts/.
+- src/website/public/count.js: Zählskript von GoatCounter, ISC-Lizenz laut
+  Dateikopf.
+- Name und Logo „Deutschland in Zahlen“ und „inzahlen.org“, außer als Teil einer
+  unveränderten Grafik und zur Namensnennung.
+
+3. Programmcode
+
+Alle Rechte vorbehalten. Herunterladen und Ausführen zum Nachprüfen ist erlaubt.
+
+4. Kontakt
+
+kontakt@inzahlen.org

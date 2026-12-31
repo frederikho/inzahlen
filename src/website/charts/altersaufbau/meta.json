@@ -1,0 +1,116 @@
+{
+  "slug": "altersaufbau",
+  "name": "11_altersaufbau",
+  "stand": "2026-12-31",
+  "veroeffentlicht": "2026-12-31",
+  "breite": 1700,
+  "hoehe": 1368,
+  "vorschau": {
+    "breite": 1100,
+    "hoehe": 540
+  },
+  "ausschnitt": [
+    0.2448,
+    0.855
+  ],
+  "masse": {
+    "en": {
+      "breite": 1700,
+      "hoehe": 1418,
+      "vorschau": {
+        "breite": 1100,
+        "hoehe": 540
+      },
+      "ausschnitt": [
+        0.2714,
+        0.8601
+      ]
+    }
+  },
+  "texte": {
+    "de": {
+      "titel": "Ausländer in Deutschland sind häufiger jung und männlich als Deutsche",
+      "untertitel": "Altersaufbau nach Staatsbürgerschaft, Ende 2025. Es gibt Ausnahmen wie Thailand. Junge Männer werden bei Deutschen wie Ausländern weit häufiger verdächtigt als Ältere und Frauen.",
+      "hinweise": [
+        "Die drei Länder sind ausgewählte Beispiele. Unter den Staatsbürgerschaften mit mindestens 50.000 Personen in Deutschland hat Afghanistan den höchsten Anteil von Männern zwischen 15 und 34 Jahren (36 %) und Thailand den niedrigsten (5 %). Bei Deutschen sind es 10 %.",
+        "Der Überschuss zeigt, um wie viel ein Geschlecht das andere in derselben Altersgruppe übersteigt. Insgesamt sind 52 % der Ausländer und 49 % der Deutschen Männer oder Jungen.",
+        "87 % der Menschen mit thailändischer Staatsbürgerschaft in Deutschland [sind Frauen](grafik:maenner-und-frauen-nach-staatsangehoerigkeit).",
+        "Der Altersaufbau ist wichtig, um [Kriminalitätsraten zu vergleichen](grafik:alters-und-geschlechtsbereinigte-raten): [Junge Männer](grafik:deutsche-nach-alter-und-geschlecht) werden bei Deutschen wie bei Ausländern weit häufiger verdächtigt als Ältere und Frauen.",
+        "Gezählt wird nach Staatsbürgerschaft, nicht nach Migrationshintergrund: Auch in Deutschland geborene Menschen ohne deutsche Staatsbürgerschaft zählen als Ausländer. Wer eingebürgert ist oder neben einer anderen die deutsche Staatsbürgerschaft hat, zählt als deutsch.",
+        "Die Zahlen für Ausländer stammen aus dem Ausländerzentralregister, die für Deutsche aus der Bevölkerungsfortschreibung."
+      ],
+      "quelle": "Statistisches Bundesamt (Destatis), Ausländische Bevölkerung (Ausländerzentralregister), Berichtsjahr 2025 und Bevölkerungsfortschreibung auf Basis Zensus 2022, Berichtsjahr 2025. Eigene Berechnungen."
+    },
+    "en": {
+      "titel": "Foreigners in Germany are more often young and male than Germans",
+      "untertitel": "Age structure by citizenship, end of 2025. There are exceptions such as Thailand. Among Germans and foreigners alike, young men are suspected of crimes far more often than older people and women.",
+      "hinweise": [
+        "The three countries are selected examples. Among citizenships with at least 50,000 people in Germany, Afghanistan has the highest share of men aged 15 to 34 (36%) and Thailand the lowest (5%). Among Germans it is 10%.",
+        "The surplus shows by how much one sex outnumbers the other within the same age group. Overall, 52% of foreigners and 49% of Germans are men or boys.",
+        "87% of people with Thai citizenship in Germany [are women](grafik:maenner-und-frauen-nach-staatsangehoerigkeit).",
+        "Age structure matters when [comparing crime rates](grafik:alters-und-geschlechtsbereinigte-raten): among Germans and foreigners alike, [young men](grafik:deutsche-nach-alter-und-geschlecht) are suspected far more often than older people and women.",
+        "People are counted by citizenship, not by migrant background: people born in Germany without German citizenship count as foreigners. Anyone who has been naturalised, or who holds German citizenship alongside another, counts as German.",
+        "The figures for foreigners come from the Central Register of Foreigners; those for Germans come from the official population estimates."
+      ],
+      "quelle": "Federal Statistical Office of Germany (Destatis), Ausländische Bevölkerung (Central Register of Foreigners), reporting year 2025 and Bevölkerungsfortschreibung (population estimates based on the 2022 census), reporting year 2025. Own calculations.",
+      "adresse": "age-structure",
+      "seitentitel": "Age structure of Germans and foreigners in Germany",
+      "beschreibung": "Share of each age group by sex at the end of 2025: Germans compared with foreigners and three selected citizenships.",
+      "stichworte": [
+        "Afghanistan",
+        "Algeria",
+        "All foreigners",
+        "Foreigners",
+        "Germans",
+        "Germany",
+        "Men",
+        "Thailand",
+        "Women",
+        "of which surplus of one sex"
+      ]
+    }
+  },
+  "quellen": [
+    {
+      "id": "destatis",
+      "anbieter": "Statistisches Bundesamt (Destatis)",
+      "inhalt": "Ausländerzentralregister und Bevölkerungsfortschreibung (statistische Berichte)",
+      "lizenz": "Weiterverbreitung mit Quellenangabe gestattet",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Änderungen, Kürzungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.destatis.de/DE/Service/Impressum/copyright-allgemein.html"
+      ],
+      "datenseite": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/_inhalt.html"
+    }
+  ],
+  "dateien": {
+    "de": {
+      "png": "altersaufbau.png",
+      "svg": "altersaufbau.svg",
+      "csv": "altersaufbau.csv",
+      "vorschau": "altersaufbau_vorschau.webp",
+      "teilen": "altersaufbau_teilen.png"
+    },
+    "en": {
+      "png": "altersaufbau_en.png",
+      "svg": "altersaufbau_en.svg",
+      "csv": "altersaufbau.csv",
+      "vorschau": "altersaufbau_en_vorschau.webp",
+      "teilen": "altersaufbau_en_teilen.png"
+    }
+  },
+  "pruefsummen": {
+    "altersaufbau.csv": "0a5411308c8b8c53a993e3e4535633d8404528e27fc12864f9257e97aaf0d0c3",
+    "altersaufbau.png": "cffd3ee8c15262a8f9afe0df1a18d86e48ce8ef25e3dd0b597ca849c25bae0cc",
+    "altersaufbau.svg": "776620fc2557d0e162d9fd41d7472f5d044a817eaf77af6dfe1d827dbfa3ab53",
+    "altersaufbau_en.png": "5ed5e67897d749df660e57fb3bff13e418afd93697da898e505398ebc56c29fd",
+    "altersaufbau_en.svg": "f1c6622c1424ba79d07ffba9100d87dde081591695df68e49370748e196c7ebf",
+    "altersaufbau_en_teilen.png": "c1a08d6bc9f17704917f2ac3a6c346bee7cb69e0d57a646b886e44b5d934d937",
+    "altersaufbau_en_vorschau.webp": "4edd9e79437b38eadbf3ca52082250dfbd8749eabc118287a2f439dfd25313c9",
+    "altersaufbau_teilen.png": "fc30e69301f8e890ee06c204e743ef60c2c5ebdfad1e530df5e646cc68ecb6b5",
+    "altersaufbau_vorschau.webp": "98ced86405626e6ccf293da1409b3e351dd3801ad255f6cbd3dd3c9b6ee58bb2"
+  }
+}

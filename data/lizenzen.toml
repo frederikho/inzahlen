@@ -1,0 +1,346 @@
+# Lizenzregister: welche Daten wir öffentlich anbieten dürfen und warum.
+#
+# Von Hand gepflegt. src/analysis/lizenzen.py prüft die Vollständigkeit und
+# erzeugt daraus DATENQUELLEN.md. Keine Rechtsberatung.
+#
+# roh       dürfen wir die unveränderten Originaldateien selbst anbieten?
+# auszuege  dürfen wir daraus abgeleitete Tabellen im Repository anbieten?
+# datenseite      optional: wo Leser die Originaldaten finden; steht auf der Grafikseite
+# pflichthinweis  optional: Satz, den der Anbieter verlangt; steht im Wortlaut auf der Grafikseite
+# bedingungen     erscheinen bei Grafiken mit CSV für alle, die die Daten weiterverwenden
+# Werte     "ja" | "nein" | "ungeklaert" | "entfaellt" (eigene Daten)
+# "ja" nur mit Beleg. Im Zweifel "ungeklaert"; das zählt wie "nein".
+
+[[quelle]]
+id = "bka_pks"
+anbieter = "Bundeskriminalamt"
+inhalt = "Polizeiliche Kriminalstatistik: Tabellen zu Tatverdächtigen, Opfern, Belastungszahlen und Bevölkerung"
+datenseite = "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
+rohdateien = ["bka_bevoelkerung_*.xlsx", "bka_t61_*.xlsx", "bka_t62_*.xlsx", "bka_t911_*.xlsx", "bka_tvbz_*.xlsx", "bka_zeitreihe_*.xlsx"]
+tabellen = [
+    "data/processed/pks_zeitreihe.csv",
+    "data/processed/tvbz.csv",
+    "data/processed/tvbz_bevoelkerung.csv",
+    "data/processed/tatverdaechtige_nationalitaet.csv",
+    "data/processed/opfer_nationalitaet.csv",
+    "data/processed/verurteilte.csv",
+    "data/original/PKS_2025_2024_2023.xlsx",
+    "data/processed/PKS_2025_2024_2023_bereinigt.xlsx",
+]
+roh = "ja"
+auszuege = "ja"
+lizenz = "Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0)"
+begruendung = "Der Nutzungshinweis zu den PKS-Tabellen nennt diese Lizenz. Sie erlaubt Weitergabe und Bearbeitung, auch gewerblich. Das allgemeine Impressum des BKA ist strenger (Kopien nur privat); wir halten den speziellen Hinweis zur PKS für maßgeblich."
+namensnennung = "PKS Bundeskriminalamt, Berichtsjahr, Version (steht im Tabellenkopf); dl-de/by-2-0, https://www.govdata.de/dl-de/by-2-0; Verweis auf den Datensatz"
+bedingungen = ["Änderungen und eigene Berechnungen kennzeichnen"]
+offen = [
+    "Den Nutzungshinweis haben wir auf der Seite zum Jahrgang 2025 gelesen, nicht an jeder einzelnen Tabelle.",
+    "Für die Originaldatei ist nicht dokumentiert, wer sie zusammengestellt hat; geprüft sind nur ihre Werte gegen BKA und Destatis.",
+]
+belege = [
+    { quelle = "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html", wortlaut = "Die Nutzung der Daten (vollständig oder auszugsweise) ist nur mit Quellenangabe (PKS Bundeskriminalamt, Angabe des Berichtsjahres, Angabe der Version) zulässig. Es gilt die Datenlizenz Deutschland - Namensnennung - Version 2.0" },
+    { quelle = "https://www.govdata.de/dl-de/by-2-0" },
+    { quelle = "https://www.bka.de/DE/Service/Impressum/impressum_node.html (strengerer allgemeiner Hinweis)" },
+]
+geprueft = 2026-11-28
+
+[[quelle]]
+id = "bka_lagebild"
+anbieter = "Bundeskriminalamt"
+inhalt = "Lagebild Geschlechtsspezifisch gegen Frauen gerichtete Straftaten 2025 (PDF); Zahlen von Hand übertragen"
+datenseite = "https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/JahresberichteUndLagebilder/StraftatenGegenFrauen/StraftatengegenFrauenBLB2025.pdf?__blob=publicationFile&v=2"
+rohdateien = ["bka_lagebild_*.pdf"]
+tabellen = [
+    "data/processed/opfer_lagebild.csv",
+]
+roh = "ja"
+auszuege = "ja"
+lizenz = "Nachdruck und Vervielfältigung mit Quellenangabe"
+begruendung = "Das Impressum im PDF erlaubt die Vervielfältigung, auch auszugsweise, mit Quellenangabe."
+namensnennung = "Bundeskriminalamt (Lagebild Geschlechtsspezifisch gegen Frauen gerichtete Straftaten 2025, Seite X)"
+bedingungen = ["nicht verkaufen (die Publikation ist laut Impressum nicht zum Verkauf bestimmt)"]
+belege = [
+    { quelle = "Impressum der Datei bka_lagebild_frauen_2025.pdf", wortlaut = "Nachdruck und sonstige Vervielfältigung, auch auszugsweise, nur mit Quellenangabe des Bundeskriminalamtes" },
+]
+geprueft = 2026-11-28
+
+[[quelle]]
+id = "destatis"
+anbieter = "Statistisches Bundesamt (Destatis)"
+inhalt = "Ausländerzentralregister und Bevölkerungsfortschreibung (statistische Berichte)"
+datenseite = "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/_inhalt.html"
+rohdateien = ["destatis_*.xlsx"]
+tabellen = [
+    "data/processed/straftaten_seit_2007.csv",
+    "data/processed/bevoelkerung_alter.csv",
+    "data/processed/bevoelkerung_merkmale.csv",
+    "data/processed/bevoelkerung_zeitreihe.csv",
+    "data/original/PKS_2025_2024_2023.xlsx",
+    "data/processed/PKS_2025_2024_2023_bereinigt.xlsx",
+]
+roh = "ja"
+auszuege = "ja"
+lizenz = "Weiterverbreitung mit Quellenangabe gestattet"
+begruendung = "Impressum der Dateien und Copyright-Seite erlauben Vervielfältigung und Verbreitung, auch gewerblich."
+namensnennung = "Statistisches Bundesamt (Destatis), Titel des Berichts, Jahr"
+bedingungen = ["Änderungen, Kürzungen und eigene Berechnungen kennzeichnen"]
+belege = [
+    { quelle = "https://www.destatis.de/DE/Service/Impressum/copyright-allgemein.html", wortlaut = "Vervielfältigung und Verbreitung, auch auszugsweise, mit Quellennachweis gestattet." },
+    { quelle = "https://www.destatis.de/DE/Service/Impressum/copyright-allgemein.html", wortlaut = "Die Weiterverwendung ist sowohl für nicht gewerbliche als auch gewerbliche Zwecke erlaubt." },
+]
+geprueft = 2026-11-28
+
+[[quelle]]
+id = "destatis_strafverfolgung"
+anbieter = "Statistisches Bundesamt (Destatis)"
+inhalt = "Strafverfolgungsstatistik: rechtskräftig Verurteilte nach Staatsangehörigkeit und Straftat (statistische Berichte)"
+datenseite = "https://www.destatis.de/DE/Themen/Staat/Justiz-Rechtspflege/Publikationen/_publikationen-innen-strafverfolgung.html"
+rohdateien = ["strafverfolgung_destatis_*.xlsx"]
+tabellen = [
+    "data/processed/verurteilte.csv",
+    "data/processed/straftaten_seit_2007.csv",
+]
+roh = "ja"
+auszuege = "ja"
+lizenz = "Weiterverbreitung mit Quellenangabe gestattet"
+begruendung = "Impressum der Dateien und Copyright-Seite erlauben Vervielfältigung und Verbreitung, auch auszugsweise und gewerblich."
+namensnennung = "Statistisches Bundesamt (Destatis), Titel des Berichts, Jahr"
+bedingungen = ["Änderungen, Kürzungen und eigene Berechnungen kennzeichnen"]
+belege = [
+    { quelle = "Impressumsblatt in strafverfolgung_destatis_2024.xlsx und _2025.xlsx", wortlaut = "Vervielfältigung und Verbreitung, auch auszugsweise, mit Quellenangabe gestattet." },
+    { quelle = "https://www.destatis.de/DE/Service/Impressum/copyright-allgemein.html", wortlaut = "Die Weiterverwendung ist sowohl für nicht gewerbliche als auch gewerbliche Zwecke erlaubt." },
+]
+geprueft = 2026-12-29
+
+[[quelle]]
+id = "arbeitsagentur"
+anbieter = "Statistik der Bundesagentur für Arbeit"
+inhalt = "Beschäftigte, Entgelte und Arbeitslose nach Staatsangehörigkeit"
+datenseite = "https://statistik.arbeitsagentur.de"
+rohdateien = ["ba_*.xlsx"]
+tabellen = [
+    "data/processed/arbeitsmarkt.csv",
+]
+roh = "ungeklaert"
+auszuege = "ja"
+lizenz = "Eigene Nutzungsbedingungen im Impressumsblatt jeder Datei; zwei Fassungen"
+begruendung = "Weitergabe mit Quellenangabe ist erlaubt, auch auszugsweise; eigene Berechnungen sind erlaubt. Ungeklärt ist, ob wir die Dateien selbst anbieten dürfen: Die ältere Fassung verlangt bei Zugänglichmachung im Internet die Form einer Verlinkung."
+namensnennung = "Statistik der Bundesagentur für Arbeit, mit Link auf https://statistik.arbeitsagentur.de"
+bedingungen = [
+    "Inhalte nicht verändern oder verfälschen; eigene Berechnungen kennzeichnen",
+    "ältere Fassung: gewerbliche Nutzung bedarf der Genehmigung (ausgenommen Presse, Rundfunk, Fernsehen, wissenschaftliche Publikationen); eine eigene Lizenz darf diese Daten nicht dafür freigeben",
+]
+offen = ["Bei der Bundesagentur nachfragen, ob die Dateien archiviert werden dürfen."]
+belege = [
+    { quelle = "Impressumsblatt in ba_arbeitslose_202312/202412/202512.xlsx und ba_beschaeftigte_202312.xlsx", wortlaut = "Im Falle einer Zugänglichmachung im Internet soll dies in Form einer Verlinkung auf die Homepage der Statistik der Bundesagentur für Arbeit erfolgen." },
+    { quelle = "Impressumsblatt in ba_beschaeftigte_202412/202512.xlsx", wortlaut = "Daten und Tabellen dürfen uneingeschränkt verwendet werden. Informationen dürfen (auch auszugsweise) gespeichert und mit Quellenangabe weitergegeben, vervielfältigt und verbreitet werden." },
+]
+geprueft = 2026-11-28
+
+[[quelle]]
+id = "pew_religion"
+anbieter = "Pew Research Center, über Our World in Data"
+inhalt = "Muslim- und Christenanteil je Staat"
+datenseite = "https://www.pewresearch.org/dataset/dataset-of-global-religious-composition-estimates-for-2010-and-2020/"
+rohdateien = ["owid_muslim_*.csv", "owid_christ_*.csv"]
+tabellen = [
+    "data/processed/muslimanteil.csv",
+]
+roh = "nein"
+auszuege = "ungeklaert"
+lizenz = "Nutzungsbedingungen von Pew"
+begruendung = "Pew untersagt, Inhalte ganz oder in wesentlichen Teilen ohne schriftliche Erlaubnis zu spiegeln oder neu zu veröffentlichen. Ob unser Auszug (zwei Religionen, alle Staaten) darunter fällt, ist offen."
+namensnennung = "Pew Research Center (2025), Global Religious Composition Estimates for 2010 and 2020, bearbeitet von Our World in Data"
+bedingungen = ["Haftungsausschluss beifügen (Feld pflichthinweis)"]
+pflichthinweis = "Pew Research Center bears no responsibility for the analyses or interpretations of the data presented here. The opinions expressed herein, including any implications for policy, are those of the author and not of Pew Research Center."
+offen = ["Bei Pew nach Erlaubnis für den Auszug fragen oder ihn nicht mitveröffentlichen; Grafiken damit erscheinen nur als Bild (entschieden am 29.12.2026)."]
+belege = [
+    { quelle = "https://www.pewresearch.org/about/terms-and-conditions/", wortlaut = "Under no circumstances may the Content be reproduced in principal part, mirrored, catalogued" },
+    { quelle = "https://www.pewresearch.org/dataset/dataset-of-global-religious-composition-estimates-for-2010-and-2020/" },
+]
+geprueft = 2026-11-28
+
+[[quelle]]
+id = "us_census"
+anbieter = "U.S. Census Bureau"
+inhalt = "American Community Survey, Mikrodaten 2020–2024; veröffentlicht wird nur eine verdichtete Tabelle"
+datenseite = "https://www.census.gov/programs-surveys/acs/microdata.html"
+rohdateien = ["census_*"]
+tabellen = [
+    "data/processed/usa_acs_zellen.csv",
+    "data/processed/usa_acs_geschlecht.csv",
+]
+roh = "ungeklaert"
+auszuege = "ja"
+lizenz = "kein Lizenztext belegt"
+begruendung = "Die Zitierregeln sehen eigene Berechnungen mit den Daten ausdrücklich vor und verlangen die Nennung als Quelle. Für das Weiterverbreiten der Originaldatei haben wir keinen Text gefunden. Sie ist außerdem mit 2,1 GiB zu groß für einen GitHub-Release (unter 2 GiB je Datei) und beim Census abrufbar."
+namensnennung = "U.S. Census Bureau, American Community Survey 5-Year Public Use Microdata Sample 2020–2024"
+bedingungen = ["keine Personen oder Haushalte identifizieren", "eigene Auswertung als solche kennzeichnen"]
+belege = [
+    { quelle = "https://www.census.gov/about/policies/citation.html", wortlaut = "should cite the Census Bureau as the source of the original data only" },
+    { quelle = "https://www.census.gov/data/developers/about/terms-of-service.html (Bedingungen der API; Verbot der Identifizierung)" },
+    { quelle = "https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases (Größengrenze)" },
+]
+geprueft = 2026-11-28
+
+[[quelle]]
+id = "eigene"
+anbieter = "dieses Projekt"
+inhalt = "Länderliste mit Staatsangehörigkeitsschlüsseln, ISO-Codes und Ländergruppen"
+rohdateien = []
+tabellen = [
+    "data/processed/laender.csv",
+]
+roh = "entfaellt"
+auszuege = "entfaellt"
+lizenz = "CC BY 4.0 (eigene Zusammenstellung)"
+begruendung = "Eigene Zusammenstellung einzelner Zuordnungen (amtlicher Schlüssel, ISO-Codes, Gruppen nach Bundesagentur für Arbeit)."
+namensnennung = "inzahlen.org, https://creativecommons.org/licenses/by/4.0/"
+belege = []
+geprueft = 2026-11-28
+
+[[quelle]]
+id = "kfn_anzeige"
+anbieter = "Kriminologisches Forschungsinstitut Niedersachsen (KFN)"
+inhalt = "Forschungsberichte 107, 144 und 171 (PDF); einzelne Anzeigequoten von Hand übertragen"
+rohdateien = ["kfn_fb*.pdf"]
+tabellen = [
+    "data/processed/anzeigequoten.csv",
+    "data/processed/anzeigefaktoren.csv",
+    "data/processed/opferanteile.csv",
+]
+roh = "nein"
+auszuege = "ja"
+lizenz = "alle Rechte vorbehalten (Berichte 144 und 171); Bericht 107 ohne gefundenen Rechtehinweis"
+begruendung = "Übertragen werden nur einzelne Zahlenwerte mit Fundstelle, keine Texte, Grafiken oder ganzen Tabellen. Einzelne Zahlen sind nach unserer Einschätzung keine persönliche geistige Schöpfung (§ 2 Abs. 2 UrhG) und kein wesentlicher Teil einer Datenbank (§ 87b UrhG); Entscheidung des Projekts vom 07.12.2026, keine Rechtsberatung. Für die Dokumente selbst gilt: Die Berichte 144 und 171 verbieten Nachdruck und die Aufnahme in Online-Dienste ohne Zustimmung. Im Bericht 107 und im Impressum der Website steht keine Erlaubnis zur Weitergabe."
+namensnennung = "Autorinnen und Autoren, Jahr, KFN-Forschungsbericht Nummer, Seite"
+offen = [
+    "Die Einschätzung zu Einzelwerten ist nicht anwaltlich geprüft; §§ 60a–60c und § 63 UrhG sowie Vertragsbedingungen der Bezugsquelle sind nicht abschließend bewertet.",
+]
+belege = [
+    { quelle = "https://www.gesetze-im-internet.de/urhg/__2.html", wortlaut = "Werke im Sinne dieses Gesetzes sind nur persönliche geistige Schöpfungen." },
+    { quelle = "https://www.gesetze-im-internet.de/urhg/__87b.html", wortlaut = "die Datenbank insgesamt oder einen nach Art oder Umfang wesentlichen Teil der Datenbank" },
+    { quelle = "Rückseite des Titels in kfn_fb144.pdf und kfn_fb171.pdf", wortlaut = "Alle Rechte vorbehalten. Nachdruck, fotomechanische Wiedergabe, Aufnahme in Online-Dienste und Internet sowie Vervielfältigung auf Datenträgern wie CD-ROM etc. nur nach schriftlicher Zustimmung des Rechteinhabers." },
+    { quelle = "https://kfn.de/impressum/ (Fußzeile; kein Abschnitt zu Nutzungsrechten)", wortlaut = "© Kriminologisches Forschungsinstitut Niedersachsen e. V." },
+]
+geprueft = 2026-12-07
+
+[[quelle]]
+id = "gutachten_gewalt_2018"
+anbieter = "Pfeiffer, Baier, Kliem (Gutachten im Auftrag des Bundesfamilienministeriums)"
+inhalt = "Zur Entwicklung der Gewalt in Deutschland, Januar 2018 (PDF); einzelne Anzeigequoten von Hand übertragen"
+datenseite = "https://www.bmbfsfj.bund.de/resource/blob/121226/0509c2c7fc392aa88766bdfaeaf9d39b/gutachten-zur-entwicklung-der-gewalt-in-deutschland-data.pdf"
+rohdateien = ["gutachten_gewalt_*.pdf"]
+tabellen = [
+    "data/processed/anzeigequoten.csv",
+    "data/processed/anzeigefaktoren.csv",
+    "data/processed/opferanteile.csv",
+]
+roh = "nein"
+auszuege = "ja"
+lizenz = "keine Erlaubnis gefunden; Impressum des Ministeriums verlangt schriftliche Zustimmung"
+begruendung = "Übertragen werden nur einzelne Zahlenwerte mit Fundstelle, keine Texte, Grafiken oder ganzen Tabellen. Einzelne Zahlen sind nach unserer Einschätzung keine persönliche geistige Schöpfung (§ 2 Abs. 2 UrhG) und kein wesentlicher Teil einer Datenbank (§ 87b UrhG); Entscheidung des Projekts vom 07.12.2026, keine Rechtsberatung. Für die Dokumente selbst gilt: Im Gutachten haben wir keinen Rechtehinweis gefunden. Das Impressum der Website, die es anbietet, erlaubt die Verwertung von Texten und Grafiken nur mit schriftlicher Zustimmung."
+namensnennung = "Pfeiffer/Baier/Kliem 2018, Zur Entwicklung der Gewalt in Deutschland, Seite"
+offen = [
+    "Ob die Rechte beim Ministerium, bei den Autoren oder ihrer Hochschule liegen, ist nicht geklärt.",
+    "Die Einschätzung zu Einzelwerten ist nicht anwaltlich geprüft; §§ 60a–60c und § 63 UrhG sowie Vertragsbedingungen der Bezugsquelle sind nicht abschließend bewertet.",
+]
+belege = [
+    { quelle = "https://www.gesetze-im-internet.de/urhg/__2.html", wortlaut = "Werke im Sinne dieses Gesetzes sind nur persönliche geistige Schöpfungen." },
+    { quelle = "https://www.gesetze-im-internet.de/urhg/__87b.html", wortlaut = "die Datenbank insgesamt oder einen nach Art oder Umfang wesentlichen Teil der Datenbank" },
+    { quelle = "https://www.bmbfsfj.bund.de/bmbfsfj/impressum-99480, Abschnitt Urheberrecht", wortlaut = "Eine Vervielfältigung, Bearbeitung, Verbreitung oder Verwertung von Grafiken, Bildern, Tondokumenten, Videosequenzen und Texten ist ohne schriftliche Zustimmung des Bundesfamilienministeriums nicht gestattet." },
+]
+geprueft = 2026-12-07
+
+[[quelle]]
+id = "mansel_albrecht_2003"
+anbieter = "Mansel und Albrecht (Nomos; bezogen über JSTOR)"
+inhalt = "Die Ethnie des Täters als ein Prädiktor für das Anzeigeverhalten, Soziale Welt 54, 2003 (PDF); einzelne Werte von Hand übertragen"
+datenseite = "https://www.jstor.org/stable/40878419"
+rohdateien = ["mansel_albrecht_*.pdf"]
+tabellen = [
+    "data/processed/anzeigequoten.csv",
+    "data/processed/anzeigefaktoren.csv",
+]
+roh = "nein"
+auszuege = "ja"
+lizenz = "urheberrechtlich geschützt; Nutzung über JSTOR zu deren Bedingungen"
+begruendung = "Übertragen werden nur einzelne Zahlenwerte mit Fundstelle, keine Texte, Grafiken oder ganzen Tabellen. Einzelne Zahlen sind nach unserer Einschätzung keine persönliche geistige Schöpfung (§ 2 Abs. 2 UrhG) und kein wesentlicher Teil einer Datenbank (§ 87b UrhG); Entscheidung des Projekts vom 07.12.2026, keine Rechtsberatung. Für die Dokumente selbst gilt: Die JSTOR-Bedingungen erlauben Forschung ohne gewerblichen Zweck und das Verlinken, aber nicht, Inhalte auf offenen Websites anzubieten. Die Datei wird nicht weitergegeben."
+namensnennung = "Mansel, J. / Albrecht, G. (2003), Soziale Welt 54, S. 339–372, https://www.jstor.org/stable/40878419"
+offen = [
+    "Rechtebedingungen des Verlags nicht gelesen.",
+    "Die Einschätzung zu Einzelwerten ist nicht anwaltlich geprüft; §§ 60a–60c und § 63 UrhG sowie Vertragsbedingungen der Bezugsquelle sind nicht abschließend bewertet.",
+]
+belege = [
+    { quelle = "https://www.gesetze-im-internet.de/urhg/__2.html", wortlaut = "Werke im Sinne dieses Gesetzes sind nur persönliche geistige Schöpfungen." },
+    { quelle = "https://www.gesetze-im-internet.de/urhg/__87b.html", wortlaut = "die Datenbank insgesamt oder einen nach Art oder Umfang wesentlichen Teil der Datenbank" },
+    { quelle = "https://about.jstor.org/terms/, Abschnitt 3 What can I do with Content?", wortlaut = "You may use Content for research activities, including downloading or printing Content in reasonable amounts for non-commercial, scholarly purposes" },
+    { quelle = "https://about.jstor.org/terms/, verbotene Nutzungen", wortlaut = "by incorporating Content items into open websites or databases" },
+]
+geprueft = 2026-12-07
+
+[[quelle]]
+id = "schwind_2001"
+anbieter = "Schwind u. a. (Luchterhand; Reihe Polizei + Forschung des Bundeskriminalamts)"
+inhalt = "Kriminalitätsphänomene im Langzeitvergleich am Beispiel einer deutschen Großstadt, 2001 (PDF); eine Übersicht von Hand übertragen"
+rohdateien = ["schwind_*.pdf"]
+tabellen = [
+    "data/processed/anzeigequoten.csv",
+    "data/processed/anzeigefaktoren.csv",
+]
+roh = "nein"
+auszuege = "ja"
+lizenz = "alle Rechte vorbehalten"
+begruendung = "Übertragen werden nur einzelne Zahlenwerte mit Fundstelle, keine Texte, Grafiken oder ganzen Tabellen. Einzelne Zahlen sind nach unserer Einschätzung keine persönliche geistige Schöpfung (§ 2 Abs. 2 UrhG) und kein wesentlicher Teil einer Datenbank (§ 87b UrhG); Entscheidung des Projekts vom 07.12.2026, keine Rechtsberatung. Für die Dokumente selbst gilt: Der Rechtehinweis im Buch untersagt jede Verwertung außerhalb der Grenzen des Urheberrechtsgesetzes ohne Zustimmung des Verlags."
+namensnennung = "Schwind, H.-D. u. a. (2001), Übersicht und Seite, Luchterhand"
+offen = [
+    "Die Einschätzung zu Einzelwerten ist nicht anwaltlich geprüft; §§ 60a–60c und § 63 UrhG sowie Vertragsbedingungen der Bezugsquelle sind nicht abschließend bewertet.",
+]
+belege = [
+    { quelle = "https://www.gesetze-im-internet.de/urhg/__2.html", wortlaut = "Werke im Sinne dieses Gesetzes sind nur persönliche geistige Schöpfungen." },
+    { quelle = "https://www.gesetze-im-internet.de/urhg/__87b.html", wortlaut = "die Datenbank insgesamt oder einen nach Art oder Umfang wesentlichen Teil der Datenbank" },
+    { quelle = "Impressum des Buchs (schwind_2001.pdf)", wortlaut = "Jede Verwertung außerhalb der engen Grenzen des Urheberrechtsgesetzes ist ohne Zustimmung des Verlages unzulässig und strafbar." },
+]
+geprueft = 2026-12-07
+
+[[quelle]]
+id = "reichsstatistik"
+anbieter = "Kaiserliches Statistisches Amt und Statistisches Reichsamt"
+inhalt = "Statistische Jahrbücher für das Deutsche Reich 1903 (S. 206 f.), 1908 (S. 258 f.), 1914 (S. 2, 332 f.), 1934 (S. 42 f.), 1936 (S. 52 f., 56 f.), 1937 (S. 54 f.), 1938 (S. 58 f.), 1939/40 (S. 625) und 1941/42 (S. 84 f., 88 f.), Statistik des Deutschen Reichs Band 451 (Scans der Universitätsbibliothek Mannheim); Zahlen von Hand übertragen"
+datenseite = "https://digi.bib.uni-mannheim.de/fileadmin/statjahrb/"
+rohdateien = ["reichsstatistik_*.pdf"]
+tabellen = [
+    "data/processed/kaiserreich_auslaender.csv",
+    "data/processed/kaiserreich_straftaten.csv",
+]
+roh = "ungeklaert"
+auszuege = "ja"
+lizenz = "Schutzfrist abgelaufen (amtliche Werke ohne genannten Urheber, erschienen spätestens 1942)"
+begruendung = "Bei Werken ohne genannten Urheber endet der Schutz 70 Jahre nach der Veröffentlichung. Übernommen sind nur einzelne Zahlen. Die Scans selbst geben wir nicht weiter: Das Impressum der Bibliothek erlaubt nur den privaten Gebrauch, ob das auch für gemeinfreie Scans gilt, ist offen."
+namensnennung = "Statistische Jahrbücher für das Deutsche Reich 1903 bis 1941/42; Statistik des Deutschen Reichs, Band 451"
+offen = ["Ob in den Bänden doch einzelne Bearbeiter als Urheber genannt sind, ist nicht geprüft."]
+belege = [
+    { quelle = "https://www.gesetze-im-internet.de/urhg/__66.html", wortlaut = "Bei anonymen und pseudonymen Werken erlischt das Urheberrecht siebzig Jahre nach der Veröffentlichung." },
+    { quelle = "https://www.bib.uni-mannheim.de/impressum/", wortlaut = "Die Seiten dürfen ausschließlich zum privaten Gebrauch vervielfältigt werden." },
+]
+geprueft = 2026-12-30
+
+[[quelle]]
+id = "destatis_strafverfolgung_baende"
+anbieter = "Statistisches Bundesamt (Destatis)"
+inhalt = "Fachserie 10 Reihe 3, Strafverfolgung, Jahresbände 2007 bis 2021 (PDF)"
+datenseite = "https://www.statistischebibliothek.de/mir/receive/DESerie_mods_00000107"
+rohdateien = ["strafverfolgung_band_200[7-9].pdf", "strafverfolgung_band_201?.pdf", "strafverfolgung_band_202?.pdf"]
+tabellen = [
+    "data/processed/straftaten_seit_2007.csv",
+]
+roh = "ja"
+auszuege = "ja"
+lizenz = "Weiterverbreitung mit Quellenangabe gestattet"
+begruendung = "Das Impressum jedes der 15 Bände erlaubt Vervielfältigung und Verbreitung, auch auszugsweise, mit Quellenangabe."
+namensnennung = "Statistisches Bundesamt (Destatis), Fachserie 10 Reihe 3, Strafverfolgung, Jahr"
+bedingungen = ["Änderungen, Kürzungen und eigene Berechnungen kennzeichnen"]
+belege = [
+    { quelle = "Impressum in strafverfolgung_band_2007.pdf bis _2021.pdf", wortlaut = "Vervielfältigung und Verbreitung, auch auszugsweise, mit Quellenangabe gestattet." },
+]
+geprueft = 2026-12-30

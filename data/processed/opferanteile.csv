@@ -1,0 +1,3 @@
+kennung,studie,art,alter,gebiet,herkunft,opfer_bei_deutschen,opfer_bei_nichtdeutschen,eigene_gruppe,eigene_gruppe_bedeutet,fundstelle
+kfn2007,KFN-Schülerbefragung 2007/08,Dunkelfeld: berichtete Gewalttaten,Jugendliche,alte Bundesländer,Migrationshintergrund,0.2232,0.3208,0.0919,gleiche Herkunftsgruppe wie der Täter,"Baier u. a. 2009, KFN-Forschungsbericht 107, Tab. 4.4, S. 45"
+nds2016,Polizeistatistik Niedersachsen 2016,Hellfeld: aufgeklärte Fälle von Gewaltkriminalität,alle Alter,Niedersachsen,Staatsangehörigkeit,0.1193,0.5285,0.3223,Flüchtlinge als Opfer tatverdächtiger Flüchtlinge,"Pfeiffer/Baier/Kliem 2018, Tab. 14, S. 76"

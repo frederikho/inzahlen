@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>
+    .dunkel { fill: #0f2537; }
+    @media (prefers-color-scheme: dark) { .dunkel { fill: #fff; } }
+  </style>
+  <circle class="dunkel" cx="4.8" cy="27.2" r="4.8" opacity="0.55" />
+  <circle class="dunkel" cx="11.5" cy="6.6" r="6.6" opacity="0.85" />
+  <circle cx="23.6" cy="18.5" r="8.4" fill="#3cc79b" />
+</svg>

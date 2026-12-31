@@ -1,0 +1,161 @@
+---
+import { FEEDBACK, REPOSITORY } from "../einstellungen.mjs";
+import { standardSprache, texte, type Sprache } from "../i18n";
+import { rubriken } from "../inhalte/themen";
+import { NEWSLETTER } from "../lib/newsletter";
+import { adresse, textadresse } from "../lib/routen";
+import { textseite, type Textseite } from "../lib/texte";
+import { VORSCHAU } from "../lib/umgebung";
+import Kreise from "./Kreise.astro";
+import Logo from "./Logo.astro";
+
+interface Props {
+  sprache: Sprache;
+}
+const { sprache } = Astro.props;
+const t = texte(sprache);
+const seiten = (liste: [Textseite, string][]) =>
+  liste
+    .filter(([s]) => textseite(sprache, s))
+    .map(([seite, titel]) => ({ titel, href: adresse(sprache, { art: "text", seite }) }));
+
+const spalten: { titel: string; links: { titel: string; href: string; hreflang?: Sprache }[] }[] = [
+  {
+    titel: t.fuss.rubriken,
+    links: [
+      ...rubriken.map((r) => ({
+        titel: r.texte[sprache].titel,
+        href: adresse(sprache, { art: "rubrik", id: r.id }),
+      })),
+      { titel: t.nav.grafiken, href: adresse(sprache, { art: "grafiken" }) },
+    ],
+  },
+  {
+    titel: t.fuss.projekt,
+    links: [
+      ...seiten([
+        ["ueber", t.nav.ueber],
+      ]),
+      ...(FEEDBACK ? [{ titel: t.feedback.titel, href: adresse(sprache, { art: "feedback" }) }] : []),
+      ...(NEWSLETTER ? [{ titel: t.newsletter.titel, href: adresse(sprache, { art: "newsletter" }) }] : []),
+      ...(REPOSITORY ? [{ titel: "GitHub", href: REPOSITORY }] : []),
+    ],
+  },
+  {
+    titel: t.fuss.rechtliches,
+    links: (["impressum", "datenschutz"] as const).map((seite) => {
+      const ziel = textadresse(sprache, seite);
+      return { titel: t.nav[seite], href: ziel.adresse, hreflang: ziel.sprache === sprache ? undefined : ziel.sprache };
+    }),
+  },
+  // nur in der lokalen Ansicht „alles“
+  ...(VORSCHAU
+    ? [
+        {
+          titel: t.fuss.admin,
+          links: [
+            { titel: "Redaktionsübersicht", href: adresse(standardSprache, { art: "redaktion" }) },
+            { titel: "Entscheidungen", href: adresse(standardSprache, { art: "entscheidungen" }) },
+            { titel: "Zwischenergebnisse", href: "/vorschau/" }, // aus redaktion.mjs
+            { titel: t.nav.quellen, href: adresse(sprache, { art: "quellen" }) },
+          ],
+        },
+      ]
+    : []),
+];
+---
+
+<footer>
+  <Kreise lage={1} dunkel class="schmuck" />
+  <div class="huelle inhalt">
+    <div class="ueber">
+      <Logo sprache={sprache} dunkel />
+      <p>{t.fuss.text}</p>
+    </div>
+    {
+      spalten.map((s) => (
+        <nav aria-label={s.titel}>
+          <h2>{s.titel}</h2>
+          <ul class="liste">
+            {s.links.map((l) => (
+              <li>
+                <a href={l.href} hreflang={l.hreflang}>{l.titel}</a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      ))
+    }
+  </div>
+</footer>
+
+<style>
+  footer {
+    position: relative;
+    overflow: hidden;
+    padding-block: 48px 36px;
+    background: var(--kopf-grund);
+    color: var(--kopf-leise);
+    font-size: 0.93rem;
+  }
+  footer :global(.schmuck) {
+    position: absolute;
+    right: -60px;
+    bottom: -90px;
+    width: 300px;
+    opacity: 0.5;
+    pointer-events: none;
+  }
+  .inhalt {
+    position: relative;
+    display: grid;
+    grid-template-columns: 2fr;
+    grid-auto-columns: 1fr;
+    grid-auto-flow: column;
+    gap: 32px;
+  }
+  .ueber p {
+    max-width: 280px;
+    margin-top: 14px;
+  }
+  h2 {
+    color: var(--kopf-text);
+    font-size: 0.8rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  li {
+    margin-bottom: 8px;
+  }
+  @media (pointer: coarse) {
+    li {
+      margin: 0;
+    }
+    li a {
+      display: block;
+      padding-block: 9px;
+    }
+  }
+  a {
+    color: var(--kopf-leise);
+    text-decoration: none;
+  }
+  a:hover {
+    color: var(--kopf-text);
+    text-decoration: underline;
+  }
+  @media (max-width: 760px) {
+    .inhalt {
+      grid-template-columns: 1fr 1fr;
+      grid-auto-flow: row;
+    }
+    .ueber {
+      grid-column: 1 / -1;
+    }
+  }
+</style>

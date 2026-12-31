@@ -1,0 +1,124 @@
+{
+  "slug": "weibliche-opfer",
+  "name": "31_opfer_frauen",
+  "stand": "2026-12-31",
+  "veroeffentlicht": "2026-12-31",
+  "breite": 1700,
+  "hoehe": 1286,
+  "vorschau": {
+    "breite": 1100,
+    "hoehe": 487
+  },
+  "ausschnitt": [
+    0.2604,
+    0.8457
+  ],
+  "masse": {
+    "en": {
+      "breite": 1700,
+      "hoehe": 1332,
+      "vorschau": {
+        "breite": 1100,
+        "hoehe": 517
+      },
+      "ausschnitt": [
+        0.2514,
+        0.8511
+      ]
+    }
+  },
+  "texte": {
+    "de": {
+      "titel": "Ausländische Frauen werden häufiger Opfer häuslicher Gewalt als deutsche",
+      "untertitel": "Weibliche Opfer je Einwohnerin in Deutschland 2025: Ausländerinnen im Vergleich zu deutschen Frauen (1×).",
+      "hinweise": [
+        "Ausländische Frauen sind im Schnitt [jünger](grafik:altersaufbau) als deutsche, und Ältere werden seltener Opfer. Das erklärt einen Teil des Abstands. Vergleicht man die Zahl der Opfer nur mit den Frauen von 18 bis 59 Jahren, sinkt der Wert bei häuslicher Gewalt von 2,9× auf 2,0× und bei Sexualstraftaten von 1,3× auf 1,0×. Das ist nur eine grobe Rechnung.",
+        "Bei Vergewaltigung und schweren sexuellen Übergriffen ist der Abstand größer, wenn der Täter Partner, Ex-Partner oder Familienangehöriger ist (2,3×), als bei anderen Tätern (1,3×).",
+        "Zahl der Opfer: häusliche Gewalt 197.667, Sexualstraftaten 54.675, Tötungsdelikte 1.176 (einschließlich Versuchen). Mädchen zählen mit.",
+        "Über die Staatsbürgerschaft der Täter sagt die Grafik nichts aus.",
+        "Wer mehrmals Opfer wird, zählt mehrmals. Enthalten sind auch Menschen ohne Wohnsitz in Deutschland, aber nur Taten, von denen die Polizei weiß."
+      ],
+      "quelle": "Bundeskriminalamt, Lagebild „Geschlechtsspezifisch gegen Frauen gerichtete Straftaten 2025“, S. 23, 32 und 60; PKS Bundeskriminalamt, Berichtsjahr 2025, V1.0, Bevölkerungstabellen (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); eigene Berechnung."
+    },
+    "en": {
+      "titel": "Foreign women in Germany are victims of domestic violence more often than German women",
+      "untertitel": "Female victims per woman living in Germany, 2025: foreign women compared with German women (1×).",
+      "hinweise": [
+        "Foreign women are [younger](grafik:altersaufbau) on average than German women, and older women become victims less often. This explains part of the gap. Comparing the number of victims only with women aged 18 to 59, the value falls from 2.9× to 2.0× for domestic violence and from 1.3× to 1.0× for sexual offences. This is only a rough calculation.",
+        "For rape and serious sexual assault, the gap is larger when the perpetrator is a partner, former partner or family member (2.3×) than for other perpetrators (1.3×).",
+        "Number of victims: domestic violence 197,667, sexual offences 54,675, homicides 1,176 (including attempts). Girls are included.",
+        "The chart says nothing about the citizenship of the perpetrators.",
+        "Anyone who becomes a victim several times is counted several times. People not resident in Germany are included, but only offences known to the police."
+      ],
+      "quelle": "Bundeskriminalamt, report “Geschlechtsspezifisch gegen Frauen gerichtete Straftaten 2025”, pp. 23, 32 and 60; PKS Bundeskriminalamt (police crime statistics), reporting year 2025, V1.0, population tables (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); own calculation.",
+      "adresse": "female-victims",
+      "seitentitel": "Violence against foreign women in Germany, 2025",
+      "beschreibung": "Female victims per woman in the population: foreign women compared with German women, for example for domestic violence.",
+      "stichworte": [
+        "Domestic violence",
+        "Foreign women",
+        "Homicides",
+        "Sexual offences",
+        "of which by family members",
+        "of which by partner or former partner",
+        "same as German women"
+      ]
+    }
+  },
+  "quellen": [
+    {
+      "id": "bka_lagebild",
+      "anbieter": "Bundeskriminalamt",
+      "inhalt": "Lagebild Geschlechtsspezifisch gegen Frauen gerichtete Straftaten 2025 (PDF); Zahlen von Hand übertragen",
+      "lizenz": "Nachdruck und Vervielfältigung mit Quellenangabe",
+      "auszuege": "ja",
+      "bedingungen": [
+        "nicht verkaufen (die Publikation ist laut Impressum nicht zum Verkauf bestimmt)"
+      ],
+      "links": [],
+      "datenseite": "https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/JahresberichteUndLagebilder/StraftatenGegenFrauen/StraftatengegenFrauenBLB2025.pdf?__blob=publicationFile&v=2"
+    },
+    {
+      "id": "bka_pks",
+      "anbieter": "Bundeskriminalamt",
+      "inhalt": "Polizeiliche Kriminalstatistik: Tabellen zu Tatverdächtigen, Opfern, Belastungszahlen und Bevölkerung",
+      "lizenz": "Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0)",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Änderungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
+      ],
+      "datenseite": "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
+    }
+  ],
+  "dateien": {
+    "de": {
+      "png": "weibliche-opfer.png",
+      "svg": "weibliche-opfer.svg",
+      "csv": "weibliche-opfer.csv",
+      "vorschau": "weibliche-opfer_vorschau.webp",
+      "teilen": "weibliche-opfer_teilen.png"
+    },
+    "en": {
+      "png": "weibliche-opfer_en.png",
+      "svg": "weibliche-opfer_en.svg",
+      "csv": "weibliche-opfer.csv",
+      "vorschau": "weibliche-opfer_en_vorschau.webp",
+      "teilen": "weibliche-opfer_en_teilen.png"
+    }
+  },
+  "pruefsummen": {
+    "weibliche-opfer.csv": "99fe1b998b61ab86c6010602558f8ef0faf60145ad64274f7be0802aa309a7a2",
+    "weibliche-opfer.png": "b1dd9b32517e948328eccde28f5d566a6256a4a6185c7f4723dbb8dfa17bd50f",
+    "weibliche-opfer.svg": "3078233c6653c00cfef68b78948032f22a234231cf9a08e36edca13ee25050b8",
+    "weibliche-opfer_en.png": "5fb22973bebafa07e975a97f96c31aff18d62ba47aa7efcc372681d87c0ea25e",
+    "weibliche-opfer_en.svg": "8c18388478f21a95d59cde54d2bc5878d2d3f585fe1ede52f86169593c07b6c7",
+    "weibliche-opfer_en_teilen.png": "d35af35df1e2fd7ac3fde7ed36b3f2f08cbbcc97ae4c20756b5a66196a2d3590",
+    "weibliche-opfer_en_vorschau.webp": "b4ebd2e59f6342395efafaeeea8e4c4e3bc34ae916913910e07fd1083bd86ed8",
+    "weibliche-opfer_teilen.png": "581301614386abe04e3a2c2f4b6f6fc3a60e33dc5d3eebcdc7f6134a80c011ec",
+    "weibliche-opfer_vorschau.webp": "4330dbbe2641e577ef00f0f76f6aaf3086d20c2b1107a0a42d9b4b8385167f61"
+  }
+}

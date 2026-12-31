@@ -1,0 +1,108 @@
+---
+// Vollbildansicht der Grafik: erst in lesbarer Größe zum Verschieben, auf Wunsch
+// als Ganzes. Ohne JavaScript führen die Links direkt zum Bild.
+import { texte, type Sprache } from "../i18n";
+
+interface Props {
+  sprache: Sprache;
+}
+const g = texte(Astro.props.sprache).grafik;
+---
+
+<dialog class="betrachter" aria-label={g.ansichtTitel}>
+  <div class="leiste">
+    <button type="button" class="knopf" data-groesse data-ganz={g.ganzeGrafik} data-lesen={g.lesegroesse}>
+      {g.ganzeGrafik}
+    </button>
+    <button type="button" class="knopf haupt" data-schliessen>{g.schliessen}</button>
+  </div>
+  <div class="flaeche" tabindex="0">
+    <img alt="" />
+  </div>
+</dialog>
+
+<script>
+  const dialog = document.querySelector<HTMLDialogElement>(".betrachter");
+  const erstes = document.querySelector<HTMLImageElement>("figure img");
+  if (dialog && erstes && "showModal" in dialog) {
+    const bild = dialog.querySelector("img")!;
+    const flaeche = dialog.querySelector<HTMLElement>(".flaeche")!;
+    const groesse = dialog.querySelector<HTMLButtonElement>("[data-groesse]")!;
+    let lesbar = 0; // Breite, in der die Schrift der Grafik gut lesbar ist
+
+    const setze = (ganz: boolean) => {
+      dialog.classList.toggle("ganz", ganz);
+      bild.style.width = ganz ? "" : `${lesbar}px`;
+      groesse.textContent = ganz ? groesse.dataset.lesen! : groesse.dataset.ganz!;
+    };
+    for (const link of document.querySelectorAll<HTMLAnchorElement>("[data-vergroessern]")) {
+      link.addEventListener("click", (e) => {
+        if (e.ctrlKey || e.metaKey || e.shiftKey) return; // etwa „in neuem Tab öffnen“
+        e.preventDefault();
+        // das Bild derselben Abbildung (ein Artikel zeigt mehrere)
+        const original = link.closest("figure")?.querySelector<HTMLImageElement>("img") ?? erstes;
+        // die gerade angezeigte Fassung (auf Handys gegebenenfalls das Hochformat)
+        bild.src = original.currentSrc || original.src;
+        bild.alt = original.alt;
+        const quelle = original.parentElement!.querySelector("source");
+        const schmal = quelle && window.matchMedia(quelle.media).matches;
+        // Hochformat in voller Größe, Querformat leicht verkleinert
+        lesbar = Number((schmal ? quelle : original).getAttribute("width")) * (schmal ? 1 : 0.85);
+        setze(false);
+        document.body.style.overflow = "hidden";
+        dialog.showModal();
+        flaeche.scrollTo(0, 0);
+      });
+    }
+    groesse.addEventListener("click", () => setze(!dialog.classList.contains("ganz")));
+    dialog.querySelector("[data-schliessen]")!.addEventListener("click", () => dialog.close());
+    dialog.addEventListener("close", () => (document.body.style.overflow = ""));
+  }
+</script>
+
+<style>
+  .betrachter {
+    width: 100vw;
+    max-width: 100vw;
+    height: 100vh;
+    height: 100dvh;
+    max-height: 100dvh;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: #fff;
+  }
+  .betrachter[open] {
+    display: flex;
+    flex-direction: column;
+  }
+  .leiste {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 8px max(12px, env(safe-area-inset-right)) 8px max(12px, env(safe-area-inset-left));
+    border-bottom: 1px solid var(--linie);
+    background: var(--flaeche);
+  }
+  .flaeche {
+    flex: 1;
+    overflow: auto;
+    overscroll-behavior: contain;
+  }
+  img {
+    display: block;
+    max-width: none;
+    height: auto;
+    margin-inline: auto;
+  }
+  .ganz .flaeche {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .ganz img {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+  }
+</style>

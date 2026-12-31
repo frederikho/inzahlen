@@ -1,0 +1,17 @@
+---
+// Ein Hinweis zur Grafik. Verweise auf Grafiken, die es auf dieser Website oder in
+// dieser Sprache nicht gibt, erscheinen als einfacher Text.
+import type { Sprache } from "../i18n";
+import { grafikenIn } from "../lib/grafiken";
+import { zerlege } from "../lib/hinweis";
+import { adresse } from "../lib/routen";
+
+interface Props {
+  sprache: Sprache;
+  text: string;
+}
+const { sprache, text } = Astro.props;
+const vorhanden = new Set(grafikenIn(sprache).map((g) => g.slug));
+---
+
+{zerlege(text).map((t) => (t.slug && vorhanden.has(t.slug) ? <a href={adresse(sprache, { art: "grafik", slug: t.slug })}>{t.text}</a> : t.text))}

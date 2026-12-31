@@ -1,0 +1,127 @@
+{
+  "slug": "von-1000-tatverdaechtigen",
+  "name": "09_von_1000_tatverdaechtigen",
+  "stand": "2026-12-31",
+  "veroeffentlicht": "2026-12-31",
+  "breite": 1700,
+  "hoehe": 1644,
+  "vorschau": {
+    "breite": 1100,
+    "hoehe": 725
+  },
+  "ausschnitt": [
+    0.1733,
+    0.8552
+  ],
+  "masse": {
+    "en": {
+      "breite": 1700,
+      "hoehe": 1648,
+      "vorschau": {
+        "breite": 1100,
+        "hoehe": 702
+      },
+      "ausschnitt": [
+        0.1729,
+        0.8316
+      ]
+    }
+  },
+  "texte": {
+    "de": {
+      "titel": "Von 1.000 Tatverdächtigen sind 645 Deutsche und 355 Ausländer",
+      "untertitel": "Alle Straftaten in Deutschland 2025. Zum Vergleich: Von 1.000 Einwohnern sind 149 Ausländer.",
+      "hinweise": [
+        "Ein Kästchen steht für einen von 1.000 Tatverdächtigen. Insgesamt waren es 1.908.383.",
+        "Die Grafik zeigt, wie groß die Gruppen unter den Tatverdächtigen sind. Wie oft jemand aus einer Gruppe verdächtigt wird, zeigt sie nicht: Europa steht auch deshalb weit oben, weil viele Europäer in Deutschland leben. [Eine hohe Rate bedeutet nicht automatisch einen großen Anteil](grafik:rate-und-anteil).",
+        "Von den 188 Tatverdächtigen aus Europa kommen 122 aus der EU und 66 aus anderen Staaten, etwa der Ukraine, Serbien oder dem Kosovo.",
+        "Zum Nahen Osten zählt hier auch die Türkei, zu Europa auch Russland und zum übrigen Asien auch Afghanistan. „Übrige“ sind Amerika, Australien und Ozeanien sowie Menschen ohne oder mit ungeklärter Staatsbürgerschaft.",
+        "Gezählt sind auch Tatverdächtige ohne Wohnsitz in Deutschland. Nur [mit Wohnsitz in Deutschland](grafik:anteil-deutsche-und-auslaender) sind es 314 Ausländer von 1.000."
+      ],
+      "quelle": "PKS Bundeskriminalamt, Berichtsjahr 2025, V1.0, Tabellen T62 und T40/T50 (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); Statistisches Bundesamt (Destatis), Bevölkerungsfortschreibung auf Basis Zensus 2022, Berichtsjahr 2025; eigene Berechnung."
+    },
+    "en": {
+      "titel": "Out of 1,000 crime suspects in Germany, 645 are Germans and 355 are foreigners",
+      "untertitel": "All offences in Germany, 2025. For comparison: out of 1,000 residents, 149 are foreigners.",
+      "hinweise": [
+        "Each square stands for one in 1,000 suspects. There were 1,908,383 in total.",
+        "The chart shows how large the groups are among suspects. It does not show how often someone from a group is suspected: Europe ranks high partly because many Europeans live in Germany. [A high rate does not automatically mean a large share](grafik:rate-und-anteil).",
+        "Of the 188 suspects from Europe, 122 are from the EU and 66 from other countries, such as Ukraine, Serbia or Kosovo.",
+        "Here the Middle East includes Turkey, Europe includes Russia, and the rest of Asia includes Afghanistan. “Other” covers the Americas, Australia and Oceania, as well as people who are stateless or whose citizenship is unclear.",
+        "Suspects not resident in Germany are also counted. Among those [resident in Germany](grafik:anteil-deutsche-und-auslaender) only, 314 in 1,000 are foreigners."
+      ],
+      "quelle": "PKS Bundeskriminalamt (police crime statistics), reporting year 2025, V1.0, tables T62 and T40/T50 (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); Federal Statistical Office of Germany (Destatis), Bevölkerungsfortschreibung (population estimates based on the 2022 census), reporting year 2025; own calculation.",
+      "adresse": "out-of-1000-suspects",
+      "seitentitel": "Who are the crime suspects in Germany? Out of 1,000 people",
+      "beschreibung": "All suspects in 2025 scaled down to 1,000: Germans and foreigners from Europe, the Middle East and other regions of the world.",
+      "stichworte": [
+        "Africa",
+        "Europe",
+        "Germans",
+        "Middle East",
+        "Other",
+        "Rest of Asia",
+        "Sub-Saharan",
+        "and North Africa"
+      ]
+    }
+  },
+  "quellen": [
+    {
+      "id": "bka_pks",
+      "anbieter": "Bundeskriminalamt",
+      "inhalt": "Polizeiliche Kriminalstatistik: Tabellen zu Tatverdächtigen, Opfern, Belastungszahlen und Bevölkerung",
+      "lizenz": "Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0)",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Änderungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
+      ],
+      "datenseite": "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
+    },
+    {
+      "id": "destatis",
+      "anbieter": "Statistisches Bundesamt (Destatis)",
+      "inhalt": "Ausländerzentralregister und Bevölkerungsfortschreibung (statistische Berichte)",
+      "lizenz": "Weiterverbreitung mit Quellenangabe gestattet",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Änderungen, Kürzungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.destatis.de/DE/Service/Impressum/copyright-allgemein.html"
+      ],
+      "datenseite": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/_inhalt.html"
+    }
+  ],
+  "dateien": {
+    "de": {
+      "png": "von-1000-tatverdaechtigen.png",
+      "svg": "von-1000-tatverdaechtigen.svg",
+      "csv": "von-1000-tatverdaechtigen.csv",
+      "vorschau": "von-1000-tatverdaechtigen_vorschau.webp",
+      "teilen": "von-1000-tatverdaechtigen_teilen.png"
+    },
+    "en": {
+      "png": "von-1000-tatverdaechtigen_en.png",
+      "svg": "von-1000-tatverdaechtigen_en.svg",
+      "csv": "von-1000-tatverdaechtigen.csv",
+      "vorschau": "von-1000-tatverdaechtigen_en_vorschau.webp",
+      "teilen": "von-1000-tatverdaechtigen_en_teilen.png"
+    }
+  },
+  "pruefsummen": {
+    "von-1000-tatverdaechtigen.csv": "c651746d7d8a0a62e36996d591d4971eb00eee117fee9675dc8c3decd725ebe8",
+    "von-1000-tatverdaechtigen.png": "ea10925ff9b3fa2e833d9c663020fe39ca7d8da6ecfbf304a29552586e6cd867",
+    "von-1000-tatverdaechtigen.svg": "3511cd676502e42b4d6adf9a68ed8acfe86a1dd2f3c2c0bfde4f75f620de0bea",
+    "von-1000-tatverdaechtigen_en.png": "efa1a4e15f1759216970d39419a719f768cf19462a2857c454df89243e8c12f5",
+    "von-1000-tatverdaechtigen_en.svg": "4f6fbb92b09f4d79b04e1c2526c6aa90bc9e915b02a45665aa5e983271283d45",
+    "von-1000-tatverdaechtigen_en_teilen.png": "03c6e6b12ea2792bc67f9b8054766ec740c31fd4fabcdeb5d0cf4804c7c914c7",
+    "von-1000-tatverdaechtigen_en_vorschau.webp": "dcfb8548d7584f2c8e447e1b70a4034d23cc6b48fb0fa806ea6cb9c6eabd6007",
+    "von-1000-tatverdaechtigen_teilen.png": "ea6347474d9c3c0f696e0deeacdc733f8cd404d420e120f61db1ea0a4e418957",
+    "von-1000-tatverdaechtigen_vorschau.webp": "7970e3a5e6f9ed08cf55c613df98a5581e325c93d61c1f5e01152b410f024754"
+  }
+}

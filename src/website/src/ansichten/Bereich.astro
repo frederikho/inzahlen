@@ -1,0 +1,163 @@
+---
+import GrafikKarte from "../components/GrafikKarte.astro";
+import Kreise from "../components/Kreise.astro";
+import Titel from "../components/Titel.astro";
+import { texte, type Sprache } from "../i18n";
+import { rubriken } from "../inhalte/themen";
+import Basis from "../layouts/Basis.astro";
+import { gelisteteGrafiken } from "../lib/grafiken";
+import { adresse } from "../lib/routen";
+
+interface Props {
+  sprache: Sprache;
+  rubrik: string;
+  id: string;
+}
+const { sprache, rubrik: rubrikId, id } = Astro.props;
+const t = texte(sprache);
+const rubrik = rubriken.find((r) => r.id === rubrikId)!;
+const bereich = rubrik.bereiche.find((b) => b.id === id)!;
+const grafiken = gelisteteGrafiken(sprache).filter((g) => g.bereich === id);
+const themen = bereich.themen
+  .map((thema) => ({ thema, grafiken: grafiken.filter((g) => g.thema === thema.id) }))
+  .filter((x) => x.grafiken.length);
+const { titel, text, suchtitel, suchtext } = bereich.texte[sprache];
+---
+
+<Basis sprache={sprache} route={{ art: "bereich", rubrik: rubrikId, id }} titel={suchtitel ?? titel} titelAllein={!!suchtitel} beschreibung={suchtext ?? text}>
+  <div class="seitenkopf">
+    <Kreise class="kopfschmuck" />
+    <div class="huelle">
+      <p class="pfad">
+        <a href={adresse(sprache, { art: "start" })}>{t.seite.name}</a> /{" "}
+        <a href={adresse(sprache, { art: "rubrik", id: rubrikId })}>{rubrik.texte[sprache].titel}</a>
+      </p>
+      <h1>{titel}</h1>
+      <p>{text}</p>
+    </div>
+  </div>
+
+  {
+    themen.length ? (
+      <div class="huelle aufteilung">
+        <nav aria-label={t.rubrik.inhalt}>
+          <p class="leise klein">{t.rubrik.inhalt}</p>
+          <ul class="verzeichnis">
+            {themen.map(({ thema, grafiken }) => (
+              <li>
+                <a href={`#${thema.id}`}>
+                  {thema.texte[sprache].titel} <span>{grafiken.length}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+        <div>
+          {themen.map(({ thema, grafiken }) => (
+            <section class="thema">
+              <Titel id={thema.id}>{thema.texte[sprache].titel}</Titel>
+              <p class="leise">{thema.texte[sprache].text}</p>
+              <ul class="gitter">
+                {grafiken.map((g) => (
+                  <GrafikKarte sprache={sprache} grafik={g} />
+                ))}
+              </ul>
+            </section>
+          ))}
+        </div>
+      </div>
+    ) : (
+      <p class="huelle abschnitt leise">{t.rubrik.leer}</p>
+    )
+  }
+</Basis>
+
+<style>
+  .seitenkopf p.pfad {
+    margin-bottom: 14px;
+    font-size: 0.9rem;
+  }
+  .seitenkopf :global(.kopfschmuck) {
+    position: absolute;
+    right: 4%;
+    top: -30px;
+    width: 220px;
+  }
+  .aufteilung {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 48px;
+    padding-block: 36px 56px;
+  }
+  nav {
+    position: sticky;
+    top: 20px;
+    align-self: start;
+  }
+  .verzeichnis {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-left: 2px solid var(--linie);
+  }
+  .verzeichnis a {
+    display: block;
+    margin-left: -2px;
+    padding: 6px 0 6px 14px;
+    border-left: 2px solid transparent;
+    color: var(--text);
+    font-size: 0.93rem;
+    line-height: 1.35;
+    text-decoration: none;
+  }
+  .verzeichnis a:hover {
+    border-left-color: var(--akzent);
+  }
+  .verzeichnis span {
+    color: var(--text-leise);
+    font-size: 0.8rem;
+  }
+  .thema + .thema {
+    margin-top: 56px;
+  }
+  @media (max-width: 860px) {
+    .aufteilung {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 28px;
+    }
+    nav {
+      position: static;
+      min-width: 0;
+    }
+    nav p {
+      display: none;
+    }
+    .verzeichnis {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      margin-inline: calc(-1 * var(--rand));
+      padding: 2px var(--rand);
+      border: 0;
+      scrollbar-width: none;
+    }
+    .verzeichnis li {
+      flex: none;
+    }
+    .verzeichnis a {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 44px;
+      margin: 0;
+      padding: 0 14px;
+      border: 1px solid var(--linie);
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .seitenkopf :global(.kopfschmuck) {
+      right: -70px;
+      opacity: 0.6;
+    }
+  }
+</style>

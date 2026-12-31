@@ -1,0 +1,292 @@
+---
+// Adminseite (nur Ansicht „alles“, nur deutsch): alle Grafiken mit Stand, zum Auswählen.
+// Die Wahl speichert der Entwicklungsserver in grafiken.toml (redaktion.mjs).
+import Kreise from "../components/Kreise.astro";
+import Notiz from "../components/Notiz.astro";
+import Standwahl from "../components/Standwahl.astro";
+import { texte, type Sprache } from "../i18n";
+import { findeThema } from "../inhalte/themen";
+import Basis from "../layouts/Basis.astro";
+import { alleGrafiken, dateiAdresse, dateienVon, stichworte, WAEHLBAR, type Stand } from "../lib/grafiken";
+import { adresse } from "../lib/routen";
+// @ts-ignore: Hilfsdatei des Entwicklungsservers ohne Typen
+import { PLAETZE } from "../../redaktion.mjs";
+
+interface Props {
+  sprache: Sprache;
+}
+const { sprache } = Astro.props;
+const t = texte(sprache);
+const zeilen = alleGrafiken()
+  .filter((g) => g.texte[sprache])
+  // zuerst die Startseite nach Platz, dann der Rest in der Reihenfolge des Katalogs
+  .sort((a, b) => (a.start ?? Infinity) - (b.start ?? Infinity) || 0)
+  .map((g) => ({
+    g,
+    nummer: g.name.split("_")[0]!,
+    titel: g.texte[sprache]!.titel,
+    thema: findeThema(g.thema).thema.texte[sprache].titel,
+    datum: (g.geaendert ?? g.veroeffentlicht)?.split("-").reverse().join("."),
+    waehlbar: g.entwurf,
+    suchtext: [g.texte[sprache]!.titel, g.texte[sprache]!.untertitel, findeThema(g.thema).thema.texte[sprache].titel, g.slug, ...stichworte(g, sprache)].join(" "),
+  }));
+const staende = (["veroeffentlicht", ...WAEHLBAR] satisfies Stand[])
+  .map((id) => ({ id, name: t.vorschau[id], anzahl: zeilen.filter((z) => z.g.status === id).length }));
+---
+
+<Basis sprache={sprache} route={{ art: "redaktion" }} titel="Redaktionsübersicht" nichtIndexieren>
+  <div class="seitenkopf">
+    <Kreise lage={2} class="kopfschmuck" />
+    <div class="huelle">
+      <p class="hinweiskasten admin"><strong>{t.fuss.admin}:</strong> {t.quellen.nurLokal}</p>
+      <h1>Redaktionsübersicht</h1>
+      <p>
+        Alle Grafiken mit Stand und Platz auf der Startseite. Eine Änderung wird sofort gespeichert. Veröffentlicht
+        wird dadurch noch nichts. Ist ein Platz schon belegt, tauschen die beiden Grafiken.
+      </p>
+      <p>
+        {staende.map(({ id, name }) => (
+          <span class="erklaerung"><span class={`etikett stand-${id}`}>{name}</span> {t.vorschau.hinweise[id]}</span>
+        ))}
+      </p>
+    </div>
+  </div>
+
+  <div class="huelle abschnitt">
+    <input
+      id="redaktionssuche"
+      type="search"
+      placeholder="Suchen: Titel, Nummer, Thema, Land, Notiz …"
+      aria-label="Grafiken suchen"
+      autocomplete="off"
+    />
+    <div class="filter" role="group" aria-label="Nach Stand filtern">
+      <button type="button" data-filter="" aria-pressed="true">Alle ({zeilen.length})</button>
+      {
+        staende.map((s) => (
+          <button type="button" data-filter={s.id} aria-pressed="false">
+            {s.name} (<span>{s.anzahl}</span>)
+          </button>
+        ))
+      }
+      <button type="button" data-nurnotiz aria-pressed="false">Mit Notiz (<span>0</span>)</button>
+    </div>
+    <p class="keine leise" hidden>Keine Grafik gefunden.</p>
+    <div class="rollen">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Nr.</th>
+            <th scope="col">Bild</th>
+            <th scope="col">Grafik</th>
+            <th scope="col">Stand</th>
+            <th scope="col">Startseite</th>
+            <th scope="col">Englisch</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            zeilen.map(({ g, nummer, titel, thema, datum, waehlbar, suchtext }) => (
+              <tr data-stand={g.status} data-nummer={nummer} data-suchtext={suchtext}>
+                <td>{nummer}</td>
+                <td>
+                  <a href={dateiAdresse(g, dateienVon(g, sprache).png)} target="_blank" title="Bild groß ansehen">
+                    <img src={dateiAdresse(g, dateienVon(g, sprache).vorschau)} alt="" loading="lazy" />
+                  </a>
+                </td>
+                <td class="grafik">
+                  <a href={adresse(sprache, { art: "grafik", slug: g.slug })}>{titel}</a>
+                  <small>{thema}</small>
+                  <Notiz art="grafik" id={g.slug} />
+                </td>
+                <td>
+                  {waehlbar ? (
+                    <Standwahl sprache={sprache} slug={g.slug} stand={g.status} beschriftung={`Stand von ${nummer}: ${titel}`} />
+                  ) : (
+                    <span class="etikett stand-veroeffentlicht">{t.vorschau.veroeffentlicht}</span>
+                  )}
+                  {datum && <small>{datum}</small>}
+                  {g.ohneDaten.length > 0 && (
+                    <small>nur Bild, ohne Daten: {g.ohneDaten.map((q) => q.anbieter).join("; ")}</small>
+                  )}
+                </td>
+                <td>
+                  <select class="platz" data-slug={g.slug} data-platz={g.start ?? ""} autocomplete="off" aria-label={`Startseite, ${nummer}: ${titel}`}>
+                    <option value="">–</option>
+                    {Array.from({ length: PLAETZE }, (_, i) => i + 1).map((p) => (
+                      <option value={p} selected={p === g.start}>Platz {p}</option>
+                    ))}
+                  </select>
+                  <small class="meldung" role="status" />
+                </td>
+                <td>{g.texte.en ? "ja" : "–"}</td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+  </div>
+</Basis>
+
+<script>
+  import { speichere } from "../lib/speichern";
+  import { glatt, passt } from "../lib/suche";
+
+  document.addEventListener("standgeaendert", (e) => {
+    (e.target as HTMLElement).closest("tr")!.dataset.stand = (e as CustomEvent<string>).detail;
+    zaehle();
+  });
+
+  const plaetze = [...document.querySelectorAll<HTMLSelectElement>("select.platz")];
+  for (const wahl of plaetze) {
+    const meldung = wahl.parentElement!.querySelector<HTMLElement>(".meldung")!;
+    wahl.addEventListener("change", async () => {
+      const vorher = wahl.dataset.platz!;
+      const fehler = await speichere(wahl, meldung, "platz", { slug: wahl.dataset.slug, platz: Number(wahl.value) || null });
+      if (fehler) {
+        wahl.value = vorher;
+        return;
+      }
+      // war der Platz belegt, hat der Server die beiden getauscht
+      for (const andere of plaetze) {
+        if (!wahl.value || andere === wahl || andere.dataset.platz !== wahl.value) continue;
+        andere.value = andere.dataset.platz = vorher;
+        andere.parentElement!.querySelector(".meldung")!.textContent = "Getauscht";
+      }
+      wahl.dataset.platz = wahl.value;
+    });
+  }
+
+  function zaehle() {
+    for (const f of document.querySelectorAll<HTMLElement>("[data-filter]:not([data-filter=''])")) {
+      const anzahl = document.querySelectorAll(`tr[data-stand="${f.dataset.filter}"]`).length;
+      f.querySelector("span")!.textContent = String(anzahl);
+    }
+  }
+
+  const filter = [...document.querySelectorAll<HTMLButtonElement>("[data-filter]")];
+  for (const f of filter) {
+    f.addEventListener("click", () => {
+      for (const x of filter) x.setAttribute("aria-pressed", String(x === f));
+      anwenden();
+    });
+  }
+
+  const suche = document.querySelector<HTMLInputElement>("#redaktionssuche")!;
+  const zeilen = [...document.querySelectorAll<HTMLElement>("tr[data-stand]")].map((el) => ({
+    el,
+    text: glatt(el.dataset.suchtext!),
+  }));
+  suche.addEventListener("input", anwenden);
+
+  const nurNotiz = document.querySelector<HTMLButtonElement>("[data-nurnotiz]")!;
+  const notizVon = (el: HTMLElement) => el.querySelector("textarea")?.value ?? "";
+  nurNotiz.addEventListener("click", () => {
+    nurNotiz.setAttribute("aria-pressed", String(nurNotiz.getAttribute("aria-pressed") !== "true"));
+    anwenden();
+  });
+  // nur zählen, nicht neu filtern: Beim Schreiben soll keine Zeile verschwinden
+  const zaehleNotizen = () => {
+    nurNotiz.querySelector("span")!.textContent = String(zeilen.filter(({ el }) => notizVon(el).trim()).length);
+  };
+  document.addEventListener("notizen", zaehleNotizen);
+  zaehleNotizen(); // falls die Notizen schon geladen sind
+
+  /** Suche, Stand und „Mit Notiz“ gelten zusammen */
+  function anwenden() {
+    const stand = filter.find((f) => f.getAttribute("aria-pressed") === "true")!.dataset.filter;
+    let anzahl = 0;
+    for (const { el, text } of zeilen) {
+      const notiz = notizVon(el);
+      el.hidden = !(
+        (!stand || el.dataset.stand === stand) &&
+        (nurNotiz.getAttribute("aria-pressed") !== "true" || notiz.trim()) &&
+        passt(suche.value, `${text} ${glatt(notiz)}`, el.dataset.nummer)
+      );
+      if (!el.hidden) anzahl++;
+    }
+    document.querySelector<HTMLElement>(".keine")!.hidden = anzahl > 0;
+  }
+</script>
+
+<style>
+  .erklaerung {
+    display: block;
+    margin-bottom: 4px;
+  }
+  .admin {
+    margin-bottom: 20px;
+  }
+  .seitenkopf :global(.kopfschmuck) {
+    position: absolute;
+    right: 6%;
+    top: -50px;
+    width: 210px;
+  }
+  #redaktionssuche {
+    width: min(520px, 100%);
+    min-height: 48px;
+    margin-bottom: 16px;
+    padding: 0 20px;
+    border: 1px solid var(--linie);
+    border-radius: 999px;
+    font: 1rem var(--schrift);
+  }
+  .filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+  .filter button {
+    padding: 0.45em 1.1em;
+    border: 1px solid var(--linie);
+    border-radius: 999px;
+    background: #fff;
+    color: var(--nacht);
+    font: inherit;
+    font-size: 0.92rem;
+    cursor: pointer;
+  }
+  .filter button[aria-pressed="true"] {
+    border-color: var(--nacht);
+    background: var(--nacht);
+    color: #fff;
+  }
+  td {
+    vertical-align: middle;
+  }
+  .grafik {
+    min-width: 260px;
+  }
+  small {
+    display: block;
+    max-width: 240px;
+    margin-top: 4px;
+    color: var(--text-leise);
+  }
+  img {
+    display: block;
+    width: 270px;
+    max-width: none;
+    height: 170px;
+    object-fit: contain;
+  }
+  select {
+    padding: 0.4em 0.6em;
+    border: 1px solid var(--linie);
+    border-radius: 8px;
+    background: #fff;
+    color: var(--nacht);
+    font: inherit;
+    font-size: 0.92rem;
+  }
+  .meldung:empty {
+    display: none;
+  }
+  .meldung.fehler {
+    color: #b3261e;
+    font-weight: 600;
+  }
+</style>

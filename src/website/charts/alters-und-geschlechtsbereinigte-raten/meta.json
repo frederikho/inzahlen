@@ -1,0 +1,118 @@
+{
+  "slug": "alters-und-geschlechtsbereinigte-raten",
+  "name": "05_ansaessige_alters_geschlechtsbereinigt",
+  "stand": "2026-12-31",
+  "veroeffentlicht": "2026-12-31",
+  "breite": 1700,
+  "hoehe": 1556,
+  "vorschau": {
+    "breite": 1100,
+    "hoehe": 630
+  },
+  "ausschnitt": [
+    0.2474,
+    0.8725
+  ],
+  "masse": {
+    "en": {
+      "breite": 1700,
+      "hoehe": 1464,
+      "vorschau": {
+        "breite": 1100,
+        "hoehe": 602
+      },
+      "ausschnitt": [
+        0.2288,
+        0.8645
+      ]
+    }
+  },
+  "texte": {
+    "de": {
+      "titel": "Ausländer haben höhere Kriminalitätsraten als Deutsche",
+      "untertitel": "Alter und Geschlecht erklären rund ein Drittel des Unterschieds, auch bereinigt bleibt er bestehen. Tatverdächtige mit Wohnsitz in Deutschland je 100.000 Einwohner ab 8 Jahren, 2009–2025.",
+      "hinweise": [
+        "Ausländer sind im Durchschnitt [jünger und häufiger männlich](grafik:altersaufbau) als Deutsche, und [junge Männer](grafik:deutsche-nach-alter-und-geschlecht) werden in allen Gruppen häufiger verdächtigt. Bereinigt zeigt die Grafik, wie hoch die Raten wären, wenn beide Gruppen die Alters- und Geschlechtsstruktur der Gesamtbevölkerung von 2025 hätten. Gerechnet wird mit 13 Altersgruppen und Geschlecht; ab 60 Jahren gibt es nur eine gemeinsame Gruppe.",
+        "„Rund ein Drittel“ bezieht sich auf den Abstand der Raten im Jahr 2025. Bereinigt ist er bei Straftaten gegen das Leben um 38 Prozent kleiner, bei Raub um 31 und bei Körperverletzung um 33. „Erklären“ ist rechnerisch gemeint; woher der übrige Unterschied kommt, zeigt die Grafik nicht.",
+        "Die Rate der Ausländer betrug 2025 [gegenüber der Rate der Deutschen](grafik:ueberrepraesentation-schrittweise) bei Straftaten gegen das Leben das 3,5-Fache, bereinigt das 2,5-Fache, bei Raub das 4,6-Fache, bereinigt das 3,3-Fache, bei Körperverletzung das 3,1-Fache, bereinigt das 2,4-Fache.",
+        "Andere Unterschiede, etwa [Einkommen](grafik:einkommen-und-verdachtsrate), Wohnort, [Anzeigeverhalten](grafik:dunkelfeld-anzeigen) oder Kontrollen, sind nicht berücksichtigt.",
+        "Gezählt werden nur Tatverdächtige mit Wohnsitz in Deutschland. Nicht enthalten sind Menschen mit Wohnsitz im Ausland, etwa Touristen, sowie Menschen ohne festen oder mit unbekanntem Wohnsitz.",
+        "„Straftaten gegen das Leben“ umfasst Mord, Totschlag, Tötung auf Verlangen, fahrlässige Tötung (ohne Verkehrsunfälle) und strafbaren Schwangerschaftsabbruch. Die meisten Tatverdächtigen entfallen auf Mord und Totschlag.",
+        "Bis 2012 beruht die Bevölkerungszahl auf Fortschreibungen vor dem Zensus 2011, von 2013 bis 2023 auf dem Zensus 2011 und ab 2024 auf dem Zensus 2022. Beide Umstellungen senkten die Zahl der Ausländer und erhöhten damit ihre Rate. Ihr Anstieg 2013 und 2024 ist deshalb zum Teil rechnerisch.",
+        "Die Reihe beginnt 2009, weil das Bundeskriminalamt die Raten der Ansässigen erst seit der Umstellung der Zählweise in diesem Jahr veröffentlicht."
+      ],
+      "quelle": "PKS Bundeskriminalamt, Berichtsjahre 2009–2025, V1.0, Tatverdächtigenbelastungszahlen T40/T50 und Bevölkerungstabellen (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); eigene Standardisierung."
+    },
+    "en": {
+      "titel": "Foreigners in Germany have higher crime rates than Germans",
+      "untertitel": "Age and sex explain about a third of the difference; it remains even after adjustment. Suspects resident in Germany per 100,000 inhabitants aged 8 and over, 2009–2025.",
+      "hinweise": [
+        "Foreigners are [younger on average and more often male](grafik:altersaufbau) than Germans, and [young men](grafik:deutsche-nach-alter-und-geschlecht) are suspected more often in every group. The adjusted lines show what the rates would be if both groups had the age and sex structure of the total population in 2025. The calculation uses 13 age groups and sex; everyone aged 60 and over is in a single group.",
+        "“About a third” refers to the gap between the rates in 2025. After adjustment it is 38 per cent smaller for offences against life, 31 per cent for robbery and 33 per cent for assault. “Explain” is meant in a statistical sense; the chart does not show where the remaining difference comes from.",
+        "In 2025 the rate for foreigners was 3.5 times [that of Germans](grafik:ueberrepraesentation-schrittweise) for offences against life (2.5 times after adjustment), 4.6 times for robbery (3.3 times after adjustment) and 3.1 times for assault (2.4 times after adjustment).",
+        "Other differences, such as [income](grafik:einkommen-und-verdachtsrate), place of residence, [reporting behaviour](grafik:dunkelfeld-anzeigen) or police checks, are not taken into account.",
+        "Only suspects resident in Germany are counted. People living abroad, such as tourists, and people with no fixed or no known residence are not included.",
+        "“Offences against life” covers murder, manslaughter, killing on request, negligent homicide (excluding traffic accidents) and illegal abortion. Most suspects fall under murder and manslaughter.",
+        "Up to 2012 the population figure is based on estimates from before the 2011 census, from 2013 to 2023 on the 2011 census, and from 2024 on the 2022 census. Both changes lowered the number of foreigners and thus raised their rate. The increases in 2013 and 2024 are therefore partly a statistical artefact.",
+        "The series starts in 2009 because the Federal Criminal Police Office has published rates for residents only since it changed its counting method that year."
+      ],
+      "quelle": "PKS Bundeskriminalamt (police crime statistics), reporting years 2009–2025, V1.0, suspect rates T40/T50 and population tables (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); own calculation.",
+      "adresse": "crime-rates-adjusted-for-age-and-sex",
+      "seitentitel": "Crime rates of foreigners in Germany, adjusted for age and sex",
+      "beschreibung": "Suspects resident in Germany per 100,000 inhabitants, 2009–2025: foreigners and Germans, with and without adjustment for age and sex.",
+      "stichworte": [
+        "Assault",
+        "Foreigners",
+        "Germans",
+        "Offences against life",
+        "Robbery",
+        "adjusted",
+        "unadjusted"
+      ]
+    }
+  },
+  "quellen": [
+    {
+      "id": "bka_pks",
+      "anbieter": "Bundeskriminalamt",
+      "inhalt": "Polizeiliche Kriminalstatistik: Tabellen zu Tatverdächtigen, Opfern, Belastungszahlen und Bevölkerung",
+      "lizenz": "Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0)",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Änderungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
+      ],
+      "datenseite": "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
+    }
+  ],
+  "dateien": {
+    "de": {
+      "png": "alters-und-geschlechtsbereinigte-raten.png",
+      "svg": "alters-und-geschlechtsbereinigte-raten.svg",
+      "csv": "alters-und-geschlechtsbereinigte-raten.csv",
+      "vorschau": "alters-und-geschlechtsbereinigte-raten_vorschau.webp",
+      "teilen": "alters-und-geschlechtsbereinigte-raten_teilen.png"
+    },
+    "en": {
+      "png": "alters-und-geschlechtsbereinigte-raten_en.png",
+      "svg": "alters-und-geschlechtsbereinigte-raten_en.svg",
+      "csv": "alters-und-geschlechtsbereinigte-raten.csv",
+      "vorschau": "alters-und-geschlechtsbereinigte-raten_en_vorschau.webp",
+      "teilen": "alters-und-geschlechtsbereinigte-raten_en_teilen.png"
+    }
+  },
+  "pruefsummen": {
+    "alters-und-geschlechtsbereinigte-raten.csv": "393c0c79caacbaed89955eb9d4c329c4ec473e4728595dbcf5f6c7fc8d57af8e",
+    "alters-und-geschlechtsbereinigte-raten.png": "f4bea4e544e3e1bd614441e4235a6e824adb82523fe76d3b0d5333f54a8cf49a",
+    "alters-und-geschlechtsbereinigte-raten.svg": "8904e39e915814556bbe8e2ee92f5422a6f6c419dca15c408cf69af027db24fc",
+    "alters-und-geschlechtsbereinigte-raten_en.png": "b37ae8ca7852ba28554e825a70eb8f13ca4013ad71f5babd335ecd63c7a3beb0",
+    "alters-und-geschlechtsbereinigte-raten_en.svg": "c3e7b69ead117ae37f8fc9d2b5c30b51b65a9f3a20ebd059a9cb7ab2867ae1bb",
+    "alters-und-geschlechtsbereinigte-raten_en_teilen.png": "4d33fbb3b1f6ae8830275abfc7694cd77ce69fb28d317b3d82ab63f4db9bd63f",
+    "alters-und-geschlechtsbereinigte-raten_en_vorschau.webp": "810da998021bc51f0e54743562cee93f47dd083305262b6ebc2024e445074bb6",
+    "alters-und-geschlechtsbereinigte-raten_teilen.png": "20f298989c927372e8562e770cec9770021ea420e9a80b52158bb3b860277351",
+    "alters-und-geschlechtsbereinigte-raten_vorschau.webp": "0594752c2e4fdae6b7db266f079ec027dec1236062bdf83c4f59bac4db6ece46"
+  }
+}

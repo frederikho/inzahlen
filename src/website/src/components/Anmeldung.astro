@@ -1,0 +1,66 @@
+---
+// Reines HTML-Formular an Brevo: kein fremdes Skript, nichts wird beim Aufruf geladen.
+// Die Feldnamen (EMAIL, email_address_check, locale) gibt Brevo vor.
+import { texte, type Sprache } from "../i18n";
+import { newsletterZiel } from "../lib/newsletter";
+import { textadresse } from "../lib/routen";
+
+interface Props {
+  sprache: Sprache;
+}
+const { sprache } = Astro.props;
+const t = texte(sprache).newsletter;
+---
+
+<form method="post" action={newsletterZiel ?? undefined}>
+  <label for="newsletter-mail">{t.mail}</label>
+  <div class="zeile">
+    <input id="newsletter-mail" type="email" name="EMAIL" autocomplete="email" required />
+    <button class="knopf haupt" type="submit" disabled={!newsletterZiel}>{t.anmelden}</button>
+  </div>
+  {/* Falle für Programme: bleibt bei Menschen leer */}
+  <input class="nur-vorlesen" type="text" name="email_address_check" tabindex="-1" autocomplete="off" aria-hidden="true" />
+  <input type="hidden" name="locale" value={sprache} />
+  <p class="klein leise">
+    {t.einwilligung}{" "}
+    <a href={textadresse(sprache, "datenschutz").adresse}>{texte(sprache).nav.datenschutz}</a>
+  </p>
+  {!newsletterZiel && <p class="hinweiskasten">{t.ohneZiel}</p>}
+</form>
+
+<style>
+  form {
+    max-width: 560px;
+  }
+  label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+  }
+  .zeile {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  input[type="email"] {
+    flex: 1 1 220px;
+    min-width: 0;
+    min-height: 48px;
+    padding: 0 1.25em;
+    border: 1px solid var(--text-leise);
+    border-radius: 999px;
+    background: #fff;
+    color: var(--text);
+    font: inherit;
+  }
+  button {
+    justify-content: center;
+    min-height: 48px;
+    padding-inline: 1.5em;
+  }
+  button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+</style>

@@ -1,0 +1,34 @@
+jahr,straftat,pks_schluessel,paragrafen_verurteilte,verdaechtige_deutsch,verdaechtige_nichtdeutsch,verurteilte_deutsch,verurteilte_nichtdeutsch
+2023,Alle Straftaten ohne Verkehr und Ausländerrecht,890000,"ohne Straßenverkehr, AufenthG, AsylG, FreizügG/EU",1258090,668064,296454,184276
+2023,Mord und Totschlag,010000+020000,"§§ 211–213, 216 StGB, mit Versuchen",1559,1215,300,221
+2023,"Vergewaltigung, sexuelle Nötigung und Übergriff",111000+112100,"§§ 177, 178 StGB",9826,5732,929,685
+2023,Sexualdelikte insgesamt,100000,§§ 174–184l StGB,60235,24733,8059,3214
+2023,Raub,210000,"§§ 249–252, 255, 316a StGB",16162,14189,3319,2374
+2023,Gefährliche und schwere Körperverletzung,222000,"§§ 224, 226, 226a, 231 StGB",83091,59534,10593,6776
+2023,Einfache Körperverletzung,224000,§ 223 StGB,213175,113628,20742,11291
+2023,Diebstahl,****00,"§§ 242–244a, 247–248c StGB",211030,174313,47126,53682
+2023,Erschleichen von Leistungen,515000,§ 265a StGB,40876,57972,14116,10320
+2023,Urkundenfälschung,540000,§§ 267–281 StGB,29771,35574,12460,12603
+2023,Beleidigung,673000,§§ 185–200 StGB,144664,42382,18752,5891
+2024,Alle Straftaten ohne Verkehr und Ausländerrecht,890000,"ohne Straßenverkehr, AufenthG, AsylG, FreizügG/EU",1208756,668913,274982,184904
+2024,Mord und Totschlag,010000+020000,"§§ 211–213, 216 StGB, mit Versuchen",1591,1280,302,266
+2024,"Vergewaltigung, sexuelle Nötigung und Übergriff",111000+112100,"§§ 177, 178 StGB",10343,6372,961,713
+2024,Sexualdelikte insgesamt,100000,§§ 174–184l StGB,59493,24983,8705,3466
+2024,Raub,210000,"§§ 249–252, 255, 316a StGB",15704,15019,3471,2607
+2024,Gefährliche und schwere Körperverletzung,222000,"§§ 224, 226, 226a, 231 StGB",82885,63321,10397,7254
+2024,Einfache Körperverletzung,224000,§ 223 StGB,211977,118993,20005,11998
+2024,Diebstahl,****00,"§§ 242–244a, 247–248c StGB",197331,170212,46283,53556
+2024,Erschleichen von Leistungen,515000,§ 265a StGB,40057,54594,12763,10688
+2024,Urkundenfälschung,540000,§§ 267–281 StGB,27033,36608,9501,12306
+2024,Beleidigung,673000,§§ 185–200 StGB,150238,44502,18486,5907
+2025,Alle Straftaten ohne Verkehr und Ausländerrecht,890000,"ohne Straßenverkehr, AufenthG, AsylG, FreizügG/EU",1169218,650515,264930,183730
+2025,Mord und Totschlag,010000+020000,"§§ 211–213, 216 StGB, mit Versuchen",1524,1357,328,338
+2025,"Vergewaltigung, sexuelle Nötigung und Übergriff",111000+112100,"§§ 177, 178 StGB",11119,6686,988,758
+2025,Sexualdelikte insgesamt,100000,§§ 174–184l StGB,62066,24765,9484,3579
+2025,Raub,210000,"§§ 249–252, 255, 316a StGB",14912,14247,3388,2725
+2025,Gefährliche und schwere Körperverletzung,222000,"§§ 224, 226, 226a, 231 StGB",80000,60969,10146,7377
+2025,Einfache Körperverletzung,224000,§ 223 StGB,207945,118086,19166,11687
+2025,Diebstahl,****00,"§§ 242–244a, 247–248c StGB",187862,163725,43926,50076
+2025,Erschleichen von Leistungen,515000,§ 265a StGB,38413,48571,11897,10123
+2025,Urkundenfälschung,540000,§§ 267–281 StGB,27063,36926,8700,11917
+2025,Beleidigung,673000,§§ 185–200 StGB,152256,45255,17503,5884

@@ -1,0 +1,99 @@
+{
+  "slug": "auslaender-im-kaiserreich",
+  "name": "54_auslaender_im_kaiserreich",
+  "stand": "2026-12-31",
+  "veroeffentlicht": "2026-12-31",
+  "breite": 1700,
+  "hoehe": 1294,
+  "vorschau": {
+    "breite": 1100,
+    "hoehe": 550
+  },
+  "ausschnitt": [
+    0.2202,
+    0.8773
+  ],
+  "masse": {
+    "en": {
+      "breite": 1700,
+      "hoehe": 1216,
+      "vorschau": {
+        "breite": 1100,
+        "hoehe": 500
+      },
+      "ausschnitt": [
+        0.2343,
+        0.8694
+      ]
+    }
+  },
+  "texte": {
+    "de": {
+      "titel": "Schon im Kaiserreich wurden Ausländer häufiger verurteilt",
+      "untertitel": "Verurteilte je 1.000 Einwohner im Deutschen Reich, 1885 bis 1910.",
+      "hinweise": [
+        "Auf 1.000 Ausländer kamen je nach Jahr 38 bis 53 % mehr Verurteilte als auf 1.000 Deutsche. Gezählt sind rechtskräftige Verurteilungen, nicht alle begangenen Taten.",
+        "Alter und Geschlecht sind nicht berücksichtigt. 1910 waren rund 57 % der Ausländer männlich. Wie stark Alter und Geschlecht den Abstand beeinflussen, lässt sich aus diesen Quellen nicht berechnen.",
+        "Die Bevölkerung wurde im Dezember gezählt. Fehlten dabei Saisonarbeiter, ist die Rate der Ausländer überschätzt.",
+        "Gezeigt sind die sechs Jahre mit Volkszählung. Verglichen wird mit der ganzen Bevölkerung einschließlich der Kinder. Bei den Volkszählungen im Dezember waren 0,8 % (1885) bis 1,9 % (1910) der Einwohner Ausländer."
+      ],
+      "quelle": "Statistik des Deutschen Reichs, Band 451; Statistische Jahrbücher für das Deutsche Reich 1914 und 1939/40. Eigene Berechnungen."
+    },
+    "en": {
+      "titel": "Foreigners were already convicted more often in the German Empire",
+      "untertitel": "People convicted per 1,000 inhabitants of the German Empire, 1885 to 1910.",
+      "hinweise": [
+        "Depending on the year, there were 38 to 53% more convicted people per 1,000 foreigners than per 1,000 Germans. The figures count final convictions, not all offences committed.",
+        "Age and sex are not taken into account. In 1910, around 57% of foreigners were male. How strongly age and sex affect the gap cannot be calculated from these sources.",
+        "The population was counted in December. If seasonal workers were missing at that time, the rate for foreigners is overstated.",
+        "The chart shows the six years with a census. Rates are based on the whole population, including children. In the December censuses, 0.8% (1885) to 1.9% (1910) of inhabitants were foreigners."
+      ],
+      "quelle": "Statistik des Deutschen Reichs, vol. 451; Statistische Jahrbücher für das Deutsche Reich (statistical yearbooks) 1914 and 1939/40. Own calculations.",
+      "adresse": "foreigners-in-the-german-empire",
+      "seitentitel": "Foreigners and crime in Germany under the German Empire",
+      "beschreibung": "People convicted per 1,000 inhabitants of the German Empire, 1885 to 1910: foreigners compared with Germans.",
+      "stichworte": []
+    }
+  },
+  "quellen": [
+    {
+      "id": "reichsstatistik",
+      "anbieter": "Kaiserliches Statistisches Amt und Statistisches Reichsamt",
+      "inhalt": "Statistische Jahrbücher für das Deutsche Reich 1903 (S. 206 f.), 1908 (S. 258 f.), 1914 (S. 2, 332 f.), 1934 (S. 42 f.), 1936 (S. 52 f., 56 f.), 1937 (S. 54 f.), 1938 (S. 58 f.), 1939/40 (S. 625) und 1941/42 (S. 84 f., 88 f.), Statistik des Deutschen Reichs Band 451 (Scans der Universitätsbibliothek Mannheim); Zahlen von Hand übertragen",
+      "lizenz": "Schutzfrist abgelaufen (amtliche Werke ohne genannten Urheber, erschienen spätestens 1942)",
+      "auszuege": "ja",
+      "bedingungen": [],
+      "links": [
+        "https://www.gesetze-im-internet.de/urhg/__66.html"
+      ],
+      "datenseite": "https://digi.bib.uni-mannheim.de/fileadmin/statjahrb/"
+    }
+  ],
+  "dateien": {
+    "de": {
+      "png": "auslaender-im-kaiserreich.png",
+      "svg": "auslaender-im-kaiserreich.svg",
+      "csv": "auslaender-im-kaiserreich.csv",
+      "vorschau": "auslaender-im-kaiserreich_vorschau.webp",
+      "teilen": "auslaender-im-kaiserreich_teilen.png"
+    },
+    "en": {
+      "png": "auslaender-im-kaiserreich_en.png",
+      "svg": "auslaender-im-kaiserreich_en.svg",
+      "csv": "auslaender-im-kaiserreich.csv",
+      "vorschau": "auslaender-im-kaiserreich_en_vorschau.webp",
+      "teilen": "auslaender-im-kaiserreich_en_teilen.png"
+    }
+  },
+  "pruefsummen": {
+    "auslaender-im-kaiserreich.csv": "dc58760a43572f2db7160dafb6f1ddfeffd289393fa48ff76dbfd80bab271c6d",
+    "auslaender-im-kaiserreich.png": "a1ceb2db8d5fe9d1963e4a6c3eae846acdac688bc41cb58909c374f7bf48be89",
+    "auslaender-im-kaiserreich.svg": "6c47aea6ad2b2858ff48ee53d8bba19c75df90a79a3ea5e579eb8f8d1cb685b9",
+    "auslaender-im-kaiserreich_en.png": "78d6f0f9a2c5de6e0b7e7392ca532b8fc26e738f57b063a796e79c57792e33de",
+    "auslaender-im-kaiserreich_en.svg": "4b9f33a5676cb8694d16cad456b1eddb190c793450fdf0999782b506c37a2882",
+    "auslaender-im-kaiserreich_en_teilen.png": "9b41ecef7d7e3461dc19100041e9f35e7447f6af81894873502fbaea1c31f16f",
+    "auslaender-im-kaiserreich_en_vorschau.webp": "bf60cbc8917f4505aefc3817ff512f2c351d270323ba168ce00492e23a0f43a0",
+    "auslaender-im-kaiserreich_teilen.png": "4cf8f4f2c8e8773f38845b37f788dfd0e1f61ef36a818dcbbf0770803f99cd68",
+    "auslaender-im-kaiserreich_vorschau.webp": "a89fc16a0b1c39834b8b6b232c0fef4b1a40983e825842dc364008ad74c7cf6f"
+  }
+}

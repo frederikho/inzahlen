@@ -1,0 +1,195 @@
+---
+import GrafikKarte from "../components/GrafikKarte.astro";
+import Kreise from "../components/Kreise.astro";
+import { texte, type Sprache } from "../i18n";
+import { rubriken } from "../inhalte/themen";
+import Basis from "../layouts/Basis.astro";
+import { gelisteteGrafiken } from "../lib/grafiken";
+
+interface Props {
+  sprache: Sprache;
+}
+const { sprache } = Astro.props;
+const t = texte(sprache);
+const grafiken = gelisteteGrafiken(sprache);
+const themen = rubriken.flatMap((r) => r.bereiche.flatMap((b) => b.themen)).filter((th) => grafiken.some((g) => g.thema === th.id));
+// in der Reihenfolge der Rubriken und Themen
+const sortiert = themen.flatMap((th) => grafiken.filter((g) => g.thema === th.id));
+---
+
+<Basis sprache={sprache} route={{ art: "grafiken" }} titel={t.liste.titel} beschreibung={t.liste.einleitung}>
+  <div class="seitenkopf">
+    <Kreise lage={2} class="kopfschmuck" />
+    <div class="huelle">
+      <h1>{t.liste.titel}</h1>
+      <p>{t.liste.einleitung}</p>
+    </div>
+  </div>
+
+  <div class="huelle abschnitt">
+    <div class="filter" hidden data-einzahl={t.liste.treffer[0]} data-mehrzahl={t.liste.treffer[1]}>
+      <form class="suche" role="search">
+        <label class="nur-vorlesen" for="listensuche">{t.liste.suchfeld}</label>
+        <input id="listensuche" type="search" name="q" placeholder={t.start.suchfeld} autocomplete="off" />
+      </form>
+      <div class="chips" role="group" aria-label={t.liste.filter}>
+        <button type="button" class="chip" data-thema="" aria-pressed="true">{t.liste.alle}</button>
+        {
+          themen.map((th) => (
+            <button type="button" class="chip" data-thema={th.id} aria-pressed="false">
+              {th.texte[sprache].titel}
+            </button>
+          ))
+        }
+      </div>
+      <p class="leise klein" aria-live="polite" data-anzahl>{t.grafik.anzahl(sortiert.length)}</p>
+    </div>
+
+    <ul class="gitter">
+      {sortiert.map((g) => <GrafikKarte sprache={sprache} grafik={g} ebene="h2" />)}
+    </ul>
+
+    <div class="keine" hidden>
+      <Kreise lage={3} class="leerbild" />
+      <p>{t.liste.keine}</p>
+      <button type="button" class="knopf" data-zuruecksetzen>{t.liste.zuruecksetzen}</button>
+    </div>
+    {!sortiert.length && <p class="leise">{t.start.leer}</p>}
+  </div>
+</Basis>
+
+<script>
+  import { glatt, passt } from "../lib/suche";
+
+  const filter = document.querySelector<HTMLElement>(".filter");
+  const feld = document.querySelector<HTMLInputElement>("#listensuche");
+  if (filter && feld) {
+    const karten = [...document.querySelectorAll<HTMLElement>(".karte")].map((el) => ({
+      el,
+      thema: el.dataset.thema!,
+      text: glatt(el.dataset.suchtext!),
+    }));
+    const chips = [...filter.querySelectorAll<HTMLButtonElement>(".chip")];
+    const anzahl = filter.querySelector<HTMLElement>("[data-anzahl]")!;
+    const keine = document.querySelector<HTMLElement>(".keine")!;
+    const start = new URLSearchParams(location.search);
+    let thema = chips.some((c) => c.dataset.thema === start.get("thema")) ? start.get("thema")! : "";
+    feld.value = start.get("q") ?? "";
+
+    const anwenden = () => {
+      let n = 0;
+      for (const k of karten) {
+        const zeigen = (!thema || k.thema === thema) && passt(feld.value, k.text);
+        k.el.hidden = !zeigen;
+        if (zeigen) n++;
+      }
+      for (const c of chips) c.setAttribute("aria-pressed", String(c.dataset.thema === thema));
+      anzahl.textContent = `${n} ${n === 1 ? filter.dataset.einzahl : filter.dataset.mehrzahl}`;
+      keine.hidden = n > 0 || !karten.length;
+      // Suche in der Adresse, damit sie sich teilen lässt
+      const p = new URLSearchParams();
+      if (feld.value) p.set("q", feld.value);
+      if (thema) p.set("thema", thema);
+      history.replaceState(null, "", p.size ? `?${p}` : location.pathname);
+    };
+
+    filter.hidden = false;
+    feld.addEventListener("input", anwenden);
+    feld.form!.addEventListener("submit", (e) => e.preventDefault());
+    for (const c of chips)
+      c.addEventListener("click", () => {
+        thema = c.dataset.thema!;
+        anwenden();
+      });
+    document.querySelector("[data-zuruecksetzen]")?.addEventListener("click", () => {
+      thema = "";
+      feld.value = "";
+      anwenden();
+      feld.focus();
+    });
+    anwenden();
+  }
+</script>
+
+<style>
+  .seitenkopf :global(.kopfschmuck) {
+    position: absolute;
+    right: 6%;
+    top: -40px;
+    width: 200px;
+  }
+  .filter {
+    margin-bottom: 28px;
+  }
+  .filter[hidden],
+  .keine[hidden] {
+    display: none;
+  }
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 16px 0 12px;
+  }
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 36px;
+    padding: 0 14px;
+    border: 1px solid var(--linie);
+    border-radius: 999px;
+    background: #fff;
+    color: var(--text);
+    font: 0.88rem var(--schrift);
+    cursor: pointer;
+  }
+  .chip::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--linie);
+  }
+  .chip[aria-pressed="true"] {
+    border-color: var(--nacht);
+    background: var(--nacht);
+    color: #fff;
+  }
+  .chip[aria-pressed="true"]::before {
+    background: var(--akzent);
+  }
+  .keine {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 24px 0;
+    text-align: center;
+  }
+  .keine :global(.leerbild) {
+    width: 140px;
+    margin-bottom: 12px;
+  }
+  .gitter :global(li[hidden]) {
+    display: none;
+  }
+  @media (max-width: 640px) {
+    .chips {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      margin-inline: calc(-1 * var(--rand));
+      padding: 2px var(--rand);
+      scrollbar-width: none;
+    }
+    .chip {
+      flex: none;
+      min-height: 44px;
+    }
+  }
+  @media (max-width: 760px) {
+    .seitenkopf :global(.kopfschmuck) {
+      right: -80px;
+      opacity: 0.6;
+    }
+  }
+</style>

@@ -1,0 +1,160 @@
+---
+import Kreise from "../components/Kreise.astro";
+import Titel from "../components/Titel.astro";
+import { REPOSITORY } from "../einstellungen.mjs";
+import { texte, type Sprache } from "../i18n";
+import Basis from "../layouts/Basis.astro";
+import { dateiAdresse, dateienVon, etikett, grafikenIn, type Quelle } from "../lib/grafiken";
+import { adresse } from "../lib/routen";
+
+interface Props {
+  sprache: Sprache;
+}
+const { sprache } = Astro.props;
+const t = texte(sprache);
+const grafiken = grafikenIn(sprache);
+// nur Quellen, die in einer gezeigten Grafik stecken
+const quellen = new Map<string, { quelle: Quelle; anzahl: number }>();
+for (const g of grafiken) {
+  for (const q of g.quellen) {
+    const eintrag = quellen.get(q.id) ?? { quelle: q, anzahl: 0 };
+    eintrag.anzahl++;
+    quellen.set(q.id, eintrag);
+  }
+}
+const host = (url: string) => new URL(url).hostname.replace(/^www\./, "");
+---
+
+<Basis sprache={sprache} route={{ art: "quellen" }} titel={t.quellen.titel} beschreibung={t.quellen.einleitung} nichtIndexieren>
+  <div class="seitenkopf">
+    <Kreise lage={1} class="kopfschmuck" />
+    <div class="huelle">
+      <p class="hinweiskasten admin"><strong>{t.fuss.admin}:</strong> {t.quellen.nurLokal}</p>
+      <h1>{t.quellen.titel}</h1>
+      <p>{t.quellen.einleitung}</p>
+    </div>
+  </div>
+
+  <div class="huelle abschnitt">
+    {REPOSITORY && <p><a href={REPOSITORY}>{t.quellen.repository}</a></p>}
+    {
+      quellen.size > 0 ? (
+        <>
+          <section>
+            <Titel>{t.quellen.anbieter}</Titel>
+            <ul class="karten">
+              {[...quellen.values()].map(({ quelle: q, anzahl }) => (
+                <li id={q.id}>
+                  <h3>{q.anbieter}</h3>
+                  <p>{q.inhalt}</p>
+                  <dl>
+                    <dt>{t.quellen.lizenz}</dt>
+                    <dd>{q.lizenz}</dd>
+                    {q.bedingungen.length > 0 && (
+                      <>
+                        <dt>{t.quellen.bedingungen}</dt>
+                        <dd>{q.bedingungen.join("; ")}</dd>
+                      </>
+                    )}
+                    {q.links.length > 0 && (
+                      <>
+                        <dt>{t.quellen.links}</dt>
+                        <dd>
+                          {q.links.map((url, i) => (
+                            <>
+                              {i > 0 && ", "}
+                              <a href={url} rel="noopener">{host(url)}</a>
+                            </>
+                          ))}
+                        </dd>
+                      </>
+                    )}
+                    <dt>{t.quellen.verwendet}</dt>
+                    <dd>{t.grafik.anzahl(anzahl)}</dd>
+                  </dl>
+                </li>
+              ))}
+            </ul>
+          </section>
+          <section class="abschnitt">
+            <Titel>{t.quellen.downloads}</Titel>
+            <div class="rollen">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">{t.grafik.eine}</th>
+                    <th scope="col">CSV</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {grafiken.map((g) => (
+                    <tr>
+                      <td>
+                        <a href={adresse(sprache, { art: "grafik", slug: g.slug })}>{g.texte[sprache]!.titel}</a>{" "}
+                        {g.entwurf && <span class={`etikett stand-${g.status}`}>{etikett(g, t)}</span>}
+                      </td>
+                      <td>
+                        {dateienVon(g, sprache).csv ? (
+                          <a href={dateiAdresse(g, dateienVon(g, sprache).csv!)} download>
+                            CSV
+                          </a>
+                        ) : (
+                          "nur Bild"
+                        )}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </>
+      ) : (
+        <p class="leise">{t.start.leer}</p>
+      )
+    }
+  </div>
+</Basis>
+
+<style>
+  .admin {
+    margin-bottom: 20px;
+  }
+  .seitenkopf :global(.kopfschmuck) {
+    position: absolute;
+    right: 6%;
+    top: -50px;
+    width: 210px;
+  }
+  .karten {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .karten li {
+    padding: 18px 20px;
+    border: 1px solid var(--linie);
+    border-radius: 14px;
+    overflow-wrap: anywhere;
+  }
+  dl {
+    margin: 0;
+    font-size: 0.88rem;
+  }
+  dt {
+    margin-top: 8px;
+    font-weight: 600;
+  }
+  dd {
+    margin: 0;
+  }
+  @media (max-width: 760px) {
+    .seitenkopf :global(.kopfschmuck) {
+      right: -90px;
+      opacity: 0.6;
+    }
+  }
+</style>

@@ -1,0 +1,30 @@
+{
+  "name": "migration-in-zahlen",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "ASTRO_TELEMETRY_DISABLED=1 ENTWUERFE=1 astro dev",
+    "dev:website": "ASTRO_TELEMETRY_DISABLED=1 VORGEMERKT=1 astro dev --port 4322 --ignore-lock",
+    "build": "ASTRO_TELEMETRY_DISABLED=1 astro build",
+    "dev:englisch": "ASTRO_TELEMETRY_DISABLED=1 VORGEMERKT=1 SPRACHEN=en astro dev --port 4323 --ignore-lock",
+    "build:englisch": "ASTRO_TELEMETRY_DISABLED=1 BEIDE_DOMAINS=1 SPRACHEN=en astro build --outDir dist-englisch",
+    "build:vorschau": "ASTRO_TELEMETRY_DISABLED=1 ENTWUERFE=1 astro build --outDir dist-vorschau",
+    "preview": "ASTRO_TELEMETRY_DISABLED=1 astro preview",
+    "preview:vorschau": "ASTRO_TELEMETRY_DISABLED=1 astro preview --outDir dist-vorschau",
+    "check": "ASTRO_TELEMETRY_DISABLED=1 astro check",
+    "test": "node --test 'tests/*.test.ts' 'src/inhalte/artikel/*/*.test.ts'"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-sans": "5.3.0",
+    "astro": "7.4.13",
+    "smol-toml": "1.9.1"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "@types/node": "24.19.4",
+    "typescript": "5.9.3"
+  }
+}

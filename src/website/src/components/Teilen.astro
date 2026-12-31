@@ -1,0 +1,238 @@
+---
+// Teilen ohne eingebettete Dienste: gewöhnliche Links, die erst beim Anklicken
+// etwas übertragen.
+import { texte, type Sprache } from "../i18n";
+import { datumApa } from "../lib/format";
+
+interface Props {
+  sprache: Sprache;
+  titel: string;
+  seite: string; // vollständige Adresse der Seite
+  bild: string; // vollständige Adresse der PNG-Datei
+  bildPfad: string; // dieselbe Datei, relativ
+  dateiname: string;
+  breite: number;
+  hoehe: number;
+  stand: string; // Tag der Veröffentlichung oder letzten Änderung (JJJJ-MM-TT)
+}
+const { sprache, titel, seite, bild, bildPfad, dateiname, breite, hoehe, stand } = Astro.props;
+const t = texte(sprache);
+const g = t.grafik;
+const [u, ti, beides] = [seite, titel, `${titel} ${seite}`].map(encodeURIComponent);
+
+const dienste = [
+  ["Bluesky", `https://bsky.app/intent/compose?text=${beides}`],
+  ["X", `https://x.com/intent/post?text=${ti}&url=${u}`],
+  ["Facebook", `https://www.facebook.com/sharer/sharer.php?u=${u}`],
+  ["LinkedIn", `https://www.linkedin.com/sharing/share-offsite/?url=${u}`],
+  ["Reddit", `https://www.reddit.com/submit?url=${u}&title=${ti}`],
+  ["WhatsApp", `https://wa.me/?text=${beides}`],
+  ["E-Mail", `mailto:?subject=${ti}&body=${beides}`],
+];
+const attribut = (s: string) =>
+  s.replaceAll("&", "&amp;").replaceAll('"', "&quot;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
+const code = `<a href="${seite}"><img src="${bild}" alt="${attribut(`${titel} – ${t.seite.name}`)}" width="${Math.round(breite / 2)}" height="${Math.round(hoehe / 2)}" style="max-width:100%;height:auto"></a>`;
+// APA (7. Auflage): Urheber. (Jahr, Tag). Titel kursiv [Art]. Adresse
+const vorTitel = `${t.seite.name}. (${datumApa(sprache, stand)}). `;
+const nachTitel = ` [${g.zitatArt}]. ${seite}`;
+const zitat = vorTitel + titel + nachTitel;
+const zitatHtml = `${attribut(vorTitel)}<i>${attribut(titel)}</i>${attribut(nachTitel)}`;
+---
+
+<div class="teilen" data-kopiert={g.kopiert} data-fehler={g.kopierenFehler} data-teilen-fehler={g.teilenFehler}>
+  <div class="reihe">
+    <button
+      type="button"
+      class="knopf haupt"
+      data-geraet
+      data-titel={titel}
+      data-seite={seite}
+      data-datei={bildPfad}
+      data-dateiname={dateiname}
+      hidden>{g.teilenGeraet}</button
+    >
+    <button type="button" class="knopf" data-kopieren={seite} hidden>{g.linkKopieren}</button>
+    <button type="button" class="knopf" data-bild={bildPfad} hidden>{g.bildKopieren}</button>
+  </div>
+
+  <p class="leise klein">{g.teilenUeber}</p>
+  <div class="reihe">
+    {
+      dienste.map(([name, href]) => (
+        <a class="knopf" href={href} target={href!.startsWith("mailto:") ? undefined : "_blank"} rel="noopener noreferrer">
+          {name}
+        </a>
+      ))
+    }
+    <button type="button" class="knopf" data-mastodon={`${titel} ${seite}`} data-frage={g.mastodonFrage} hidden>
+      Mastodon
+    </button>
+  </div>
+
+  <details>
+    <summary>{g.einbetten}</summary>
+    <p class="leise klein">{g.einbettenHinweis}</p>
+    <textarea readonly rows="4" aria-label={g.einbetten}>{code}</textarea>
+    <button type="button" class="knopf" data-kopieren={code} hidden>{g.kopieren}</button>
+  </details>
+  <details>
+    <summary>{g.zitieren}</summary>
+    <p class="zitat">{vorTitel}<i>{titel}</i>{nachTitel}</p>
+    <button type="button" class="knopf" data-kopieren={zitat} data-html={zitatHtml} hidden>{g.kopieren}</button>
+  </details>
+  <p class="nur-vorlesen" aria-live="polite" data-meldung></p>
+</div>
+
+<script>
+  for (const kasten of document.querySelectorAll<HTMLElement>(".teilen")) {
+    const meldung = kasten.querySelector<HTMLElement>("[data-meldung]")!;
+    const zeige = (knopf: HTMLElement, text: string) => {
+      knopf.dataset.text ??= knopf.textContent ?? "";
+      knopf.textContent = text;
+      meldung.textContent = text;
+      window.setTimeout(() => (knopf.textContent = knopf.dataset.text!), 2200);
+    };
+    const kopiere = async (knopf: HTMLElement, aufgabe: () => Promise<void>) => {
+      try {
+        await aufgabe();
+        zeige(knopf, kasten.dataset.kopiert!);
+      } catch {
+        zeige(knopf, kasten.dataset.fehler!);
+      }
+    };
+
+    // Knöpfe erscheinen nur, wenn der Browser die Funktion hat
+    for (const knopf of kasten.querySelectorAll<HTMLButtonElement>("[data-kopieren]")) {
+      if (!navigator.clipboard) continue;
+      knopf.hidden = false;
+      knopf.addEventListener("click", () =>
+        kopiere(knopf, () => {
+          const { kopieren: text, html } = knopf.dataset;
+          if (!html || !("ClipboardItem" in window)) return navigator.clipboard.writeText(text!);
+          // mit Formatierung, damit der Titel in Word kursiv bleibt
+          return navigator.clipboard.write([
+            new ClipboardItem({
+              "text/plain": new Blob([text!], { type: "text/plain" }),
+              "text/html": new Blob([html], { type: "text/html" }),
+            }),
+          ]);
+        }),
+      );
+    }
+
+    const bild = kasten.querySelector<HTMLButtonElement>("[data-bild]");
+    if (bild && navigator.clipboard && "ClipboardItem" in window) {
+      bild.hidden = false;
+      bild.addEventListener("click", () =>
+        kopiere(bild, () =>
+          // Das Promise im ClipboardItem verlangt Safari
+          navigator.clipboard.write([
+            new ClipboardItem({
+              "image/png": fetch(bild.dataset.bild!).then((r) => {
+                if (!r.ok) throw new Error(r.statusText);
+                return r.blob();
+              }),
+            }),
+          ]),
+        ),
+      );
+    }
+
+    const geraet = kasten.querySelector<HTMLButtonElement>("[data-geraet]");
+    // Nur auf Handy und Tablet: Am Computer ist das Teilen-Menü des Systems unzuverlässig
+    if (geraet && "share" in navigator && window.matchMedia("(pointer: coarse)").matches) {
+      geraet.hidden = false;
+      // Bild vorab laden: Teilen muss unmittelbar auf den Klick folgen
+      let datei: File | undefined;
+      const lade = async () => {
+        const antwort = await fetch(geraet.dataset.datei!);
+        if (antwort.ok)
+          datei = new File([await antwort.blob()], geraet.dataset.dateiname!, { type: "image/png" });
+      };
+      kasten.closest("details")?.addEventListener("toggle", () => !datei && lade(), { once: true });
+      geraet.addEventListener("click", () => {
+        const daten: ShareData = { title: geraet.dataset.titel, url: geraet.dataset.seite };
+        if (datei && navigator.canShare?.({ files: [datei] })) daten.files = [datei];
+        navigator.share(daten).catch((fehler) => {
+          // AbortError: Menü ohne Auswahl geschlossen
+          if (fehler?.name !== "AbortError") zeige(geraet, kasten.dataset.teilenFehler!);
+        });
+      });
+    }
+
+    const mastodon = kasten.querySelector<HTMLButtonElement>("[data-mastodon]");
+    if (mastodon) {
+      mastodon.hidden = false;
+      mastodon.addEventListener("click", () => {
+        let bisher = "";
+        try {
+          bisher = localStorage.getItem("mastodon") ?? "";
+        } catch {}
+        const eingabe = window.prompt(mastodon.dataset.frage, bisher);
+        const server = eingabe?.trim().replace(/^https?:\/\//, "").replace(/\/.*$/, "");
+        if (!server || !/^[a-z0-9.-]+\.[a-z]{2,}$/i.test(server)) return;
+        try {
+          localStorage.setItem("mastodon", server);
+        } catch {}
+        const ziel = `https://${server}/share?text=${encodeURIComponent(mastodon.dataset.mastodon!)}`;
+        window.open(ziel, "_blank", "noopener,noreferrer");
+      });
+    }
+  }
+</script>
+
+<style>
+  .reihe {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  p {
+    margin-bottom: 6px;
+  }
+  details {
+    margin-top: 8px;
+  }
+  summary {
+    padding-block: 8px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  .zitat {
+    margin: 8px 0;
+    padding: 10px;
+    border: 1px solid var(--linie);
+    border-radius: 8px;
+    background: #fff;
+    font-size: 0.95rem;
+    overflow-wrap: anywhere;
+  }
+  textarea {
+    display: block;
+    width: 100%;
+    margin: 8px 0;
+    padding: 10px;
+    border: 1px solid var(--linie);
+    border-radius: 8px;
+    color: var(--text);
+    font: 0.8rem/1.5 ui-monospace, "SFMono-Regular", Menlo, monospace;
+    resize: vertical;
+  }
+  @media (max-width: 640px) {
+    .reihe {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .reihe .knopf {
+      justify-content: center;
+    }
+    .reihe .haupt {
+      grid-column: 1 / -1;
+    }
+    /* unter 16px vergrößert iOS beim Antippen die ganze Seite */
+    textarea {
+      font-size: 16px;
+    }
+  }
+</style>

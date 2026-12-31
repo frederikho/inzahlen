@@ -1,0 +1,57 @@
+---
+import { texte, type Sprache } from "../i18n";
+import { artikelIn } from "../lib/artikel";
+import { datum } from "../lib/format";
+import { adresse } from "../lib/routen";
+
+interface Props {
+  sprache: Sprache;
+  /** Überschriftenebene passend zur Umgebung */
+  ebene?: "h2" | "h3";
+}
+const { sprache, ebene: Ebene = "h3" } = Astro.props;
+const t = texte(sprache);
+---
+
+<ul class="gitter">
+  {
+    artikelIn(sprache).map((a) => (
+      <li>
+        <a href={adresse(sprache, { art: "artikel", id: a.id })}>
+          <Ebene>{a.texte[sprache]!.titel}</Ebene>
+          <p>{a.texte[sprache]!.beschreibung}</p>
+          <span class="leise klein">
+            {t.artikel.stand}: {datum(sprache, a.stand)}
+          </span>
+          {a.entwurf && <span class="etikett">{t.vorschau.entwurf}</span>}
+        </a>
+      </li>
+    ))
+  }
+</ul>
+
+<style>
+  a {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    height: 100%;
+    padding: 18px 20px;
+    border: 1px solid var(--linie);
+    border-radius: 14px;
+    color: var(--text);
+    text-decoration: none;
+  }
+  a:hover {
+    border-color: var(--akzent);
+  }
+  a > :global(h2),
+  a > :global(h3) {
+    margin: 0;
+    font-size: 1.2rem;
+  }
+  p {
+    margin: 0;
+  }
+</style>

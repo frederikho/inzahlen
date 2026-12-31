@@ -1,0 +1,22 @@
+---
+// Das wiederkehrende Motiv: die drei Kreise in ihrer Anordnung aus dem Logo.
+// Reine Zierde – die Größen bedeuten nichts und stellen keine Daten dar.
+interface Props {
+  /** Anordnung, damit sich Flächen nicht gleichen */
+  lage?: 0 | 1 | 2 | 3;
+  dunkel?: boolean;
+  class?: string;
+}
+const { lage = 0, dunkel = false, class: klasse } = Astro.props;
+const drehung = ["", "scale(-1 1) translate(-32 0)", "rotate(90 16 16)", "rotate(180 16 16)"][lage];
+const haupt = dunkel ? "#ffffff" : "var(--nacht)";
+const deckung = dunkel ? [0.07, 0.12, 0.55] : [0.05, 0.09, 0.22];
+---
+
+<svg class={klasse} viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <g transform={drehung}>
+    <circle cx="4.8" cy="27.2" r="4.8" fill={haupt} opacity={deckung[0]}></circle>
+    <circle cx="11.5" cy="6.6" r="6.6" fill={haupt} opacity={deckung[1]}></circle>
+    <circle cx="23.6" cy="18.5" r="8.4" fill={dunkel ? "var(--smaragd-hell)" : "var(--smaragd)"} opacity={deckung[2]}></circle>
+  </g>
+</svg>

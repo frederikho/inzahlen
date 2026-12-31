@@ -1,0 +1,146 @@
+{
+  "slug": "westliche-auslaender-sachbeschaedigung",
+  "name": "49_westliche_laender_sachbeschaedigung",
+  "stand": "2026-12-31",
+  "veroeffentlicht": "2026-12-31",
+  "breite": 1700,
+  "hoehe": 1888,
+  "vorschau": {
+    "breite": 1100,
+    "hoehe": 767
+  },
+  "ausschnitt": [
+    0.2039,
+    0.832
+  ],
+  "masse": {
+    "en": {
+      "breite": 1700,
+      "hoehe": 1802,
+      "vorschau": {
+        "breite": 1100,
+        "hoehe": 744
+      },
+      "ausschnitt": [
+        0.1859,
+        0.824
+      ]
+    }
+  },
+  "texte": {
+    "de": {
+      "titel": "Sachbeschädigung: Westliche Ausländer haben meist höhere Raten als Deutsche",
+      "untertitel": "Sachbeschädigung in Deutschland 2023–2025 laut Polizeilicher Kriminalstatistik: Tatverdächtige je hier lebende Person der jeweiligen Staatsbürgerschaft, im Vergleich zu Deutschen (1×).",
+      "hinweise": [
+        "Gezeigt sind Westeuropa (die EU-Staaten vor der Erweiterung 2004 ohne Deutschland, dazu die Schweiz und Großbritannien) sowie die USA, Kanada und Australien. Für Staaten mit weniger als 10.000 Menschen in Deutschland, etwa Norwegen oder Neuseeland, berechnen wir keine Raten.",
+        "14 der 18 Staaten liegen über dem Wert der Deutschen. Zusammen haben sie das 1,2-Fache der Rate Deutscher, alle Ausländer das 1,8-Fache. Eine weitere Grafik zeigt [alle Straftaten zusammen](grafik:westliche-auslaender).",
+        "Gezählt werden alle Tatverdächtigen, auch Touristen, Pendler, Durchreisende und stationierte Soldaten. Sie fehlen in der Bevölkerungszahl, das erhöht die Raten. Wie viele es je Staat sind, veröffentlicht das BKA für diese Staaten nicht. Von allen ausländischen Tatverdächtigen hatten 2023–2025 rund 17 % keinen bekannten Wohnsitz in Deutschland. Wäre der Anteil überall gleich hoch, lägen ohne diese Personen noch 12 von 18 Staaten über dem Wert der Deutschen.",
+        "Raten sind nicht nach Alter, Geschlecht, Einkommen oder Wohnort bereinigt. Für alle Ausländer zusammen gibt es [nach Alter und Geschlecht bereinigte Raten](grafik:alters-und-geschlechtsbereinigte-raten).",
+        "Statistisch nicht gesichert heißt: Der Unterschied zu Deutschen könnte Zufall sein, weil aus diesen Staaten wenige Tatverdächtige kommen oder der Unterschied klein ist (95-%-Bereich). Das gilt für Kanada, Portugal, Dänemark, Irland und Australien.",
+        "Drei Jahre sind zusammengezählt, weil aus einigen Staaten nur wenige Tatverdächtige kommen. In einzelnen Jahren schwankt das Ergebnis deutlich.",
+        "Die Einwohnerzahlen stammen aus dem Ausländerzentralregister. Mit der amtlichen Bevölkerungsstatistik wären die Raten der Ausländer etwa ein Siebtel höher."
+      ],
+      "quelle": "PKS Bundeskriminalamt, Berichtsjahre 2023–2025, V1.0, Tabelle T62 (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); Statistisches Bundesamt (Destatis), Ausländische Bevölkerung (Ausländerzentralregister), Berichtsjahre 2023–2025 und Bevölkerungsfortschreibung auf Basis Zensus 2022, Berichtsjahre 2023–2025; eigene Berechnung."
+    },
+    "en": {
+      "titel": "Property damage: Western foreigners in Germany tend to have higher rates than Germans",
+      "untertitel": "Property damage in Germany 2023–2025 according to police crime statistics: suspects per person of each citizenship living in Germany, compared with Germans (1×).",
+      "hinweise": [
+        "The chart shows Western Europe (the EU countries before the 2004 enlargement, without Germany, plus Switzerland and the United Kingdom) as well as the USA, Canada and Australia. We do not calculate rates for countries with fewer than 10,000 people in Germany, such as Norway or New Zealand.",
+        "14 of the 18 countries are above the value for Germans. Together they have 1.2 times the rate of Germans; all foreigners have 1.8 times. Another chart shows [all offences combined](grafik:westliche-auslaender).",
+        "All suspects are counted, including tourists, commuters, people passing through and stationed soldiers. They are missing from the population figures, which raises the rates. The Federal Criminal Police Office (BKA) does not publish how many there are for each of these countries. Of all foreign suspects, around 17% had no known residence in Germany in 2023–2025. If the share were the same everywhere, 12 of 18 countries would still be above the value for Germans without these people.",
+        "Rates are not adjusted for age, sex, income or place of residence. For all foreigners combined, there are [rates adjusted for age and sex](grafik:alters-und-geschlechtsbereinigte-raten).",
+        "Not statistically significant means that the difference from Germans could be due to chance, because there are few suspects from these countries or the difference is small (95% interval). This applies to Canada, Portugal, Denmark, Ireland and Australia.",
+        "Three years are combined because there are only few suspects from some countries. Results for individual years fluctuate considerably.",
+        "Population figures come from the Central Register of Foreigners. Using the official population statistics, the rates for foreigners would be about one seventh higher."
+      ],
+      "quelle": "PKS Bundeskriminalamt (police crime statistics), reporting years 2023–2025, V1.0, table T62 (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); Federal Statistical Office of Germany (Destatis), Ausländische Bevölkerung (Central Register of Foreigners), reporting years 2023–2025 and Bevölkerungsfortschreibung (population estimates based on the 2022 census), reporting years 2023–2025; own calculation.",
+      "adresse": "western-foreigners-property-damage",
+      "seitentitel": "Property damage: Western foreigners in Germany, 2023–2025",
+      "beschreibung": "Suspects of property damage in Germany: people from Western Europe, the USA, Canada and Australia compared with Germans.",
+      "stichworte": [
+        "Australia",
+        "Austria",
+        "Belgium",
+        "Canada",
+        "Denmark",
+        "Finland",
+        "Foreigners",
+        "France",
+        "Germans",
+        "Germany",
+        "Greece",
+        "Ireland",
+        "Italy",
+        "Luxembourg",
+        "Netherlands",
+        "Portugal",
+        "Rate",
+        "Spain",
+        "Sweden",
+        "Switzerland",
+        "USA",
+        "United Kingdom",
+        "same as Germans"
+      ]
+    }
+  },
+  "quellen": [
+    {
+      "id": "bka_pks",
+      "anbieter": "Bundeskriminalamt",
+      "inhalt": "Polizeiliche Kriminalstatistik: Tabellen zu Tatverdächtigen, Opfern, Belastungszahlen und Bevölkerung",
+      "lizenz": "Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0)",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Änderungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
+      ],
+      "datenseite": "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
+    },
+    {
+      "id": "destatis",
+      "anbieter": "Statistisches Bundesamt (Destatis)",
+      "inhalt": "Ausländerzentralregister und Bevölkerungsfortschreibung (statistische Berichte)",
+      "lizenz": "Weiterverbreitung mit Quellenangabe gestattet",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Änderungen, Kürzungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.destatis.de/DE/Service/Impressum/copyright-allgemein.html"
+      ],
+      "datenseite": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/_inhalt.html"
+    }
+  ],
+  "dateien": {
+    "de": {
+      "png": "westliche-auslaender-sachbeschaedigung.png",
+      "svg": "westliche-auslaender-sachbeschaedigung.svg",
+      "csv": "westliche-auslaender-sachbeschaedigung.csv",
+      "vorschau": "westliche-auslaender-sachbeschaedigung_vorschau.webp",
+      "teilen": "westliche-auslaender-sachbeschaedigung_teilen.png"
+    },
+    "en": {
+      "png": "westliche-auslaender-sachbeschaedigung_en.png",
+      "svg": "westliche-auslaender-sachbeschaedigung_en.svg",
+      "csv": "westliche-auslaender-sachbeschaedigung.csv",
+      "vorschau": "westliche-auslaender-sachbeschaedigung_en_vorschau.webp",
+      "teilen": "westliche-auslaender-sachbeschaedigung_en_teilen.png"
+    }
+  },
+  "pruefsummen": {
+    "westliche-auslaender-sachbeschaedigung.csv": "e930796e7513b77b544834609583774e8d77e31bb4ec7e0decbeee0052511523",
+    "westliche-auslaender-sachbeschaedigung.png": "2bc7956a00bda95c679e6b1c74c433aed9270bbdba4a86be289fd7c81ff69094",
+    "westliche-auslaender-sachbeschaedigung.svg": "ee85dd6d5fb24345bd3f900d39e707d81fcffe85b00d158a45ad5a63f07c3cb9",
+    "westliche-auslaender-sachbeschaedigung_en.png": "07528e775b0bea5457b01e46fec11735b40fcfb2dc893e5b1819bcb397e08100",
+    "westliche-auslaender-sachbeschaedigung_en.svg": "ecfc79bc255d67b0d9f6dde1b60a35b6019cf137b3f91a1019fd4c4b9b2c8696",
+    "westliche-auslaender-sachbeschaedigung_en_teilen.png": "ccb032a6df347417be02f6380bbd7ed7d4ca41da8ed0ce431238bc8e249f1cb3",
+    "westliche-auslaender-sachbeschaedigung_en_vorschau.webp": "256bce1c4bbea347bb72070f02c63033c17bfb3cac82f0fca87c7e74f235ac70",
+    "westliche-auslaender-sachbeschaedigung_teilen.png": "cfd025281d4c036f53c7b0917cee69088a83a2eca35723accd214293e422c36e",
+    "westliche-auslaender-sachbeschaedigung_vorschau.webp": "4a85caa1f94f03a88eba4e8d14a92900b4ed826146f0efdd95051e8969b879c5"
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "slug": "opfer-und-verdacht-nach-staatsangehoerigkeit",
+  "name": "33_opfer_gegen_verdacht",
+  "stand": "2026-12-31",
+  "veroeffentlicht": "2026-12-31",
+  "breite": 1700,
+  "hoehe": 1746,
+  "vorschau": {
+    "breite": 1100,
+    "hoehe": 791
+  },
+  "ausschnitt": [
+    0.1632,
+    0.8637
+  ],
+  "masse": {
+    "en": {
+      "breite": 1700,
+      "hoehe": 1710,
+      "vorschau": {
+        "breite": 1100,
+        "hoehe": 768
+      },
+      "ausschnitt": [
+        0.1666,
+        0.8608
+      ]
+    }
+  },
+  "texte": {
+    "de": {
+      "titel": "Ausländergruppen mit höherer Kriminalitätsrate werden auch häufiger Opfer",
+      "untertitel": "Opfer und Tatverdächtige bei Körperverletzung 2025 je Einwohner, im Vergleich zu Deutschen.",
+      "hinweise": [
+        "Die Grafik zeigt nicht, wer wem etwas antut. Wer bei einer Schlägerei zuschlägt und selbst verletzt wird, kann als Opfer und als Tatverdächtiger zählen. Auch [Alter und Geschlecht](grafik:altersaufbau) oder der Wohnort können beide Raten erhöhen.",
+        "Gezeigt sind 91 Staatsbürgerschaften mit mindestens 20 Opfern und 20 Tatverdächtigen. 77 davon haben mehr Opfer je Einwohner als Deutsche.",
+        "Bei Gruppen unter der grauen Linie ist der Wert für Tatverdächtige höher als der für Opfer, darüber ist es umgekehrt. Kleine Abstände zur Linie sagen wenig aus: Bei Opfern zählt jede Tat, bei Tatverdächtigen jede Person nur einmal.",
+        "Wer mehrmals Opfer wird, zählt mehrmals. Enthalten sind auch Menschen ohne Wohnsitz in Deutschland, aber nur Taten, von denen die Polizei weiß.",
+        "Die Einwohnerzahlen stammen aus dem Ausländerzentralregister. Mit der amtlichen Bevölkerungsstatistik wären die Raten der Ausländer etwa ein Siebtel höher."
+      ],
+      "quelle": "PKS Bundeskriminalamt, Berichtsjahr 2025, V1.0, Tabellen T62 und T911 (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); Statistisches Bundesamt (Destatis), Ausländische Bevölkerung (Ausländerzentralregister), Berichtsjahr 2025 und Bevölkerungsfortschreibung auf Basis Zensus 2022, Berichtsjahr 2025; eigene Berechnung."
+    },
+    "en": {
+      "titel": "Groups of foreigners with higher crime rates also become victims more often",
+      "untertitel": "Victims and suspects of assault in Germany per resident, 2025, compared with Germans.",
+      "hinweise": [
+        "The chart does not show who harms whom. Someone who hits others in a brawl and is injured too can count as both victim and suspect. [Age and sex](grafik:altersaufbau) or place of residence can also raise both rates.",
+        "The chart shows 91 citizenships with at least 20 victims and 20 suspects. 77 of them have more victims per resident than Germans.",
+        "For groups below the grey line, the value for suspects is higher than the one for victims; above it, the reverse is true. Small distances from the line mean little: for victims every offence counts, while each suspect is counted only once.",
+        "Anyone who becomes a victim several times is counted several times. People not resident in Germany are included, but only offences known to the police.",
+        "Population figures come from the Central Register of Foreigners. Using the official population statistics, the rates for foreigners would be about one seventh higher."
+      ],
+      "quelle": "PKS Bundeskriminalamt (police crime statistics), reporting year 2025, V1.0, tables T62 and T911 (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); Federal Statistical Office of Germany (Destatis), Ausländische Bevölkerung (Central Register of Foreigners), reporting year 2025 and Bevölkerungsfortschreibung (population estimates based on the 2022 census), reporting year 2025; own calculation.",
+      "adresse": "victims-and-suspects-by-citizenship",
+      "seitentitel": "Victims of assault in Germany by citizenship",
+      "beschreibung": "Victim rates and crime rates for assault in Germany in 2025 by citizenship, each compared with the rates for Germans.",
+      "stichworte": [
+        "Afghanistan",
+        "Albania",
+        "Algeria",
+        "Argentina",
+        "Armenia",
+        "Australia",
+        "Austria",
+        "Azerbaijan",
+        "Bangladesh",
+        "Belarus",
+        "Belgium",
+        "Bosnia and Herzegovina",
+        "Brazil",
+        "Bulgaria",
+        "Cameroon",
+        "Canada",
+        "Chile",
+        "China",
+        "Colombia",
+        "Croatia",
+        "Czech Republic",
+        "Côte d'Ivoire",
+        "Democratic Republic of the Congo",
+        "Denmark",
+        "Egypt",
+        "Eritrea",
+        "Ethiopia",
+        "Finland",
+        "Foreigners",
+        "France",
+        "Georgia",
+        "Germany",
+        "Ghana",
+        "Greece",
+        "Guinea",
+        "Hungary",
+        "India",
+        "Indonesia",
+        "Iran",
+        "Iraq",
+        "Ireland",
+        "Israel",
+        "Italy",
+        "Japan",
+        "Jordan",
+        "Kazakhstan",
+        "Kenya",
+        "Kosovo",
+        "Kyrgyzstan",
+        "Latvia",
+        "Lebanon",
+        "Libya",
+        "Lithuania",
+        "Luxembourg",
+        "Mexico",
+        "Moldova",
+        "Montenegro",
+        "Morocco",
+        "Nepal",
+        "Netherlands",
+        "Nigeria",
+        "North Macedonia",
+        "Pakistan",
+        "Peru",
+        "Philippines",
+        "Poland",
+        "Portugal",
+        "Romania",
+        "Russia",
+        "Serbia",
+        "Slovakia",
+        "Slovenia",
+        "Somalia",
+        "South Korea",
+        "Spain",
+        "Sri Lanka",
+        "Sudan",
+        "Suspects per resident (compared with Germans)",
+        "Sweden",
+        "Switzerland",
+        "Syria",
+        "Taiwan",
+        "Tajikistan",
+        "Thailand",
+        "The Gambia",
+        "Togo",
+        "Tunisia",
+        "Turkey",
+        "USA",
+        "Ukraine",
+        "United Kingdom",
+        "Uzbekistan",
+        "Venezuela",
+        "Victims per resident (compared with Germans)",
+        "Vietnam",
+        "Yemen",
+        "both values equal",
+        "others",
+        "same as Germans",
+        "selected citizenships"
+      ]
+    }
+  },
+  "quellen": [
+    {
+      "id": "bka_pks",
+      "anbieter": "Bundeskriminalamt",
+      "inhalt": "Polizeiliche Kriminalstatistik: Tabellen zu Tatverdächtigen, Opfern, Belastungszahlen und Bevölkerung",
+      "lizenz": "Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0)",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Änderungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
+      ],
+      "datenseite": "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
+    },
+    {
+      "id": "destatis",
+      "anbieter": "Statistisches Bundesamt (Destatis)",
+      "inhalt": "Ausländerzentralregister und Bevölkerungsfortschreibung (statistische Berichte)",
+      "lizenz": "Weiterverbreitung mit Quellenangabe gestattet",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Änderungen, Kürzungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.destatis.de/DE/Service/Impressum/copyright-allgemein.html"
+      ],
+      "datenseite": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/_inhalt.html"
+    }
+  ],
+  "dateien": {
+    "de": {
+      "png": "opfer-und-verdacht-nach-staatsangehoerigkeit.png",
+      "svg": "opfer-und-verdacht-nach-staatsangehoerigkeit.svg",
+      "csv": "opfer-und-verdacht-nach-staatsangehoerigkeit.csv",
+      "vorschau": "opfer-und-verdacht-nach-staatsangehoerigkeit_vorschau.webp",
+      "teilen": "opfer-und-verdacht-nach-staatsangehoerigkeit_teilen.png"
+    },
+    "en": {
+      "png": "opfer-und-verdacht-nach-staatsangehoerigkeit_en.png",
+      "svg": "opfer-und-verdacht-nach-staatsangehoerigkeit_en.svg",
+      "csv": "opfer-und-verdacht-nach-staatsangehoerigkeit.csv",
+      "vorschau": "opfer-und-verdacht-nach-staatsangehoerigkeit_en_vorschau.webp",
+      "teilen": "opfer-und-verdacht-nach-staatsangehoerigkeit_en_teilen.png"
+    }
+  },
+  "pruefsummen": {
+    "opfer-und-verdacht-nach-staatsangehoerigkeit.csv": "e943cb8569bf739f1b80b8701ad5caf79c464b19f457f268fac7194fc0ee7da6",
+    "opfer-und-verdacht-nach-staatsangehoerigkeit.png": "19a4909a6b7a034495f874165e78a7354dbebced90b86df4d5a94e24e6b813b6",
+    "opfer-und-verdacht-nach-staatsangehoerigkeit.svg": "5b893988e13903ef3920cf70d3723e9696bbfb75f9b69984b7d9b0caf866d9c8",
+    "opfer-und-verdacht-nach-staatsangehoerigkeit_en.png": "eebda2e9eb6f42d78bb2055e2df54fa766f8c79a5618cbd6d7ee938348db668c",
+    "opfer-und-verdacht-nach-staatsangehoerigkeit_en.svg": "6077cf532f927df985e05c7e408dd338384539c98139aca6137f9786e7fe2e05",
+    "opfer-und-verdacht-nach-staatsangehoerigkeit_en_teilen.png": "8563afb8abc9bd8b2aff29f6e521cf8135bbac938537cd0bc860e6759f1fa0b6",
+    "opfer-und-verdacht-nach-staatsangehoerigkeit_en_vorschau.webp": "4e7ac444ed836277988e5dcc3ec9945244b09b6cf7bb9b95c99b410f5c4f172a",
+    "opfer-und-verdacht-nach-staatsangehoerigkeit_teilen.png": "a182b318f56afca117bb49e0b8834cb30ac6321d77adf4236750d6ae9772a6c8",
+    "opfer-und-verdacht-nach-staatsangehoerigkeit_vorschau.webp": "c5f6685fed907cae95a5e00f674cc17f2eccff1cceb96261291d6e3f6d2b6a23"
+  }
+}

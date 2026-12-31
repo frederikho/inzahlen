@@ -1,0 +1,23 @@
+---
+import ArtikelKarten from "../components/ArtikelKarten.astro";
+import { texte, type Sprache } from "../i18n";
+import Basis from "../layouts/Basis.astro";
+
+interface Props {
+  sprache: Sprache;
+}
+const { sprache } = Astro.props;
+const t = texte(sprache);
+---
+
+<Basis sprache={sprache} route={{ art: "artikelliste" }} titel={t.artikel.titel} beschreibung={t.artikel.einleitung}>
+  <div class="seitenkopf">
+    <div class="huelle">
+      <h1>{t.artikel.titel}</h1>
+      <p>{t.artikel.einleitung}</p>
+    </div>
+  </div>
+  <div class="huelle abschnitt">
+    <ArtikelKarten sprache={sprache} ebene="h2" />
+  </div>
+</Basis>

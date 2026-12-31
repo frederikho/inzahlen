@@ -1,0 +1,139 @@
+{
+  "slug": "verurteilte-und-tatverdaechtige-nach-straftat",
+  "name": "45_verurteilte_nach_straftat",
+  "stand": "2026-12-31",
+  "veroeffentlicht": "2026-12-31",
+  "breite": 1700,
+  "hoehe": 1534,
+  "vorschau": {
+    "breite": 1100,
+    "hoehe": 680
+  },
+  "ausschnitt": [
+    0.1857,
+    0.8707
+  ],
+  "masse": {
+    "en": {
+      "breite": 1700,
+      "hoehe": 1576,
+      "vorschau": {
+        "breite": 1100,
+        "hoehe": 675
+      },
+      "ausschnitt": [
+        0.2125,
+        0.8741
+      ]
+    }
+  },
+  "texte": {
+    "de": {
+      "titel": "Unter Verurteilten ist der Ausländeranteil mal höher, mal niedriger als unter Verdächtigen",
+      "untertitel": "Anteil der Ausländer an Tatverdächtigen und rechtskräftig Verurteilten, 2023–2025 zusammen.",
+      "hinweise": [
+        "Nicht dieselben Fälle: Verurteilt wird oft erst in einem späteren Jahr. Die Polizeiliche Kriminalstatistik zählt eine Person je Straftat und Jahr einmal, die Verurteiltenstatistik in jedem Verfahren neu und nur mit der schwersten Tat.",
+        "Aus dem Abstand folgt weder, wie oft ein Verdacht berechtigt war, noch ob Gerichte ungleich urteilen. Nicht nach Alter, Geschlecht, Vorstrafen oder Schwere der Tat bereinigt.",
+        "Die Jahre 2023–2025 sind zusammengezählt, damit der Zufall weniger ausmacht. Wer in mehreren Jahren verdächtigt oder verurteilt wurde, zählt mehrfach.",
+        "Gezeigt sind Straftaten, die beide Statistiken ähnlich abgrenzen und bei denen der Ausländeranteil unter Verurteilten in allen drei Jahren höher oder in allen drei Jahren niedriger war. Weitere Straftaten stehen in der Datentabelle.",
+        "„Alle Straftaten“ enthält auch Taten, die hier nicht einzeln stehen, etwa Betrug und Rauschgiftdelikte.",
+        "Insgesamt gab es 2023–2025 1.389.276 Verurteilte. Von den gezeigten Straftaten hat „Vergewaltigung und sexuelle Übergriffe“ die wenigsten (5.034).",
+        "„Fahren ohne Fahrschein u. Ä.“ heißt amtlich „Erschleichen von Leistungen“.",
+        "Tatverdächtige ab 14 Jahren, auch ohne Wohnsitz in Deutschland. Zählt man nur Tatverdächtige [mit Wohnsitz in Deutschland](grafik:anteil-deutsche-und-auslaender), ist der Ausländeranteil niedriger."
+      ],
+      "quelle": "PKS Bundeskriminalamt, Berichtsjahre 2023–2025, V1.0, Zeitreihen T40 und T50 (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); Statistisches Bundesamt (Destatis), Statistischer Bericht Strafverfolgung 2023–2025; eigene Berechnung."
+    },
+    "en": {
+      "titel": "Foreigners’ share of convictions is sometimes higher, sometimes lower than their share of suspects",
+      "untertitel": "Share of foreigners among crime suspects and people with a final conviction in Germany, 2023–2025 combined.",
+      "hinweise": [
+        "These are not the same cases: convictions often follow only in a later year. The police crime statistics count a person once per offence and year; the conviction statistics count them anew in every trial, and only under the most serious offence.",
+        "The gap shows neither how often a suspicion was justified nor whether courts treat people unequally. Not adjusted for age, sex, previous convictions or severity of the offence.",
+        "The years 2023–2025 are combined to reduce the influence of chance. Anyone suspected or convicted in several years is counted more than once.",
+        "The chart shows offences that both statistics define similarly and for which foreigners’ share of convicted people was higher in all three years or lower in all three years. Further offences are in the data table.",
+        "“All offences” also includes offences not listed separately here, such as fraud and drug offences.",
+        "In total 1,389,276 people were convicted in 2023–2025. Of the offences shown, “rape and sexual assault” has the fewest (5,034).",
+        "“Fare evasion and similar” is officially called “obtaining services by deception” (Erschleichen von Leistungen).",
+        "Suspects aged 14 and over, including those not resident in Germany. Counting only suspects [resident in Germany](grafik:anteil-deutsche-und-auslaender), foreigners’ share is lower."
+      ],
+      "quelle": "PKS Bundeskriminalamt (police crime statistics), reporting years 2023–2025, V1.0, T40/T50 (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); Federal Statistical Office of Germany (Destatis), Statistischer Bericht Strafverfolgung 2023–2025; own calculation.",
+      "adresse": "convicted-and-suspected-by-offence",
+      "seitentitel": "Foreigners among convicted people and suspects in Germany",
+      "beschreibung": "Share of foreigners among crime suspects and people convicted by a court compared, overall and for six types of offence.",
+      "stichworte": [
+        "Aggravated assault",
+        "All offences",
+        "All sexual offences",
+        "Fare evasion and similar",
+        "Higher among convicted people",
+        "Insult",
+        "Lower among convicted people",
+        "Murder and manslaughter",
+        "Rape and sexual assault",
+        "Robbery",
+        "Simple assault",
+        "Theft",
+        "among convicted people",
+        "among suspects"
+      ]
+    }
+  },
+  "quellen": [
+    {
+      "id": "bka_pks",
+      "anbieter": "Bundeskriminalamt",
+      "inhalt": "Polizeiliche Kriminalstatistik: Tabellen zu Tatverdächtigen, Opfern, Belastungszahlen und Bevölkerung",
+      "lizenz": "Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0)",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Änderungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
+      ],
+      "datenseite": "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
+    },
+    {
+      "id": "destatis_strafverfolgung",
+      "anbieter": "Statistisches Bundesamt (Destatis)",
+      "inhalt": "Strafverfolgungsstatistik: rechtskräftig Verurteilte nach Staatsangehörigkeit und Straftat (statistische Berichte)",
+      "lizenz": "Weiterverbreitung mit Quellenangabe gestattet",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Änderungen, Kürzungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.destatis.de/DE/Service/Impressum/copyright-allgemein.html"
+      ],
+      "datenseite": "https://www.destatis.de/DE/Themen/Staat/Justiz-Rechtspflege/Publikationen/_publikationen-innen-strafverfolgung.html"
+    }
+  ],
+  "dateien": {
+    "de": {
+      "png": "verurteilte-und-tatverdaechtige-nach-straftat.png",
+      "svg": "verurteilte-und-tatverdaechtige-nach-straftat.svg",
+      "csv": "verurteilte-und-tatverdaechtige-nach-straftat.csv",
+      "vorschau": "verurteilte-und-tatverdaechtige-nach-straftat_vorschau.webp",
+      "teilen": "verurteilte-und-tatverdaechtige-nach-straftat_teilen.png"
+    },
+    "en": {
+      "png": "verurteilte-und-tatverdaechtige-nach-straftat_en.png",
+      "svg": "verurteilte-und-tatverdaechtige-nach-straftat_en.svg",
+      "csv": "verurteilte-und-tatverdaechtige-nach-straftat.csv",
+      "vorschau": "verurteilte-und-tatverdaechtige-nach-straftat_en_vorschau.webp",
+      "teilen": "verurteilte-und-tatverdaechtige-nach-straftat_en_teilen.png"
+    }
+  },
+  "pruefsummen": {
+    "verurteilte-und-tatverdaechtige-nach-straftat.csv": "6fb941b6c283ec0da3580948d80a79b6731de5b81fd24c876d30e8f9d4847a01",
+    "verurteilte-und-tatverdaechtige-nach-straftat.png": "eb7014e6970ec1560338e3f3f4ebb18b26b76ed7b5aeb6f965ca6bdf1518b1eb",
+    "verurteilte-und-tatverdaechtige-nach-straftat.svg": "9d0a6ecc542725a7abfbe59ef8a8071fad82ecd0800c27c1deeda596931b36b7",
+    "verurteilte-und-tatverdaechtige-nach-straftat_en.png": "244e499df82fea536bdf955da87a34de446c9554c2bb48d79eec148cae268340",
+    "verurteilte-und-tatverdaechtige-nach-straftat_en.svg": "8b316dce62bc2e4caa324d38468f969d788890c51b371957d34146be8bb7204e",
+    "verurteilte-und-tatverdaechtige-nach-straftat_en_teilen.png": "4c09bd64774fca7c19e6f6d54b5954325f8192385396b329b1a9de3598ff5c7b",
+    "verurteilte-und-tatverdaechtige-nach-straftat_en_vorschau.webp": "902f2bbe8c384396c6ed26eac062ee0ba62a381bc46990252c86e403a3966b0e",
+    "verurteilte-und-tatverdaechtige-nach-straftat_teilen.png": "683786385cc7cbffa29261f0ed1e5e2846c53aeab605de7f271ccccef7c8619b",
+    "verurteilte-und-tatverdaechtige-nach-straftat_vorschau.webp": "68e15a28555e8f8f04e4c75c29b25867bf32070e1851c60aec5131a6c8c1f8ea"
+  }
+}

@@ -1,0 +1,143 @@
+---
+// Feedbackformular: sendet an die Funktion in AWS, die die Nachricht per E-Mail zustellt.
+import { FEEDBACK } from "../einstellungen.mjs";
+import { texte, type Sprache } from "../i18n";
+import Basis from "../layouts/Basis.astro";
+import { textadresse } from "../lib/routen";
+
+const KONTAKT = "kontakt@inzahlen.org";
+
+interface Props {
+  sprache: Sprache;
+}
+const { sprache } = Astro.props;
+const t = texte(sprache).feedback;
+const datenschutz = textadresse(sprache, "datenschutz").adresse;
+---
+
+<Basis sprache={sprache} route={{ art: "feedback" }} titel={t.titel} beschreibung={t.text}>
+  <div class="seitenkopf">
+    <div class="huelle">
+      <h1>{t.titel}</h1>
+      <p>{t.text}</p>
+    </div>
+  </div>
+  <div class="huelle abschnitt">
+    <noscript>
+      <p class="hinweiskasten">{t.ohneSkript} <a href={`mailto:${KONTAKT}`}>{KONTAKT}</a></p>
+    </noscript>
+    <form id="feedback" data-api={FEEDBACK} data-fehler={JSON.stringify(t.fehler)} data-sendet={t.sendet}>
+      <label for="feedback-nachricht">{t.nachricht}</label>
+      <textarea id="feedback-nachricht" name="nachricht" rows="8" minlength="10" maxlength="5000" required></textarea>
+      <label for="feedback-mail">{t.mail}</label>
+      <input id="feedback-mail" type="email" name="mail" maxlength="254" autocomplete="email" aria-describedby="feedback-mail-hinweis" />
+      <p id="feedback-mail-hinweis" class="klein leise">{t.mailHinweis}</p>
+      {/* Falle für Programme: bleibt bei Menschen leer */}
+      <input class="nur-vorlesen" type="text" name="zusatz" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <p class="klein leise">{t.hinweis} <a href={datenschutz}>{texte(sprache).nav.datenschutz}</a></p>
+      <p class="hinweiskasten" role="alert" hidden><span></span> <a href={`mailto:${KONTAKT}`}>{KONTAKT}</a></p>
+      <button class="knopf haupt" type="submit">{t.senden}</button>
+    </form>
+    <div id="feedback-danke" tabindex="-1" hidden>
+      <h2>{t.danke}</h2>
+      <p>{t.dankeText}</p>
+    </div>
+  </div>
+</Basis>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>("#feedback")!;
+  const danke = document.querySelector<HTMLElement>("#feedback-danke")!;
+  const knopf = form.querySelector("button")!;
+  const meldung = form.querySelector<HTMLElement>("[role=alert]")!;
+  const texte: Record<string, string> = JSON.parse(form.dataset.fehler!);
+  const beschriftung = knopf.textContent;
+
+  // Worum es geht: aus dem Link (?seite=…), sonst die zuvor besuchte Seite
+  function bezug(): string {
+    const angabe = new URLSearchParams(location.search).get("seite");
+    if (angabe) return angabe;
+    try {
+      const vorher = new URL(document.referrer);
+      return vorher.origin === location.origin && vorher.pathname !== location.pathname ? vorher.pathname : "";
+    } catch {
+      return "";
+    }
+  }
+  const seite = /^\/[\w.\/%-]{0,200}$/.test(bezug()) ? bezug() : "";
+
+  function zeigeFehler(art: string) {
+    const schluessel = art in texte ? art : "versand";
+    meldung.querySelector("span")!.textContent = texte[schluessel]!;
+    meldung.querySelector("a")!.hidden = schluessel === "nachricht" || schluessel === "mail";
+    meldung.hidden = false;
+  }
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (knopf.disabled) return;
+    knopf.disabled = true;
+    knopf.textContent = form.dataset.sendet!;
+    meldung.hidden = true;
+    const { nachricht, mail, zusatz } = Object.fromEntries(new FormData(form));
+    try {
+      const r = await fetch(form.dataset.api!, {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ art: "feedback", nachricht, mail, zusatz, seite }),
+        signal: AbortSignal.timeout(30000),
+      });
+      const daten = await r.json();
+      if (r.ok && daten.ok === true) {
+        form.reset();
+        form.hidden = true;
+        danke.hidden = false;
+        danke.focus();
+      } else {
+        zeigeFehler(String(daten.fehler));
+      }
+    } catch {
+      zeigeFehler("versand");
+    } finally {
+      knopf.disabled = false;
+      knopf.textContent = beschriftung;
+    }
+  });
+</script>
+
+<style>
+  form {
+    position: relative;
+    max-width: 640px;
+  }
+  label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+  }
+  textarea,
+  input[type="email"] {
+    display: block;
+    width: 100%;
+    padding: 0.7em 1em;
+    border: 1px solid var(--text-leise);
+    border-radius: 14px;
+    background: #fff;
+    color: var(--text);
+    font: inherit;
+  }
+  textarea {
+    margin-bottom: 20px;
+    resize: vertical;
+  }
+  input[type="email"] {
+    margin-bottom: 6px;
+  }
+  /* bekommt den Fokus nur für Vorleseprogramme */
+  #feedback-danke:focus {
+    outline: none;
+  }
+  button:disabled {
+    opacity: 0.5;
+  }
+</style>

@@ -1,0 +1,110 @@
+{
+  "slug": "deutsche-nach-alter-und-geschlecht",
+  "name": "56_deutsche_nach_alter_und_geschlecht",
+  "stand": "2026-12-31",
+  "veroeffentlicht": "2026-12-31",
+  "breite": 1700,
+  "hoehe": 1236,
+  "vorschau": {
+    "breite": 1100,
+    "hoehe": 512
+  },
+  "ausschnitt": [
+    0.2002,
+    0.8395
+  ],
+  "masse": {
+    "en": {
+      "breite": 1700,
+      "hoehe": 1280,
+      "vorschau": {
+        "breite": 1100,
+        "hoehe": 540
+      },
+      "ausschnitt": [
+        0.1933,
+        0.845
+      ]
+    }
+  },
+  "texte": {
+    "de": {
+      "titel": "Jungen und junge Männer sind am kriminellsten",
+      "untertitel": "So viele von 1.000 Deutschen gleichen Alters und Geschlechts hat die Polizei 2025 als Tatverdächtige ermittelt.",
+      "hinweise": [
+        "Lesebeispiel: Im Jahr 2025 ermittelte die Polizei 61 von 1.000 deutschen Jungen zwischen 14 und 17 Jahren als Tatverdächtige. Wer in einem Jahr mehrmals auffällt, zählt einmal.",
+        "Nur Deutsche mit Wohnsitz in Deutschland, ab 8 Jahren. Kinder unter 14 Jahren sind nicht strafmündig, die Polizei erfasst sie trotzdem.",
+        "Von allen gezählten Deutschen waren 72 % männlich.",
+        "Wo der Gipfel liegt, schwankt: Bis 2021 war die Rate bei Männern zwischen 18 und 24 Jahren am höchsten, seit 2022 bei Jungen zwischen 14 und 17.",
+        "Die Altersgruppen umfassen verschieden viele Jahre: 14 bis 17 sind vier Jahrgänge, 40 bis 59 sind zwanzig. So sieht man genauer, wie sich die Rate in jungen Jahren ändert. Vergleichen lassen sich die Gruppen trotzdem, weil die Zahlen immer für 1.000 Menschen der jeweiligen Gruppe gelten."
+      ],
+      "quelle": "PKS Bundeskriminalamt, Berichtsjahr 2025, V1.0, Tatverdächtigenbelastungszahlen Deutsche (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0). Eigene Berechnungen."
+    },
+    "en": {
+      "titel": "Boys and young men have the highest crime rates",
+      "untertitel": "Number of crime suspects identified by the police in 2025 per 1,000 Germans of the same age and sex.",
+      "hinweise": [
+        "How to read the chart: out of 1,000 German boys aged 14 to 17, the police identified 61 as suspects in 2025. Anyone suspected several times in a year is counted once.",
+        "Only Germans resident in Germany, aged 8 and over. Children under 14 are below the age of criminal responsibility, but the police record them nonetheless.",
+        "Of all Germans counted, 72% were male.",
+        "The peak shifts: until 2021 the rate was highest among men aged 18 to 24, since 2022 among boys aged 14 to 17.",
+        "The age groups span different numbers of years: 14 to 17 covers four, 40 to 59 covers twenty. This shows more precisely how the rate changes at young ages. The groups can still be compared because the figures always refer to 1,000 people in the group concerned."
+      ],
+      "quelle": "PKS Bundeskriminalamt (police crime statistics), reporting year 2025, V1.0, suspect rates for Germans (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0). Own calculations.",
+      "adresse": "germans-by-age-and-sex",
+      "seitentitel": "Crime in Germany: Germans by age and sex",
+      "beschreibung": "How many out of 1,000 German boys, girls, men and women the police identify as crime suspects, by age group.",
+      "stichworte": [
+        "Age",
+        "At every age, males are suspected",
+        "Female",
+        "Male",
+        "more than twice as often as females"
+      ]
+    }
+  },
+  "quellen": [
+    {
+      "id": "bka_pks",
+      "anbieter": "Bundeskriminalamt",
+      "inhalt": "Polizeiliche Kriminalstatistik: Tabellen zu Tatverdächtigen, Opfern, Belastungszahlen und Bevölkerung",
+      "lizenz": "Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0)",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Änderungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
+      ],
+      "datenseite": "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
+    }
+  ],
+  "dateien": {
+    "de": {
+      "png": "deutsche-nach-alter-und-geschlecht.png",
+      "svg": "deutsche-nach-alter-und-geschlecht.svg",
+      "csv": "deutsche-nach-alter-und-geschlecht.csv",
+      "vorschau": "deutsche-nach-alter-und-geschlecht_vorschau.webp",
+      "teilen": "deutsche-nach-alter-und-geschlecht_teilen.png"
+    },
+    "en": {
+      "png": "deutsche-nach-alter-und-geschlecht_en.png",
+      "svg": "deutsche-nach-alter-und-geschlecht_en.svg",
+      "csv": "deutsche-nach-alter-und-geschlecht.csv",
+      "vorschau": "deutsche-nach-alter-und-geschlecht_en_vorschau.webp",
+      "teilen": "deutsche-nach-alter-und-geschlecht_en_teilen.png"
+    }
+  },
+  "pruefsummen": {
+    "deutsche-nach-alter-und-geschlecht.csv": "a800fa878201f0b26f76a6a2f92f852f7aed64b554cc28abd44eef1a10f87505",
+    "deutsche-nach-alter-und-geschlecht.png": "3199a8bb98a91875fa026a5daf05112dce2eb8a5d8a36b9fc731d29158cd54d5",
+    "deutsche-nach-alter-und-geschlecht.svg": "53b901cca7a730ba0bd49f39724ce29c74789f11df30e25841e3b027c4b97b55",
+    "deutsche-nach-alter-und-geschlecht_en.png": "cb735a1c61f4ea2f6a73e201f2f066e08aff6b41cd479ee65dea6ddf30503c54",
+    "deutsche-nach-alter-und-geschlecht_en.svg": "1e7510e779a7e872c9685bb485a843db3e7b0a27afe6c329b883a3d5e794e92b",
+    "deutsche-nach-alter-und-geschlecht_en_teilen.png": "2ec4d6868399cf82eccbc722664f09dd19e7cf2d8bd4fe26356262180a3237b9",
+    "deutsche-nach-alter-und-geschlecht_en_vorschau.webp": "2b97f98502641f412a81d34dc458f60939ddf2739974c6c0ce9787a040491ab7",
+    "deutsche-nach-alter-und-geschlecht_teilen.png": "7f02ced04fcea9c65bbf166503077afba58553b4a87c12f9485d674d7c8ee232",
+    "deutsche-nach-alter-und-geschlecht_vorschau.webp": "cd198165c861ea0e6fbc1b16cc7b11dfc3b75213d5830bd11318027c4278fdbc"
+  }
+}

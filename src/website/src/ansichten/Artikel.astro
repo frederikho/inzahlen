@@ -1,0 +1,63 @@
+---
+import { texte, type Sprache } from "../i18n";
+import Basis from "../layouts/Basis.astro";
+import { findeArtikel } from "../lib/artikel";
+import { datum } from "../lib/format";
+
+interface Props {
+  sprache: Sprache;
+  id: string;
+}
+const { sprache, id } = Astro.props;
+const t = texte(sprache);
+const artikel = findeArtikel(sprache, id);
+
+// Der Text jedes Artikels je Sprache: inhalte/artikel/<id>/<sprache>.astro
+type Text = (props: { sprache: Sprache }) => any;
+const TEXTE = import.meta.glob<Text>("../inhalte/artikel/*/{de,en}.astro", { eager: true, import: "default" });
+const Inhalt = TEXTE[`../inhalte/artikel/${id}/${sprache}.astro`];
+if (!Inhalt) throw new Error(`Kein Text für den Artikel ${id} in ${sprache}`);
+---
+
+<Basis
+  sprache={sprache}
+  route={{ art: "artikel", id }}
+  titel={artikel.titel}
+  beschreibung={artikel.beschreibung}
+  nichtIndexieren={artikel.entwurf}
+>
+  <article>
+    <div class="seitenkopf">
+      <div class="huelle">
+        <div class="schmal mitte">
+          <h1>{artikel.titel}</h1>
+          <p>{t.artikel.stand}: {datum(sprache, artikel.stand)}</p>
+        </div>
+      </div>
+    </div>
+    <div class="huelle abschnitt">
+      <div class="schmal mitte fliesstext">
+        {
+          artikel.entwurf && (
+            <p class="hinweiskasten">
+              <strong>{t.vorschau.entwurf}:</strong> {t.artikel.entwurfHinweis}
+            </p>
+          )
+        }
+        <Inhalt sprache={sprache} />
+      </div>
+    </div>
+  </article>
+</Basis>
+
+<style>
+  .mitte {
+    margin-inline: auto;
+  }
+  .seitenkopf p {
+    font-size: 0.9rem;
+  }
+  .fliesstext :global(h2) {
+    margin-top: 1.8em;
+  }
+</style>

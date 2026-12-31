@@ -1,0 +1,316 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  color-scheme: light;
+  --schrift: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --breite: 1200px;
+  --rand: clamp(16px, 4vw, 32px);
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--grund);
+  color: var(--text);
+  font: 400 1.0625rem/1.6 var(--schrift);
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--ueberschrift);
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  margin: 0 0 0.5em;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: clamp(1.75rem, 1.3rem + 1.8vw, 2.5rem);
+}
+
+h2 {
+  font-size: clamp(1.35rem, 1.15rem + 0.8vw, 1.7rem);
+}
+
+h3 {
+  font-size: 1.125rem;
+}
+
+p,
+ul,
+ol {
+  margin: 0 0 1em;
+}
+
+a {
+  color: var(--verweis);
+  text-underline-offset: 0.18em;
+}
+
+a:hover {
+  color: var(--verweis-aktiv);
+}
+
+:focus-visible {
+  outline: 3px solid var(--akzent);
+  outline-offset: 2px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Aufzählungen mit Kreisen */
+main ul:not([class]) {
+  list-style: none;
+  padding: 0;
+}
+
+main ul:not([class]) > li {
+  position: relative;
+  padding-left: 1.35em;
+  margin-bottom: 0.4em;
+}
+
+main ul:not([class]) > li::before {
+  content: "";
+  position: absolute;
+  left: 0.2em;
+  top: 0.58em;
+  width: 0.45em;
+  height: 0.45em;
+  border-radius: 50%;
+  background: var(--akzent);
+}
+
+.huelle {
+  width: 100%;
+  max-width: var(--breite);
+  margin-inline: auto;
+  padding-inline: var(--rand);
+}
+
+.schmal {
+  max-width: 760px;
+}
+
+.leise {
+  color: var(--text-leise);
+}
+
+.klein {
+  font-size: 0.9rem;
+}
+
+.nur-vorlesen {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.abschnitt {
+  padding-block: clamp(32px, 5vw, 56px);
+}
+
+.abschnitt + .abschnitt {
+  padding-top: 0;
+}
+
+.seitenkopf {
+  position: relative;
+  overflow: hidden;
+  background: var(--flaeche);
+  border-bottom: 1px solid var(--linie);
+  padding-block: clamp(24px, 4vw, 44px);
+}
+
+.seitenkopf > .huelle {
+  position: relative;
+}
+
+.seitenkopf p {
+  max-width: 680px;
+  margin: 0;
+  color: var(--text-leise);
+}
+
+.knopf {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  min-height: 44px;
+  padding: 0.45em 1.05em;
+  border: 1px solid var(--linie);
+  border-radius: 999px;
+  background: var(--grund);
+  color: var(--nacht);
+  font: 600 0.92rem/1.2 var(--schrift);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.knopf:hover {
+  border-color: var(--akzent);
+  color: var(--nacht);
+}
+
+.knopf.haupt {
+  background: var(--nacht);
+  border-color: var(--nacht);
+  color: #fff;
+}
+
+.knopf.haupt:hover {
+  background: var(--stahl);
+}
+
+.etikett {
+  display: inline-block;
+  padding: 0.15em 0.65em;
+  border-radius: 999px;
+  background: var(--hinweis-grund);
+  color: var(--hinweis-text);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.hinweiskasten {
+  background: var(--hinweis-grund);
+  color: var(--hinweis-text);
+  border-radius: 10px;
+  padding: 0.75em 1em;
+  font-size: 0.92rem;
+}
+
+/* Stand einer Grafik: überall dieselben Farben */
+.stand-veroeffentlicht,
+.standkasten[data-stand="veroeffentlicht"],
+.wahl[data-stand="veroeffentlicht"] {
+  background: #d5f0e4;
+  color: #0b5540;
+}
+.stand-freigegeben,
+.standkasten[data-stand="freigegeben"],
+.wahl[data-stand="freigegeben"] {
+  background: #e8dff8;
+  color: #4f2f8f;
+}
+.stand-bearbeitung,
+.standkasten[data-stand="bearbeitung"],
+.wahl[data-stand="bearbeitung"] {
+  background: #dbe9fb;
+  color: #154a86;
+}
+.stand-entwurf,
+.standkasten[data-stand="entwurf"],
+.wahl[data-stand="entwurf"] {
+  background: var(--hinweis-grund);
+  color: var(--hinweis-text);
+}
+.stand-intern,
+.standkasten[data-stand="intern"],
+.wahl[data-stand="intern"] {
+  background: #e4e7eb;
+  color: #3f4b57;
+}
+.standkasten .wahl {
+  background: #fff;
+  font-weight: 600;
+}
+
+.gitter {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: 28px 24px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+/* Wörter wie „Staatsbürgerschaft“ dürfen auf schmalen Bildschirmen umbrechen */
+h1,
+h2,
+h3 {
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+@media (min-width: 761px) {
+  h1,
+  h2,
+  h3 {
+    hyphens: manual;
+  }
+}
+
+.suche {
+  display: flex;
+  gap: 8px;
+  max-width: 620px;
+}
+
+.suche input {
+  flex: 1;
+  min-width: 0;
+  min-height: 48px;
+  padding: 0 1.25em;
+  border: 1px solid var(--linie);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--text);
+  font: inherit;
+}
+
+/* Tabellen scrollen in ihrem Kasten, nie die Seite */
+.rollen {
+  overflow: auto;
+  max-height: 70vh;
+  border: 1px solid var(--linie);
+  border-radius: 10px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.87rem;
+  font-variant-numeric: tabular-nums;
+}
+
+th,
+td {
+  padding: 0.5em 0.85em;
+  text-align: left;
+  border-bottom: 1px solid var(--linie);
+  vertical-align: top;
+}
+
+thead th {
+  position: sticky;
+  top: 0;
+  background: var(--flaeche);
+  white-space: nowrap;
+}
+
+td.zahl {
+  text-align: right;
+  white-space: nowrap;
+}

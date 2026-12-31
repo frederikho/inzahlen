@@ -1,0 +1,355 @@
+---
+import Anmeldung from "../components/Anmeldung.astro";
+import GrafikKarte from "../components/GrafikKarte.astro";
+import Kreise from "../components/Kreise.astro";
+import Titel from "../components/Titel.astro";
+import Wortbild from "../components/Wortbild.astro";
+import { FEEDBACK } from "../einstellungen.mjs";
+import { texte, type Sprache } from "../i18n";
+import { rubriken } from "../inhalte/themen";
+import Basis from "../layouts/Basis.astro";
+import ArtikelKarten from "../components/ArtikelKarten.astro";
+import { artikelIn } from "../lib/artikel";
+import { gelisteteGrafiken } from "../lib/grafiken";
+import { NEWSLETTER } from "../lib/newsletter";
+import { adresse } from "../lib/routen";
+import { textseite } from "../lib/texte";
+
+interface Props {
+  sprache: Sprache;
+}
+const { sprache } = Astro.props;
+const t = texte(sprache);
+const grafiken = gelisteteGrafiken(sprache);
+const empfohlen = grafiken
+  .filter((g) => g.start !== null)
+  .sort((a, b) => a.start! - b.start!)
+  .slice(0, 6);
+// solange nichts davon veröffentlicht ist, die ersten vorhandenen
+const auswahl = empfohlen.length ? empfohlen : grafiken.slice(0, 6);
+const alleGrafiken = adresse(sprache, { art: "grafiken" });
+---
+
+<Basis sprache={sprache} route={{ art: "start" }} titel={t.start.seitentitel} titelAllein>
+  <section class="held">
+    <Kreise dunkel class="gross" />
+    <Kreise dunkel lage={3} class="klein-hinten" />
+    <div class="huelle">
+      <Wortbild wort={t.seite.namenTeile[0]} rest={t.seite.namenTeile[1]} dunkel untereinander />
+      <p>{t.start.einleitung}</p>
+      <form class="suche" action={alleGrafiken} role="search">
+        <label class="nur-vorlesen" for="startsuche">{t.nav.suchen}</label>
+        <input id="startsuche" type="search" name="q" placeholder={t.start.suchfeld} />
+        <button class="knopf" type="submit">{t.nav.suchen}</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="abschnitt huelle">
+    <Titel>{t.start.ausgewaehlt}</Titel>
+    {
+      auswahl.length ? (
+        <>
+          <ul class="gitter zweispaltig">
+            {auswahl.map((g) => (
+              <GrafikKarte sprache={sprache} grafik={g} gross />
+            ))}
+          </ul>
+          <p class="mehr">
+            <a class="knopf haupt" href={alleGrafiken}>
+              {t.start.alleAnsehen}
+            </a>
+          </p>
+        </>
+      ) : (
+        <p class="leise">{t.start.leer}</p>
+      )
+    }
+  </section>
+
+  <section class="abschnitt huelle">
+    <Titel>{t.start.themen}</Titel>
+    {
+      rubriken.map((rubrik) => {
+        const eigene = grafiken.filter((g) => g.rubrik === rubrik.id);
+        const adresseRubrik = adresse(sprache, { art: "rubrik", id: rubrik.id });
+        return (
+          <div class="rubrik">
+            <div class="rubrik-kopf">
+              <h3>
+                <a href={adresseRubrik}>{rubrik.texte[sprache].titel}</a>
+              </h3>
+              <p class="leise">{rubrik.texte[sprache].text}</p>
+            </div>
+            <ul class="themen">
+              {rubrik.bereiche.flatMap((b) => b.themen.map((thema) => ({ b, thema }))).map(({ b, thema }, i) => {
+                const anzahl = eigene.filter((g) => g.thema === thema.id).length;
+                return (
+                  anzahl > 0 && (
+                    <li>
+                      <a href={`${adresse(sprache, { art: "bereich", rubrik: rubrik.id, id: b.id })}#${thema.id}`}>
+                        <Kreise lage={(i % 4) as 0 | 1 | 2 | 3} class="ecke" />
+                        <strong>{thema.texte[sprache].titel}</strong>
+                        <span>{t.grafik.anzahl(anzahl)}</span>
+                      </a>
+                    </li>
+                  )
+                );
+              })}
+            </ul>
+          </div>
+        );
+      })
+    }
+    <div class="rubrik weitere">
+      <h3>{t.start.weitereThemen}</h3>
+      <p>
+        {t.start.weitereThemenText}{" "}
+        {FEEDBACK && <a href={adresse(sprache, { art: "feedback" })}>{t.start.themaWuenschen}</a>}
+      </p>
+    </div>
+  </section>
+
+  {
+    artikelIn(sprache).length > 0 && (
+      <section class="abschnitt huelle">
+        <Titel>{t.artikel.titel}</Titel>
+        <ArtikelKarten sprache={sprache} />
+      </section>
+    )
+  }
+
+  {
+    NEWSLETTER && (
+      <section class="abschnitt huelle">
+        <Titel>{t.newsletter.titel}</Titel>
+        <p>{t.newsletter.text}</p>
+        <Anmeldung sprache={sprache} />
+      </section>
+    )
+  }
+
+  <section class="grundsaetze">
+    <div class="huelle">
+      <Titel>{t.start.grundsaetze}</Titel>
+      <ol>
+        {
+          t.start.grundsatz.map((g, i) => (
+            <li>
+              <span class={`punkt p${i}`} aria-hidden="true" />
+              <h3>{g.titel}</h3>
+              <p>{g.text}</p>
+            </li>
+          ))
+        }
+      </ol>
+      {
+        textseite(sprache, "ueber") && (
+          <a href={adresse(sprache, { art: "text", seite: "ueber" })}>{t.start.mehrUeberUns}</a>
+        )
+      }
+    </div>
+  </section>
+</Basis>
+
+<style>
+  .held {
+    position: relative;
+    overflow: hidden;
+    padding-block: clamp(40px, 7vw, 88px);
+    background: var(--kopf-grund);
+    color: var(--kopf-leise);
+  }
+  .held > .huelle {
+    position: relative;
+  }
+  .held p {
+    max-width: 600px;
+    margin-bottom: 28px;
+    font-size: 1.15rem;
+  }
+  .held .knopf {
+    background: var(--smaragd-hell);
+    border-color: var(--smaragd-hell);
+    color: #04150f;
+    min-height: 48px;
+    padding-inline: 1.5em;
+  }
+  .held :global(.gross) {
+    position: absolute;
+    right: -4%;
+    top: 4%;
+    width: min(44vw, 520px);
+  }
+  .held :global(.klein-hinten) {
+    position: absolute;
+    right: 30%;
+    bottom: -70px;
+    width: 170px;
+    opacity: 0.45;
+  }
+  @media (max-width: 760px) {
+    .held :global(.gross) {
+      right: -45%;
+      width: 100%;
+      opacity: 0.35;
+    }
+    .held :global(.klein-hinten) {
+      display: none;
+    }
+  }
+  .rubrik {
+    display: grid;
+    grid-template-columns: minmax(220px, 1fr) 3fr;
+    gap: 24px 40px;
+    margin-top: 8px;
+  }
+  .rubrik + .rubrik {
+    margin-top: 40px;
+  }
+  .weitere {
+    align-items: baseline;
+    padding: 18px 20px;
+    border: 1px dashed var(--linie);
+    border-radius: 14px;
+  }
+  .weitere h3,
+  .weitere p {
+    margin: 0;
+  }
+  /* höchstens zwei je Reihe, damit die Grafiken lesbar sind */
+  .zweispaltig {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr));
+    gap: 40px 32px;
+  }
+  .rubrik-kopf h3 {
+    font-size: 1.3rem;
+  }
+  .rubrik-kopf a {
+    display: inline-block;
+    padding-block: 4px;
+    color: var(--ueberschrift);
+    text-decoration-color: var(--akzent);
+    text-decoration-thickness: 2px;
+  }
+  .themen {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
+    gap: 12px;
+    align-content: start;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .themen a {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 14px;
+    height: 100%;
+    min-height: 116px;
+    overflow: hidden;
+    padding: 16px 18px;
+    border: 1px solid var(--linie);
+    border-radius: 14px;
+    background: var(--flaeche);
+    color: var(--nacht);
+    text-decoration: none;
+  }
+  .themen a:hover {
+    border-color: var(--akzent);
+  }
+  .themen :global(.ecke) {
+    position: absolute;
+    right: -18px;
+    bottom: -22px;
+    width: 104px;
+    transition: transform 0.25s;
+  }
+  .themen a:hover :global(.ecke) {
+    transform: scale(1.12);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .themen :global(.ecke) {
+      transition: none;
+    }
+  }
+  .themen strong {
+    position: relative;
+    max-width: 85%;
+    line-height: 1.3;
+  }
+  .themen span {
+    position: relative;
+    color: var(--text-leise);
+    font-size: 0.85rem;
+  }
+  .grundsaetze .huelle > a {
+    display: inline-block;
+    padding-block: 9px;
+  }
+  .mehr {
+    margin-top: 32px;
+    text-align: center;
+  }
+  .grundsaetze {
+    padding-block: 48px;
+    background: var(--flaeche);
+  }
+  .grundsaetze ol {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+    gap: 28px;
+    margin: 0 0 16px;
+    padding: 0;
+    list-style: none;
+  }
+  .grundsaetze p {
+    margin: 0;
+    color: var(--text-leise);
+  }
+  .punkt {
+    display: block;
+    width: 28px;
+    height: 28px;
+    margin-bottom: 14px;
+    border-radius: 50%;
+    background: var(--smaragd);
+  }
+  .p0 {
+    background: var(--nacht);
+    opacity: 0.55;
+  }
+  .p1 {
+    background: var(--nacht);
+    opacity: 0.85;
+  }
+  .themen strong {
+    hyphens: auto;
+    overflow-wrap: break-word;
+  }
+  @media (max-width: 760px) {
+    .rubrik {
+      grid-template-columns: 1fr;
+    }
+  }
+  /* auf dem Handy zwei Spalten, damit die Themen auf einen Blick passen */
+  @media (max-width: 560px) {
+    .themen {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .themen a {
+      min-height: 104px;
+      padding: 12px;
+      font-size: 0.94rem;
+    }
+    .themen strong {
+      max-width: none;
+    }
+    .themen :global(.ecke) {
+      width: 76px;
+    }
+  }
+</style>

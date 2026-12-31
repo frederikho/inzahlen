@@ -1,0 +1,54 @@
+---
+// Einzige Seitenvorlage: Welche Seiten es gibt, steht in src/lib/routen.ts.
+import Artikel from "../ansichten/Artikel.astro";
+import Artikelliste from "../ansichten/Artikelliste.astro";
+import Bereich from "../ansichten/Bereich.astro";
+import Design from "../ansichten/Design.astro";
+import Einblick from "../ansichten/Einblick.astro";
+import Einblicke from "../ansichten/Einblicke.astro";
+import Feedback from "../ansichten/Feedback.astro";
+import Entscheidungen from "../ansichten/Entscheidungen.astro";
+import Grafik from "../ansichten/Grafik.astro";
+import Grafiken from "../ansichten/Grafiken.astro";
+import Newsletter from "../ansichten/Newsletter.astro";
+import Quellen from "../ansichten/Quellen.astro";
+import Redaktion from "../ansichten/Redaktion.astro";
+import Rubrik from "../ansichten/Rubrik.astro";
+import Start from "../ansichten/Start.astro";
+import Text from "../ansichten/Text.astro";
+import { sprachen, type Sprache } from "../i18n";
+import { adresse, routenIn, type Route } from "../lib/routen";
+
+export function getStaticPaths() {
+  return sprachen.flatMap((sprache) =>
+    routenIn(sprache).map((route) => ({
+      params: { pfad: adresse(sprache, route).replace(/^\/|\/$/g, "") || undefined },
+      props: { sprache, route },
+    })),
+  );
+}
+
+interface Props {
+  sprache: Sprache;
+  route: Route;
+}
+const { sprache, route } = Astro.props;
+---
+
+{route.art === "start" && <Start sprache={sprache} />}
+{route.art === "rubrik" && <Rubrik sprache={sprache} id={route.id} />}
+{route.art === "bereich" && <Bereich sprache={sprache} rubrik={route.rubrik} id={route.id} />}
+{route.art === "grafiken" && <Grafiken sprache={sprache} />}
+{route.art === "grafik" && <Grafik sprache={sprache} slug={route.slug} />}
+{route.art === "einblicke" && <Einblicke sprache={sprache} />}
+{route.art === "einblick" && <Einblick sprache={sprache} id={route.id} />}
+{route.art === "artikelliste" && <Artikelliste sprache={sprache} />}
+{route.art === "artikel" && <Artikel sprache={sprache} id={route.id} />}
+{route.art === "quellen" && <Quellen sprache={sprache} />}
+{route.art === "text" && <Text sprache={sprache} seite={route.seite} />}
+{route.art === "redaktion" && <Redaktion sprache={sprache} />}
+{route.art === "entscheidungen" && <Entscheidungen sprache={sprache} />}
+{route.art === "design" && <Design sprache={sprache} />}
+{route.art === "feedback" && <Feedback sprache={sprache} />}
+{route.art === "newsletter" && <Newsletter sprache={sprache} />}
+{route.art === "newsletterSchritt" && <Newsletter sprache={sprache} schritt={route.schritt} />}

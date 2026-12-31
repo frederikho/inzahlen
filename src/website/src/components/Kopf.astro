@@ -1,0 +1,193 @@
+---
+import { texte, type Sprache } from "../i18n";
+import { rubriken } from "../inhalte/themen";
+import { artikelIn } from "../lib/artikel";
+import { einblickeIn } from "../lib/einblicke";
+import { adresse, uebersetzungen, type Route } from "../lib/routen";
+import { textseite } from "../lib/texte";
+import Logo from "./Logo.astro";
+
+interface Props {
+  sprache: Sprache;
+  route?: Route;
+}
+const { sprache, route } = Astro.props;
+const t = texte(sprache);
+
+const eintraege: { titel: string; ziel: Route }[] = [
+  ...rubriken.map((r) => ({ titel: r.texte[sprache].titel, ziel: { art: "rubrik", id: r.id } as Route })),
+  { titel: t.nav.grafiken, ziel: { art: "grafiken" } },
+  ...(einblickeIn(sprache).length ? [{ titel: t.nav.einblicke, ziel: { art: "einblicke" } as Route }] : []),
+  ...(artikelIn(sprache).length ? [{ titel: t.nav.artikel, ziel: { art: "artikelliste" } as Route }] : []),
+  ...(textseite(sprache, "ueber") ? [{ titel: t.nav.ueber, ziel: { art: "text", seite: "ueber" } as Route }] : []),
+];
+const aktiv = (ziel: Route) => route && adresse(sprache, ziel) === adresse(sprache, route);
+const andere = route ? uebersetzungen(route) : [];
+---
+
+<header>
+  <div class="huelle zeile">
+    <a class="marke" href={adresse(sprache, { art: "start" })} aria-label={`${t.seite.name} – ${t.nav.start}`}>
+      <Logo sprache={sprache} dunkel />
+    </a>
+    <button type="button" class="menueknopf" aria-expanded="false" aria-controls="hauptmenue" hidden>
+      <span class="punkte" aria-hidden="true"><i></i><i></i><i></i></span>
+      {t.nav.menue}
+    </button>
+    <nav id="hauptmenue" aria-label={t.nav.hauptmenue}>
+      <ul class="menue">
+        {
+          eintraege.map((e) => (
+            <li>
+              <a href={adresse(sprache, e.ziel)} aria-current={aktiv(e.ziel) ? "page" : undefined}>
+                {e.titel}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+      {
+        andere.length > 1 && (
+          <ul class="sprachen" aria-label={t.nav.sprache}>
+            {andere.map((u) => (
+              <li>
+                <a
+                  href={u.adresse}
+                  hreflang={u.sprache}
+                  lang={u.sprache}
+                  aria-current={u.sprache === sprache ? "true" : undefined}
+                  title={texte(u.sprache).sprache.name}
+                >
+                  {texte(u.sprache).sprache.kurz}
+                </a>
+              </li>
+            ))}
+          </ul>
+        )
+      }
+    </nav>
+  </div>
+</header>
+
+<script>
+  const knopf = document.querySelector<HTMLButtonElement>(".menueknopf");
+  const menue = document.getElementById("hauptmenue");
+  if (knopf && menue) {
+    // Ohne JavaScript bleibt das Menü offen sichtbar
+    knopf.hidden = false;
+    menue.classList.add("einklappbar");
+    knopf.addEventListener("click", () => {
+      const offen = menue.classList.toggle("offen");
+      knopf.setAttribute("aria-expanded", String(offen));
+    });
+  }
+</script>
+
+<style>
+  header {
+    background: var(--kopf-grund);
+    color: var(--kopf-text);
+    border-bottom: 3px solid var(--smaragd-hell);
+  }
+  .zeile {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: 24px;
+    min-height: 68px;
+    padding-block: 10px;
+  }
+  .marke {
+    text-decoration: none;
+  }
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 24px;
+  }
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 24px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .sprachen {
+    gap: 4px 10px;
+    font-size: 0.85rem;
+  }
+  nav a {
+    display: inline-block;
+    padding: 6px 0;
+    color: var(--kopf-leise);
+    font-size: 0.97rem;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+  }
+  nav a:hover,
+  nav a[aria-current] {
+    color: var(--kopf-text);
+    border-bottom-color: var(--smaragd-hell);
+  }
+  .menueknopf {
+    display: none;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 0 14px;
+    border: 1px solid rgb(255 255 255 / 0.3);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--kopf-text);
+    font: 600 0.9rem var(--schrift);
+    cursor: pointer;
+  }
+  .punkte {
+    display: inline-flex;
+    gap: 3px;
+  }
+  .punkte i {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--smaragd-hell);
+  }
+  @media (max-width: 350px) {
+    .punkte {
+      display: none;
+    }
+  }
+  @media (max-width: 760px) {
+    .zeile {
+      column-gap: 12px;
+    }
+    .menueknopf:not([hidden]) {
+      display: inline-flex;
+    }
+    nav {
+      width: 100%;
+    }
+    nav:global(.einklappbar):not(:global(.offen)) {
+      display: none;
+    }
+    .menue {
+      flex-direction: column;
+      gap: 0;
+      width: 100%;
+      padding-top: 8px;
+    }
+    .menue a {
+      display: block;
+      padding: 11px 0;
+    }
+    .sprachen a {
+      min-width: 44px;
+      padding: 11px 0;
+      text-align: center;
+    }
+  }
+</style>

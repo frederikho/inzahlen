@@ -1,0 +1,200 @@
+{
+  "slug": "rate-und-anteil",
+  "name": "10_haeufigkeit_gegen_anteil",
+  "stand": "2026-12-31",
+  "veroeffentlicht": "2026-12-31",
+  "breite": 1700,
+  "hoehe": 1742,
+  "vorschau": {
+    "breite": 1100,
+    "hoehe": 787
+  },
+  "ausschnitt": [
+    0.142,
+    0.8406
+  ],
+  "masse": {
+    "en": {
+      "breite": 1700,
+      "hoehe": 1706,
+      "vorschau": {
+        "breite": 1100,
+        "hoehe": 765
+      },
+      "ausschnitt": [
+        0.167,
+        0.8605
+      ]
+    }
+  },
+  "texte": {
+    "de": {
+      "titel": "Hohe Rate heißt nicht automatisch großer Anteil",
+      "untertitel": "Kriminalitätsrate und Anteil an den Tatverdächtigen nach Staatsbürgerschaft, gefährliche und schwere Körperverletzung 2025.",
+      "hinweise": [
+        "Lesebeispiel: Algerier haben die 32-fache Rate der Deutschen, machen aber nur 0,7 % der Tatverdächtigen aus, weil vergleichsweise wenige Algerier in Deutschland leben.",
+        "Wie sich alle Tatverdächtigen auf Deutsche und Ausländer aus verschiedenen Weltregionen verteilen, zeigt [eine andere Grafik](grafik:von-1000-tatverdaechtigen).",
+        "Gezählt sind auch Tatverdächtige ohne Wohnsitz in Deutschland. Alter und Geschlecht sind nicht berücksichtigt; für alle Ausländer zusammen gibt es [bereinigte Raten](grafik:alters-und-geschlechtsbereinigte-raten).",
+        "Die Einwohnerzahlen stammen aus dem Ausländerzentralregister. Mit der amtlichen Bevölkerungsstatistik wären die Raten der Ausländer etwa ein Siebtel höher."
+      ],
+      "quelle": "PKS Bundeskriminalamt, Berichtsjahr 2025, V1.0, Tabelle T62 (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); Statistisches Bundesamt (Destatis), Ausländische Bevölkerung (Ausländerzentralregister), Berichtsjahr 2025 und Bevölkerungsfortschreibung auf Basis Zensus 2022, Berichtsjahr 2025; eigene Berechnung."
+    },
+    "en": {
+      "titel": "A high crime rate does not automatically mean a large share of suspects",
+      "untertitel": "Crime rate and share of suspects in Germany by citizenship, aggravated assault, 2025.",
+      "hinweise": [
+        "Example: Algerians have 32 times the rate of Germans but make up only 0.7% of suspects, because comparatively few Algerians live in Germany.",
+        "[Another chart](grafik:von-1000-tatverdaechtigen) shows how all suspects are divided between Germans and foreigners from different regions of the world.",
+        "Suspects not resident in Germany are also counted. Age and sex are not taken into account; [adjusted rates](grafik:alters-und-geschlechtsbereinigte-raten) are available for all foreigners combined.",
+        "Population figures come from the Central Register of Foreigners. Using the official population statistics, the rates for foreigners would be about one seventh higher."
+      ],
+      "quelle": "PKS Bundeskriminalamt (police crime statistics), reporting year 2025, V1.0, table T62 (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); Federal Statistical Office of Germany (Destatis), Ausländische Bevölkerung (Central Register of Foreigners), reporting year 2025 and Bevölkerungsfortschreibung (population estimates based on the 2022 census), reporting year 2025; own calculation.",
+      "adresse": "crime-rate-and-share",
+      "seitentitel": "Crime rate and share of suspects by citizenship in Germany",
+      "beschreibung": "Aggravated assault in 2025: crime rate of each citizenship group in Germany and its share of all suspects.",
+      "stichworte": [
+        "Afghanistan",
+        "Albania",
+        "Algeria",
+        "Armenia",
+        "Austria",
+        "Azerbaijan",
+        "Bangladesh",
+        "Belarus",
+        "Belgium",
+        "Bosnia and Herzegovina",
+        "Brazil",
+        "Bulgaria",
+        "Cameroon",
+        "Chile",
+        "China",
+        "Colombia",
+        "Croatia",
+        "Czech Republic",
+        "Côte d'Ivoire",
+        "Democratic Republic of the Congo",
+        "Denmark",
+        "Egypt",
+        "Eritrea",
+        "Ethiopia",
+        "France",
+        "Georgia",
+        "Ghana",
+        "Greece",
+        "Guinea",
+        "Hungary",
+        "India",
+        "Iran",
+        "Iraq",
+        "Ireland",
+        "Israel",
+        "Italy",
+        "Jordan",
+        "Kazakhstan",
+        "Kenya",
+        "Kosovo",
+        "Kyrgyzstan",
+        "Latvia",
+        "Lebanon",
+        "Libya",
+        "Lithuania",
+        "Luxembourg",
+        "Moldova",
+        "Montenegro",
+        "Morocco",
+        "Netherlands",
+        "Nigeria",
+        "North Macedonia",
+        "Pakistan",
+        "Peru",
+        "Philippines",
+        "Poland",
+        "Portugal",
+        "Romania",
+        "Russia",
+        "Serbia",
+        "Share of all suspects",
+        "Slovakia",
+        "Slovenia",
+        "Somalia",
+        "Spain",
+        "Sri Lanka",
+        "Sudan",
+        "Sweden",
+        "Switzerland",
+        "Syria",
+        "Tajikistan",
+        "Thailand",
+        "The Gambia",
+        "Togo",
+        "Tunisia",
+        "Turkey",
+        "USA",
+        "Ukraine",
+        "United Kingdom",
+        "Uzbekistan",
+        "Venezuela",
+        "Vietnam",
+        "Yemen"
+      ]
+    }
+  },
+  "quellen": [
+    {
+      "id": "bka_pks",
+      "anbieter": "Bundeskriminalamt",
+      "inhalt": "Polizeiliche Kriminalstatistik: Tabellen zu Tatverdächtigen, Opfern, Belastungszahlen und Bevölkerung",
+      "lizenz": "Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0)",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Änderungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
+      ],
+      "datenseite": "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
+    },
+    {
+      "id": "destatis",
+      "anbieter": "Statistisches Bundesamt (Destatis)",
+      "inhalt": "Ausländerzentralregister und Bevölkerungsfortschreibung (statistische Berichte)",
+      "lizenz": "Weiterverbreitung mit Quellenangabe gestattet",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Änderungen, Kürzungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.destatis.de/DE/Service/Impressum/copyright-allgemein.html"
+      ],
+      "datenseite": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/_inhalt.html"
+    }
+  ],
+  "dateien": {
+    "de": {
+      "png": "rate-und-anteil.png",
+      "svg": "rate-und-anteil.svg",
+      "csv": "rate-und-anteil.csv",
+      "vorschau": "rate-und-anteil_vorschau.webp",
+      "teilen": "rate-und-anteil_teilen.png"
+    },
+    "en": {
+      "png": "rate-und-anteil_en.png",
+      "svg": "rate-und-anteil_en.svg",
+      "csv": "rate-und-anteil.csv",
+      "vorschau": "rate-und-anteil_en_vorschau.webp",
+      "teilen": "rate-und-anteil_en_teilen.png"
+    }
+  },
+  "pruefsummen": {
+    "rate-und-anteil.csv": "17ddf3a2a4f04ef4b106e0185cdb603d6ecea6ba0ad99d29767a32817c7377dd",
+    "rate-und-anteil.png": "21020794aab7c1ba5e8e789b2f64b5e65896cdd2e5d2657c75b83a4327cff14c",
+    "rate-und-anteil.svg": "d84cbd37eb5c99eed9eacf2ed3594c7419a3fee7e4381571da0dc2b644aa6258",
+    "rate-und-anteil_en.png": "1799cecf7197f0e8a49495fbc6e44b15ba638c48ff2c400367510ff2ebb01dac",
+    "rate-und-anteil_en.svg": "2d51d8221532673576d8a70e002b075a23b976d74fb2c2e97f82444363de7dcc",
+    "rate-und-anteil_en_teilen.png": "418d3e627e40e451dacad639314776a424c1fc11d2738eee30df6d26dded6bbe",
+    "rate-und-anteil_en_vorschau.webp": "092ba7e29e97c0146c17f04659978bcc7c566dc9f2a4b0c23cdc34ebd3afd574",
+    "rate-und-anteil_teilen.png": "4c8ac1af565e0a36bd92373806ee7240253cd4c4c15573055734cc6df28ab31a",
+    "rate-und-anteil_vorschau.webp": "bf87fe59d6d8847364d6dfd4d822ce639994cb5be825dabb68a857223f769083"
+  }
+}

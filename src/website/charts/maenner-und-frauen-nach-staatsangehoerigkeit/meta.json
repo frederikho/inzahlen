@@ -1,0 +1,118 @@
+{
+  "slug": "maenner-und-frauen-nach-staatsangehoerigkeit",
+  "name": "48_maenner_und_frauen_nach_land",
+  "stand": "2026-12-31",
+  "veroeffentlicht": "2026-12-31",
+  "breite": 1700,
+  "hoehe": 1698,
+  "vorschau": {
+    "breite": 1100,
+    "hoehe": 760
+  },
+  "ausschnitt": [
+    0.1678,
+    0.8598
+  ],
+  "masse": {
+    "en": {
+      "breite": 1700,
+      "hoehe": 1698,
+      "vorschau": {
+        "breite": 1100,
+        "hoehe": 760
+      },
+      "ausschnitt": [
+        0.1678,
+        0.8598
+      ]
+    }
+  },
+  "texte": {
+    "de": {
+      "titel": "Unter Gambiern in Deutschland überwiegen Männer, unter Thailändern Frauen",
+      "untertitel": "Männer und Frauen in Deutschland nach Staatsbürgerschaft, Ende 2025. Ausgewählte Länder.",
+      "hinweise": [
+        "Männer und Frauen jeden Alters, auch Kinder. Jede Figur steht für 5 Prozent, gerundet; rechts steht der genauere Anteil der Männer.",
+        "Gezählt wird nach Staatsbürgerschaft: Eingebürgerte und Menschen, die auch die deutsche haben, zählen als Deutsche; in Deutschland Geborene ohne deutsche Staatsbürgerschaft zählen als Ausländer.",
+        "Die Länder sind ausgewählt: große Gruppen und Beispiele, die auch in anderen Grafiken auffallen. Die Gruppen sind sehr verschieden groß, von rund 17.000 Menschen aus Gambia bis rund 1,5 Millionen aus der Türkei."
+      ],
+      "quelle": "Statistisches Bundesamt (Destatis), Ausländische Bevölkerung (Ausländerzentralregister), Berichtsjahr 2025 und Bevölkerungsfortschreibung auf Basis Zensus 2022, Berichtsjahr 2025; eigene Berechnung."
+    },
+    "en": {
+      "titel": "Most Gambians in Germany are men, most Thais are women",
+      "untertitel": "Men and women in Germany by citizenship, end of 2025. Selected countries.",
+      "hinweise": [
+        "Men and women of all ages, including children. Each figure stands for 5 per cent, rounded; the more precise share of men is on the right.",
+        "People are counted by citizenship: naturalised citizens and people who also hold German citizenship count as Germans; people born in Germany without German citizenship count as foreigners.",
+        "The countries are a selection: large groups, and examples that also stand out in other charts. The groups differ greatly in size, from around 17,000 people from The Gambia to around 1.5 million from Turkey."
+      ],
+      "quelle": "Federal Statistical Office of Germany (Destatis), Ausländische Bevölkerung (Central Register of Foreigners), reporting year 2025 and Bevölkerungsfortschreibung (population estimates based on the 2022 census), reporting year 2025; own calculation.",
+      "adresse": "men-and-women-by-citizenship",
+      "seitentitel": "Men and women among foreigners in Germany by citizenship",
+      "beschreibung": "How many men, how many women? Shares for 14 citizenships and for Germans living in Germany at the end of 2025.",
+      "stichworte": [
+        "Afghanistan",
+        "Algeria",
+        "Georgia",
+        "Germans",
+        "Germany",
+        "India",
+        "Indonesia",
+        "Italy",
+        "Japan",
+        "Men",
+        "Poland",
+        "Russia",
+        "Syria",
+        "Thailand",
+        "The Gambia",
+        "Turkey",
+        "Ukraine",
+        "Women"
+      ]
+    }
+  },
+  "quellen": [
+    {
+      "id": "destatis",
+      "anbieter": "Statistisches Bundesamt (Destatis)",
+      "inhalt": "Ausländerzentralregister und Bevölkerungsfortschreibung (statistische Berichte)",
+      "lizenz": "Weiterverbreitung mit Quellenangabe gestattet",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Änderungen, Kürzungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.destatis.de/DE/Service/Impressum/copyright-allgemein.html"
+      ],
+      "datenseite": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/_inhalt.html"
+    }
+  ],
+  "dateien": {
+    "de": {
+      "png": "maenner-und-frauen-nach-staatsangehoerigkeit.png",
+      "svg": "maenner-und-frauen-nach-staatsangehoerigkeit.svg",
+      "csv": "maenner-und-frauen-nach-staatsangehoerigkeit.csv",
+      "vorschau": "maenner-und-frauen-nach-staatsangehoerigkeit_vorschau.webp",
+      "teilen": "maenner-und-frauen-nach-staatsangehoerigkeit_teilen.png"
+    },
+    "en": {
+      "png": "maenner-und-frauen-nach-staatsangehoerigkeit_en.png",
+      "svg": "maenner-und-frauen-nach-staatsangehoerigkeit_en.svg",
+      "csv": "maenner-und-frauen-nach-staatsangehoerigkeit.csv",
+      "vorschau": "maenner-und-frauen-nach-staatsangehoerigkeit_en_vorschau.webp",
+      "teilen": "maenner-und-frauen-nach-staatsangehoerigkeit_en_teilen.png"
+    }
+  },
+  "pruefsummen": {
+    "maenner-und-frauen-nach-staatsangehoerigkeit.csv": "eca49052e6550e2b0ad1404f2bc1a3e86aeb9bb74d1e000003d1862c79b68be5",
+    "maenner-und-frauen-nach-staatsangehoerigkeit.png": "08f5a6dcc80dffce271741caa223fe45058cb0ebf14fc9f22d93b2e417c065dd",
+    "maenner-und-frauen-nach-staatsangehoerigkeit.svg": "3d27366928757437d4e2f862fe8c57c04d8d245993c422c98e41a4212768647f",
+    "maenner-und-frauen-nach-staatsangehoerigkeit_en.png": "d73e0e54df1cef60680f7a94c6b1c57403e77654e1a6bca9609fa7e0716bae6f",
+    "maenner-und-frauen-nach-staatsangehoerigkeit_en.svg": "9a7800cd4afc083591c6b8d606da54df926ebe8928df28ff95da67d64ec45647",
+    "maenner-und-frauen-nach-staatsangehoerigkeit_en_teilen.png": "b1899fd5e2c6e5992c95306a2950661dca34466a2b1b0e755fae5657fb04f60f",
+    "maenner-und-frauen-nach-staatsangehoerigkeit_en_vorschau.webp": "75c2f080b273256b6dee6e1af20643c4e2fe9117f603e21ccd5483a9ec212187",
+    "maenner-und-frauen-nach-staatsangehoerigkeit_teilen.png": "93e4bb8a0f4648f3739cc1dabcf53fe1d9b91f639efd1da84522d2556c977d52",
+    "maenner-und-frauen-nach-staatsangehoerigkeit_vorschau.webp": "d41bdc538f18de08445d5e3098a7575f2d06bf95079c2b38ccef9b21b841bb25"
+  }
+}

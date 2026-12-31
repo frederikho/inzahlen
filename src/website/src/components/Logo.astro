@@ -1,0 +1,52 @@
+---
+import type { Sprache } from "../i18n";
+import { texte } from "../i18n";
+import Zeichen from "./Zeichen.astro";
+
+interface Props {
+  sprache: Sprache;
+  variante?: "kreise-a" | "kreise-b" | "wellen";
+  dunkel?: boolean;
+}
+const { sprache, variante, dunkel = false } = Astro.props;
+const [fett, normal] = texte(sprache).seite.namenTeile;
+---
+
+<span class:list={["logo", { dunkel }]}>
+  <Zeichen variante={variante} dunkel={dunkel} />
+  <span class="name"><b>{fett}</b> <span>{normal}</span></span>
+</span>
+
+<style>
+  .logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    color: var(--nacht);
+    font-size: 1.3rem;
+    letter-spacing: -0.02em;
+    line-height: 1;
+    white-space: nowrap;
+  }
+  .name span {
+    color: var(--schiefer);
+  }
+  .dunkel,
+  .dunkel .name span {
+    color: #fff;
+  }
+  .dunkel .name span {
+    opacity: 0.82;
+  }
+  /* damit der Menüknopf auf Handys neben das Logo passt */
+  @media (max-width: 430px) {
+    .logo {
+      font-size: 1.1rem;
+    }
+  }
+  @media (max-width: 350px) {
+    .logo {
+      font-size: 1rem;
+    }
+  }
+</style>

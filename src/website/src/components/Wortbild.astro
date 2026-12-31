@@ -1,0 +1,48 @@
+---
+// Großes Wortbild: das erste Wort fett, auf Wunsch unterstrichen, der Rest normal.
+interface Props {
+  wort: string;
+  rest: string;
+  /** auf Nachtblau: weiß; sonst Farbe der Rubrik */
+  farbe?: string;
+  dunkel?: boolean;
+  untereinander?: boolean;
+  unterstrichen?: boolean;
+}
+const { wort, rest, farbe, dunkel = false, untereinander = false, unterstrichen = false } = Astro.props;
+---
+
+<h1 class:list={["wortbild", { dunkel, untereinander, unterstrichen }]} style={farbe && `--wortfarbe: ${farbe}`}>
+  <b>{wort}</b> <span>{rest}</span>
+</h1>
+
+<style>
+  .wortbild {
+    margin: 0 0 0.35em;
+    color: var(--ueberschrift);
+    font-size: clamp(2.75rem, 11vw, 5.5rem);
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+    hyphens: manual;
+  }
+  .untereinander {
+    font-size: clamp(2.75rem, 11vw, 7rem);
+  }
+  .untereinander span {
+    display: block;
+  }
+  b {
+    color: var(--wortfarbe, inherit);
+  }
+  .unterstrichen b {
+    display: inline-block;
+    padding-bottom: 0.14em;
+    border-bottom: 0.09em solid;
+  }
+  span {
+    font-weight: 400;
+  }
+  .dunkel {
+    color: #fff;
+  }
+</style>

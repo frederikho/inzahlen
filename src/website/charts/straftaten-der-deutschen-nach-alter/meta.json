@@ -1,0 +1,113 @@
+{
+  "slug": "straftaten-der-deutschen-nach-alter",
+  "name": "59_deutsche_nach_straftat_und_alter",
+  "stand": "2026-12-31",
+  "veroeffentlicht": "2026-12-31",
+  "breite": 1700,
+  "hoehe": 1338,
+  "vorschau": {
+    "breite": 1100,
+    "hoehe": 578
+  },
+  "ausschnitt": [
+    0.1849,
+    0.8517
+  ],
+  "masse": {
+    "en": {
+      "breite": 1700,
+      "hoehe": 1382,
+      "vorschau": {
+        "breite": 1100,
+        "hoehe": 606
+      },
+      "ausschnitt": [
+        0.179,
+        0.8564
+      ]
+    }
+  },
+  "texte": {
+    "de": {
+      "titel": "Jugendliche stehlen, junge Erwachsene betrügen",
+      "untertitel": "So viele von 1.000 Deutschen gleichen Alters und Geschlechts hat die Polizei 2025 als Tatverdächtige ermittelt.",
+      "hinweise": [
+        "Nur Deutsche mit Wohnsitz in Deutschland, ab 8 Jahren. Kinder unter 14 Jahren sind nicht strafmündig, die Polizei erfasst sie trotzdem. Wer bei derselben Straftat in einem Jahr mehrmals auffällt, zählt einmal.",
+        "Sexualdelikte: Von 1.000 Jungen zwischen 14 und 17 Jahren wurden 9,1 verdächtigt, davon 6,4 wegen pornografischer Inhalte. Dazu zählen auch verbotene Bilder und Videos von Minderjährigen, die man verbreitet, herstellt oder besitzt.",
+        "Jedes Feld hat einen eigenen Maßstab, damit man überall gut erkennt, in welchem Alter die Rate am höchsten ist. Der längste Balken steht bei Diebstahl für 15,4 von 1.000, bei Sexualdelikten für 9,1. Wer Straftaten miteinander vergleichen möchte, sollte deshalb auf die Zahlen achten, nicht auf die Länge der Balken.",
+        "Drogendelikte: Seit April 2024 ist Cannabis für Erwachsene teilweise legal. Frühere Jahre sind deshalb nicht direkt vergleichbar.",
+        "Die sechs Straftaten sind ausgewählt. Andere, etwa Beleidigung oder Raub, fehlen."
+      ],
+      "quelle": "PKS Bundeskriminalamt, Berichtsjahr 2025, V1.0, Tatverdächtigenbelastungszahlen Deutsche (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0). Eigene Berechnungen."
+    },
+    "en": {
+      "titel": "Teenagers steal, young adults commit fraud",
+      "untertitel": "Number of crime suspects identified by the police in 2025 per 1,000 Germans of the same age and sex.",
+      "hinweise": [
+        "Only Germans resident in Germany, aged 8 and over. Children under 14 are below the age of criminal responsibility, but the police record them nonetheless. Anyone suspected of the same type of offence several times in a year is counted once.",
+        "Sexual offences: out of 1,000 boys aged 14 to 17, 9.1 were suspected, 6.4 of them in connection with pornographic content. This includes distributing, producing or possessing illegal images and videos of minors.",
+        "Each panel has its own scale so that the age with the highest rate is easy to see everywhere. The longest bar stands for 15.4 out of 1,000 for theft and 9.1 for sexual offences. To compare offences with each other, look at the numbers rather than the length of the bars.",
+        "Drug offences: cannabis has been partly legal for adults since April 2024. Earlier years are therefore not directly comparable.",
+        "The six offences are a selection. Others, such as insult or robbery, are not shown."
+      ],
+      "quelle": "PKS Bundeskriminalamt (police crime statistics), reporting year 2025, V1.0, suspect rates for Germans (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0). Own calculations.",
+      "adresse": "offences-by-age-and-sex",
+      "seitentitel": "Types of crime in Germany: Germans by age and sex",
+      "beschreibung": "Theft, assault, fraud and drugs: crime suspects per 1,000 Germans by age and sex.",
+      "stichworte": [
+        "Assault",
+        "Drug offences",
+        "Female",
+        "Fraud",
+        "Male",
+        "Property damage",
+        "Sexual offences",
+        "Theft"
+      ]
+    }
+  },
+  "quellen": [
+    {
+      "id": "bka_pks",
+      "anbieter": "Bundeskriminalamt",
+      "inhalt": "Polizeiliche Kriminalstatistik: Tabellen zu Tatverdächtigen, Opfern, Belastungszahlen und Bevölkerung",
+      "lizenz": "Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0)",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Änderungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
+      ],
+      "datenseite": "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
+    }
+  ],
+  "dateien": {
+    "de": {
+      "png": "straftaten-der-deutschen-nach-alter.png",
+      "svg": "straftaten-der-deutschen-nach-alter.svg",
+      "csv": "straftaten-der-deutschen-nach-alter.csv",
+      "vorschau": "straftaten-der-deutschen-nach-alter_vorschau.webp",
+      "teilen": "straftaten-der-deutschen-nach-alter_teilen.png"
+    },
+    "en": {
+      "png": "straftaten-der-deutschen-nach-alter_en.png",
+      "svg": "straftaten-der-deutschen-nach-alter_en.svg",
+      "csv": "straftaten-der-deutschen-nach-alter.csv",
+      "vorschau": "straftaten-der-deutschen-nach-alter_en_vorschau.webp",
+      "teilen": "straftaten-der-deutschen-nach-alter_en_teilen.png"
+    }
+  },
+  "pruefsummen": {
+    "straftaten-der-deutschen-nach-alter.csv": "ca1e6e8a3b8d3822cb47933de8cc70af4245e0fc2e8af0e6359a57398aca5c27",
+    "straftaten-der-deutschen-nach-alter.png": "91bd1eb4bf2dc9b47e05bcd55a82e0aa17810c783d546b091bb8f515fa7f48e9",
+    "straftaten-der-deutschen-nach-alter.svg": "8720c808f652845089a5cda21a677700306325eec0c7da7de3e4ed67c809a503",
+    "straftaten-der-deutschen-nach-alter_en.png": "25c8c2c7ab94d4461f412ad857615be7011bbb77e6162a99038198d3b3c860aa",
+    "straftaten-der-deutschen-nach-alter_en.svg": "60586f7f13a3b9c4987e1f65c86c3ac08e527189adc23ebe30e158a6f13928e0",
+    "straftaten-der-deutschen-nach-alter_en_teilen.png": "d7583ceb51e6f8d683b0f58644c26253ed501f002c40b64a6e1c24ab56165c6d",
+    "straftaten-der-deutschen-nach-alter_en_vorschau.webp": "9bdf218e3e2369b1a6cac052ee92fb22ccc7006505d042cdf0677c9638b80ae0",
+    "straftaten-der-deutschen-nach-alter_teilen.png": "9709bf7663aeb759fe1b0ddf96822c754e484ac9538c6fbf3ca2eaac2719d1ff",
+    "straftaten-der-deutschen-nach-alter_vorschau.webp": "b8d8dd6fd73300d31f4945a1985a4dc35c49ee16fe664b221293a721c6807416"
+  }
+}

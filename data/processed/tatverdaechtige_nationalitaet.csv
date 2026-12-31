@@ -1,0 +1,5961 @@
+jahr,schluessel,land,tatverdaechtige
+2023,------,Tatverdächtige insgesamt,2246767
+2023,------,Deutschland,1323498
+2023,------,Ausländer,923269
+2023,------,Afghanistan,61052
+2023,------,Ägypten,5433
+2023,------,Albanien,15171
+2023,------,Algerien,11043
+2023,------,Andorra,2
+2023,------,Angola,711
+2023,------,Antigua und Barbuda,6
+2023,------,Äquatorialguinea,66
+2023,------,Argentinien,588
+2023,------,Armenien,3362
+2023,------,Aserbaidschan,3492
+2023,------,Äthiopien,1928
+2023,------,Australien,384
+2023,------,Bahamas,7
+2023,------,Bahrain,39
+2023,------,Bangladesch,1003
+2023,------,Barbados,6
+2023,------,Belgien,2034
+2023,------,Belize,6
+2023,------,Benin,941
+2023,------,Bhutan,7
+2023,------,Bolivien,139
+2023,------,Bosnien und Herzegowina,10296
+2023,------,Botsuana,32
+2023,------,Brasilien,1805
+2023,------,Brunei,0
+2023,------,Bulgarien,27922
+2023,------,Burkina Faso,429
+2023,------,Burundi,681
+2023,------,Chile,450
+2023,------,China,5056
+2023,------,Cookinseln,1
+2023,------,Costa Rica,83
+2023,------,Cote d'Ivoire,1628
+2023,------,Dänemark,807
+2023,------,Dominica,107
+2023,------,Dominikanische Republik,548
+2023,------,Dschibuti,37
+2023,------,Ecuador,387
+2023,------,El Salvador,85
+2023,------,Eritrea,5804
+2023,------,Estland,404
+2023,------,Fidschi,12
+2023,------,Finnland,208
+2023,------,Frankreich,6230
+2023,------,Gabun,54
+2023,------,Gambia,3558
+2023,------,Georgien,19857
+2023,------,Ghana,3558
+2023,------,Grenada,6
+2023,------,Griechenland,9533
+2023,------,Großbritannien/Nordirland,2405
+2023,------,Guatemala,51
+2023,------,Guinea,5150
+2023,------,Guinea-Bissau,566
+2023,------,Guyana,7
+2023,------,Haiti,72
+2023,------,Honduras,90
+2023,------,Indien,9854
+2023,------,Indonesien,592
+2023,------,Irak,26072
+2023,------,Iran,15760
+2023,------,Irland,646
+2023,------,Island,28
+2023,------,Israel,755
+2023,------,Italien,20409
+2023,------,Jamaika,230
+2023,------,Japan,199
+2023,------,Jemen,2168
+2023,------,Jordanien,1469
+2023,------,Kambodscha,82
+2023,------,Kamerun,3525
+2023,------,Kanada,476
+2023,------,Kap Verde,32
+2023,------,Kasachstan,2862
+2023,------,Katar,147
+2023,------,Kenia,1294
+2023,------,Kirgisistan,584
+2023,------,Kiribati,2
+2023,------,Kolumbien,1962
+2023,------,Komoren,18
+2023,------,"Kongo, Demokratische Republik",1101
+2023,------,"Kongo, Republik",473
+2023,------,"Korea, Republik",311
+2023,------,"Korea, Volksrepublik",69
+2023,------,Kosovo,14666
+2023,------,Kroatien,11069
+2023,------,Kuba,1535
+2023,------,Kuwait,218
+2023,------,Laos,52
+2023,------,Lesotho,3
+2023,------,Lettland,3346
+2023,------,Libanon,5472
+2023,------,Liberia,345
+2023,------,Libyen,3129
+2023,------,Liechtenstein,9
+2023,------,Litauen,3930
+2023,------,Luxemburg,783
+2023,------,Madagaskar,103
+2023,------,Malawi,79
+2023,------,Malaysia,133
+2023,------,Malediven,16
+2023,------,Mali,772
+2023,------,Malta,41
+2023,------,Marokko,13146
+2023,------,Marshallinseln,2
+2023,------,Mauretanien,121
+2023,------,Mauritius,94
+2023,------,Mexiko,846
+2023,------,Mikronesien,2
+2023,------,Moldau,11744
+2023,------,Monaco,5
+2023,------,Mongolei,946
+2023,------,Montenegro,2378
+2023,------,Mosambik,155
+2023,------,Myanmar,188
+2023,------,Namibia,150
+2023,------,Nepal,395
+2023,------,Neuseeland,77
+2023,------,Nicaragua,98
+2023,------,Niederlande,7405
+2023,------,Niger,271
+2023,------,Nigeria,9489
+2023,------,Niue,2
+2023,------,Nordmazedonien,11397
+2023,------,Norwegen,283
+2023,------,Oman,39
+2023,------,Österreich,4253
+2023,------,Pakistan,6691
+2023,------,Palau,1
+2023,------,Panama,22
+2023,------,Papua-Neuguinea,6
+2023,------,Paraguay,96
+2023,------,Peru,660
+2023,------,Philippinen,922
+2023,------,Polen,50462
+2023,------,Portugal,3890
+2023,------,Ruanda,256
+2023,------,Rumänien,63283
+2023,------,Russische Föderation,14973
+2023,------,Salomonen,4
+2023,------,Sambia,57
+2023,------,Samoa,3
+2023,------,Sao Tome und Principe,7
+2023,------,Saudi-Arabien,326
+2023,------,Schweden,1011
+2023,------,Schweiz,2154
+2023,------,Senegal,900
+2023,------,Serbien,23191
+2023,------,Seychellen,15
+2023,------,Sierra Leone,1234
+2023,------,Simbabwe,272
+2023,------,Singapur,63
+2023,------,Slowakei,4711
+2023,------,Slowenien,1029
+2023,------,Somalia,7510
+2023,------,Spanien,6070
+2023,------,Sri Lanka,1138
+2023,------,St. Kitts und Nevis,29
+2023,------,St. Lucia,15
+2023,------,St. Vincent,1
+2023,------,Südafrika,627
+2023,------,Südsudan,176
+2023,------,Sudan,1766
+2023,------,Suriname,17
+2023,------,Swasiland,8
+2023,------,Syrien,108748
+2023,------,Tadschikistan,1228
+2023,------,Taiwan,155
+2023,------,Tansania,325
+2023,------,Thailand,1881
+2023,------,Timor-Leste,7
+2023,------,Togo,824
+2023,------,Tonga,8
+2023,------,Trinidad und Tobago,29
+2023,------,Tschad,153
+2023,------,Tschechische Republik,5862
+2023,------,Tunesien,9559
+2023,------,Türkei,95207
+2023,------,Turkmenistan,690
+2023,------,Uganda,510
+2023,------,Ukraine,45223
+2023,------,Ungarn,7530
+2023,------,Uruguay,58
+2023,------,USA,4030
+2023,------,Usbekistan,1199
+2023,------,Vanuatu,9
+2023,------,Venezuela,874
+2023,------,Vereinigte Arabische Emirate,291
+2023,------,Vietnam,5545
+2023,------,Belarus,2844
+2023,------,Zentralafrikanische Republik,54
+2023,------,Zypern,65
+2023,------,Staatenlos,1987
+2023,------,Ohne Angabe,1023
+2023,------,Ungeklärt,18109
+2023,000000,Tatverdächtige insgesamt,3735
+2023,000000,Deutschland,2317
+2023,000000,Ausländer,1418
+2023,000000,Afghanistan,73
+2023,000000,Ägypten,9
+2023,000000,Albanien,20
+2023,000000,Algerien,28
+2023,000000,Andorra,0
+2023,000000,Angola,0
+2023,000000,Antigua und Barbuda,0
+2023,000000,Äquatorialguinea,0
+2023,000000,Argentinien,0
+2023,000000,Armenien,4
+2023,000000,Aserbaidschan,13
+2023,000000,Äthiopien,2
+2023,000000,Australien,0
+2023,000000,Bahamas,0
+2023,000000,Bahrain,0
+2023,000000,Bangladesch,0
+2023,000000,Barbados,0
+2023,000000,Belgien,2
+2023,000000,Belize,0
+2023,000000,Benin,0
+2023,000000,Bhutan,0
+2023,000000,Bolivien,0
+2023,000000,Bosnien und Herzegowina,17
+2023,000000,Botsuana,0
+2023,000000,Brasilien,4
+2023,000000,Brunei,0
+2023,000000,Bulgarien,39
+2023,000000,Burkina Faso,0
+2023,000000,Burundi,0
+2023,000000,Chile,0
+2023,000000,China,3
+2023,000000,Cookinseln,0
+2023,000000,Costa Rica,0
+2023,000000,Cote d'Ivoire,3
+2023,000000,Dänemark,1
+2023,000000,Dominica,0
+2023,000000,Dominikanische Republik,0
+2023,000000,Dschibuti,0
+2023,000000,Ecuador,0
+2023,000000,El Salvador,0
+2023,000000,Eritrea,16
+2023,000000,Estland,0
+2023,000000,Fidschi,0
+2023,000000,Finnland,0
+2023,000000,Frankreich,13
+2023,000000,Gabun,0
+2023,000000,Gambia,6
+2023,000000,Georgien,10
+2023,000000,Ghana,6
+2023,000000,Grenada,0
+2023,000000,Griechenland,16
+2023,000000,Großbritannien/Nordirland,7
+2023,000000,Guatemala,0
+2023,000000,Guinea,5
+2023,000000,Guinea-Bissau,1
+2023,000000,Guyana,0
+2023,000000,Haiti,0
+2023,000000,Honduras,0
+2023,000000,Indien,5
+2023,000000,Indonesien,0
+2023,000000,Irak,59
+2023,000000,Iran,23
+2023,000000,Irland,0
+2023,000000,Island,0
+2023,000000,Israel,1
+2023,000000,Italien,31
+2023,000000,Jamaika,0
+2023,000000,Japan,0
+2023,000000,Jemen,4
+2023,000000,Jordanien,6
+2023,000000,Kambodscha,1
+2023,000000,Kamerun,2
+2023,000000,Kanada,1
+2023,000000,Kap Verde,0
+2023,000000,Kasachstan,4
+2023,000000,Katar,0
+2023,000000,Kenia,1
+2023,000000,Kirgisistan,1
+2023,000000,Kiribati,0
+2023,000000,Kolumbien,3
+2023,000000,Komoren,0
+2023,000000,"Kongo, Demokratische Republik",2
+2023,000000,"Kongo, Republik",0
+2023,000000,"Korea, Republik",1
+2023,000000,"Korea, Volksrepublik",0
+2023,000000,Kosovo,25
+2023,000000,Kroatien,17
+2023,000000,Kuba,2
+2023,000000,Kuwait,1
+2023,000000,Laos,0
+2023,000000,Lesotho,0
+2023,000000,Lettland,2
+2023,000000,Libanon,12
+2023,000000,Liberia,1
+2023,000000,Libyen,8
+2023,000000,Liechtenstein,0
+2023,000000,Litauen,2
+2023,000000,Luxemburg,1
+2023,000000,Madagaskar,2
+2023,000000,Malawi,0
+2023,000000,Malaysia,0
+2023,000000,Malediven,0
+2023,000000,Mali,1
+2023,000000,Malta,0
+2023,000000,Marokko,31
+2023,000000,Marshallinseln,0
+2023,000000,Mauretanien,1
+2023,000000,Mauritius,0
+2023,000000,Mexiko,1
+2023,000000,Mikronesien,0
+2023,000000,Moldau,12
+2023,000000,Monaco,0
+2023,000000,Mongolei,0
+2023,000000,Montenegro,3
+2023,000000,Mosambik,0
+2023,000000,Myanmar,0
+2023,000000,Namibia,0
+2023,000000,Nepal,0
+2023,000000,Neuseeland,0
+2023,000000,Nicaragua,0
+2023,000000,Niederlande,9
+2023,000000,Niger,0
+2023,000000,Nigeria,6
+2023,000000,Niue,0
+2023,000000,Nordmazedonien,7
+2023,000000,Norwegen,0
+2023,000000,Oman,0
+2023,000000,Österreich,12
+2023,000000,Pakistan,5
+2023,000000,Palau,0
+2023,000000,Panama,0
+2023,000000,Papua-Neuguinea,0
+2023,000000,Paraguay,0
+2023,000000,Peru,0
+2023,000000,Philippinen,2
+2023,000000,Polen,94
+2023,000000,Portugal,9
+2023,000000,Ruanda,0
+2023,000000,Rumänien,99
+2023,000000,Russische Föderation,21
+2023,000000,Salomonen,0
+2023,000000,Sambia,0
+2023,000000,Samoa,0
+2023,000000,Sao Tome und Principe,0
+2023,000000,Saudi-Arabien,1
+2023,000000,Schweden,0
+2023,000000,Schweiz,1
+2023,000000,Senegal,0
+2023,000000,Serbien,49
+2023,000000,Seychellen,0
+2023,000000,Sierra Leone,0
+2023,000000,Simbabwe,0
+2023,000000,Singapur,0
+2023,000000,Slowakei,9
+2023,000000,Slowenien,0
+2023,000000,Somalia,28
+2023,000000,Spanien,6
+2023,000000,Sri Lanka,4
+2023,000000,St. Kitts und Nevis,0
+2023,000000,St. Lucia,0
+2023,000000,St. Vincent,0
+2023,000000,Südafrika,1
+2023,000000,Südsudan,0
+2023,000000,Sudan,4
+2023,000000,Suriname,0
+2023,000000,Swasiland,0
+2023,000000,Syrien,171
+2023,000000,Tadschikistan,6
+2023,000000,Taiwan,0
+2023,000000,Tansania,0
+2023,000000,Thailand,4
+2023,000000,Timor-Leste,0
+2023,000000,Togo,0
+2023,000000,Tonga,0
+2023,000000,Trinidad und Tobago,0
+2023,000000,Tschad,1
+2023,000000,Tschechische Republik,3
+2023,000000,Tunesien,23
+2023,000000,Türkei,172
+2023,000000,Turkmenistan,0
+2023,000000,Uganda,1
+2023,000000,Ukraine,35
+2023,000000,Ungarn,10
+2023,000000,Uruguay,0
+2023,000000,USA,2
+2023,000000,Usbekistan,0
+2023,000000,Vanuatu,0
+2023,000000,Venezuela,0
+2023,000000,Vereinigte Arabische Emirate,0
+2023,000000,Vietnam,5
+2023,000000,Belarus,4
+2023,000000,Zentralafrikanische Republik,0
+2023,000000,Zypern,0
+2023,000000,Staatenlos,13
+2023,000000,Ohne Angabe,0
+2023,000000,Ungeklärt,36
+2023,110000,Tatverdächtige insgesamt,29727
+2023,110000,Deutschland,18345
+2023,110000,Ausländer,11382
+2023,110000,Afghanistan,1151
+2023,110000,Ägypten,77
+2023,110000,Albanien,120
+2023,110000,Algerien,123
+2023,110000,Andorra,0
+2023,110000,Angola,9
+2023,110000,Antigua und Barbuda,0
+2023,110000,Äquatorialguinea,0
+2023,110000,Argentinien,7
+2023,110000,Armenien,22
+2023,110000,Aserbaidschan,40
+2023,110000,Äthiopien,22
+2023,110000,Australien,2
+2023,110000,Bahamas,0
+2023,110000,Bahrain,1
+2023,110000,Bangladesch,24
+2023,110000,Barbados,0
+2023,110000,Belgien,15
+2023,110000,Belize,0
+2023,110000,Benin,12
+2023,110000,Bhutan,0
+2023,110000,Bolivien,3
+2023,110000,Bosnien und Herzegowina,104
+2023,110000,Botsuana,0
+2023,110000,Brasilien,22
+2023,110000,Brunei,0
+2023,110000,Bulgarien,364
+2023,110000,Burkina Faso,1
+2023,110000,Burundi,5
+2023,110000,Chile,3
+2023,110000,China,23
+2023,110000,Cookinseln,0
+2023,110000,Costa Rica,0
+2023,110000,Cote d'Ivoire,21
+2023,110000,Dänemark,8
+2023,110000,Dominica,0
+2023,110000,Dominikanische Republik,3
+2023,110000,Dschibuti,0
+2023,110000,Ecuador,2
+2023,110000,El Salvador,2
+2023,110000,Eritrea,203
+2023,110000,Estland,3
+2023,110000,Fidschi,1
+2023,110000,Finnland,0
+2023,110000,Frankreich,35
+2023,110000,Gabun,4
+2023,110000,Gambia,93
+2023,110000,Georgien,50
+2023,110000,Ghana,56
+2023,110000,Grenada,1
+2023,110000,Griechenland,116
+2023,110000,Großbritannien/Nordirland,28
+2023,110000,Guatemala,0
+2023,110000,Guinea,130
+2023,110000,Guinea-Bissau,6
+2023,110000,Guyana,0
+2023,110000,Haiti,2
+2023,110000,Honduras,3
+2023,110000,Indien,116
+2023,110000,Indonesien,4
+2023,110000,Irak,644
+2023,110000,Iran,216
+2023,110000,Irland,3
+2023,110000,Island,0
+2023,110000,Israel,8
+2023,110000,Italien,282
+2023,110000,Jamaika,6
+2023,110000,Japan,3
+2023,110000,Jemen,18
+2023,110000,Jordanien,15
+2023,110000,Kambodscha,0
+2023,110000,Kamerun,35
+2023,110000,Kanada,3
+2023,110000,Kap Verde,0
+2023,110000,Kasachstan,15
+2023,110000,Katar,0
+2023,110000,Kenia,16
+2023,110000,Kirgisistan,5
+2023,110000,Kiribati,0
+2023,110000,Kolumbien,11
+2023,110000,Komoren,0
+2023,110000,"Kongo, Demokratische Republik",11
+2023,110000,"Kongo, Republik",6
+2023,110000,"Korea, Republik",7
+2023,110000,"Korea, Volksrepublik",2
+2023,110000,Kosovo,252
+2023,110000,Kroatien,116
+2023,110000,Kuba,14
+2023,110000,Kuwait,1
+2023,110000,Laos,0
+2023,110000,Lesotho,0
+2023,110000,Lettland,34
+2023,110000,Libanon,65
+2023,110000,Liberia,3
+2023,110000,Libyen,48
+2023,110000,Liechtenstein,0
+2023,110000,Litauen,49
+2023,110000,Luxemburg,4
+2023,110000,Madagaskar,2
+2023,110000,Malawi,0
+2023,110000,Malaysia,0
+2023,110000,Malediven,0
+2023,110000,Mali,11
+2023,110000,Malta,1
+2023,110000,Marokko,205
+2023,110000,Marshallinseln,0
+2023,110000,Mauretanien,2
+2023,110000,Mauritius,1
+2023,110000,Mexiko,4
+2023,110000,Mikronesien,0
+2023,110000,Moldau,66
+2023,110000,Monaco,0
+2023,110000,Mongolei,1
+2023,110000,Montenegro,32
+2023,110000,Mosambik,2
+2023,110000,Myanmar,4
+2023,110000,Namibia,4
+2023,110000,Nepal,2
+2023,110000,Neuseeland,1
+2023,110000,Nicaragua,1
+2023,110000,Niederlande,67
+2023,110000,Niger,12
+2023,110000,Nigeria,151
+2023,110000,Niue,1
+2023,110000,Nordmazedonien,133
+2023,110000,Norwegen,2
+2023,110000,Oman,0
+2023,110000,Österreich,42
+2023,110000,Pakistan,179
+2023,110000,Palau,0
+2023,110000,Panama,1
+2023,110000,Papua-Neuguinea,0
+2023,110000,Paraguay,1
+2023,110000,Peru,12
+2023,110000,Philippinen,8
+2023,110000,Polen,451
+2023,110000,Portugal,44
+2023,110000,Ruanda,4
+2023,110000,Rumänien,619
+2023,110000,Russische Föderation,105
+2023,110000,Salomonen,1
+2023,110000,Sambia,0
+2023,110000,Samoa,0
+2023,110000,Sao Tome und Principe,1
+2023,110000,Saudi-Arabien,0
+2023,110000,Schweden,5
+2023,110000,Schweiz,16
+2023,110000,Senegal,27
+2023,110000,Serbien,207
+2023,110000,Seychellen,1
+2023,110000,Sierra Leone,16
+2023,110000,Simbabwe,6
+2023,110000,Singapur,0
+2023,110000,Slowakei,51
+2023,110000,Slowenien,10
+2023,110000,Somalia,152
+2023,110000,Spanien,67
+2023,110000,Sri Lanka,23
+2023,110000,St. Kitts und Nevis,1
+2023,110000,St. Lucia,1
+2023,110000,St. Vincent,0
+2023,110000,Südafrika,2
+2023,110000,Südsudan,3
+2023,110000,Sudan,41
+2023,110000,Suriname,0
+2023,110000,Swasiland,0
+2023,110000,Syrien,1534
+2023,110000,Tadschikistan,17
+2023,110000,Taiwan,0
+2023,110000,Tansania,3
+2023,110000,Thailand,13
+2023,110000,Timor-Leste,0
+2023,110000,Togo,11
+2023,110000,Tonga,0
+2023,110000,Trinidad und Tobago,0
+2023,110000,Tschad,5
+2023,110000,Tschechische Republik,32
+2023,110000,Tunesien,195
+2023,110000,Türkei,1028
+2023,110000,Turkmenistan,8
+2023,110000,Uganda,5
+2023,110000,Ukraine,336
+2023,110000,Ungarn,72
+2023,110000,Uruguay,0
+2023,110000,USA,63
+2023,110000,Usbekistan,9
+2023,110000,Vanuatu,0
+2023,110000,Venezuela,7
+2023,110000,Vereinigte Arabische Emirate,3
+2023,110000,Vietnam,41
+2023,110000,Belarus,14
+2023,110000,Zentralafrikanische Republik,1
+2023,110000,Zypern,0
+2023,110000,Staatenlos,25
+2023,110000,Ohne Angabe,14
+2023,110000,Ungeklärt,215
+2023,210000,Tatverdächtige insgesamt,32337
+2023,210000,Deutschland,17324
+2023,210000,Ausländer,15013
+2023,210000,Afghanistan,691
+2023,210000,Ägypten,60
+2023,210000,Albanien,189
+2023,210000,Algerien,773
+2023,210000,Andorra,0
+2023,210000,Angola,13
+2023,210000,Antigua und Barbuda,0
+2023,210000,Äquatorialguinea,1
+2023,210000,Argentinien,3
+2023,210000,Armenien,50
+2023,210000,Aserbaidschan,37
+2023,210000,Äthiopien,22
+2023,210000,Australien,1
+2023,210000,Bahamas,0
+2023,210000,Bahrain,1
+2023,210000,Bangladesch,4
+2023,210000,Barbados,0
+2023,210000,Belgien,10
+2023,210000,Belize,0
+2023,210000,Benin,3
+2023,210000,Bhutan,0
+2023,210000,Bolivien,0
+2023,210000,Bosnien und Herzegowina,173
+2023,210000,Botsuana,0
+2023,210000,Brasilien,24
+2023,210000,Brunei,0
+2023,210000,Bulgarien,531
+2023,210000,Burkina Faso,3
+2023,210000,Burundi,1
+2023,210000,Chile,4
+2023,210000,China,12
+2023,210000,Cookinseln,0
+2023,210000,Costa Rica,0
+2023,210000,Cote d'Ivoire,28
+2023,210000,Dänemark,4
+2023,210000,Dominica,1
+2023,210000,Dominikanische Republik,6
+2023,210000,Dschibuti,0
+2023,210000,Ecuador,3
+2023,210000,El Salvador,0
+2023,210000,Eritrea,104
+2023,210000,Estland,3
+2023,210000,Fidschi,0
+2023,210000,Finnland,2
+2023,210000,Frankreich,42
+2023,210000,Gabun,0
+2023,210000,Gambia,80
+2023,210000,Georgien,443
+2023,210000,Ghana,33
+2023,210000,Grenada,0
+2023,210000,Griechenland,110
+2023,210000,Großbritannien/Nordirland,20
+2023,210000,Guatemala,1
+2023,210000,Guinea,126
+2023,210000,Guinea-Bissau,7
+2023,210000,Guyana,0
+2023,210000,Haiti,0
+2023,210000,Honduras,0
+2023,210000,Indien,48
+2023,210000,Indonesien,0
+2023,210000,Irak,615
+2023,210000,Iran,201
+2023,210000,Irland,6
+2023,210000,Island,0
+2023,210000,Israel,6
+2023,210000,Italien,260
+2023,210000,Jamaika,6
+2023,210000,Japan,0
+2023,210000,Jemen,13
+2023,210000,Jordanien,15
+2023,210000,Kambodscha,0
+2023,210000,Kamerun,39
+2023,210000,Kanada,4
+2023,210000,Kap Verde,0
+2023,210000,Kasachstan,18
+2023,210000,Katar,0
+2023,210000,Kenia,11
+2023,210000,Kirgisistan,5
+2023,210000,Kiribati,0
+2023,210000,Kolumbien,5
+2023,210000,Komoren,0
+2023,210000,"Kongo, Demokratische Republik",10
+2023,210000,"Kongo, Republik",9
+2023,210000,"Korea, Republik",1
+2023,210000,"Korea, Volksrepublik",0
+2023,210000,Kosovo,248
+2023,210000,Kroatien,162
+2023,210000,Kuba,10
+2023,210000,Kuwait,1
+2023,210000,Laos,1
+2023,210000,Lesotho,0
+2023,210000,Lettland,69
+2023,210000,Libanon,131
+2023,210000,Liberia,5
+2023,210000,Libyen,147
+2023,210000,Liechtenstein,0
+2023,210000,Litauen,80
+2023,210000,Luxemburg,5
+2023,210000,Madagaskar,0
+2023,210000,Malawi,0
+2023,210000,Malaysia,1
+2023,210000,Malediven,0
+2023,210000,Mali,17
+2023,210000,Malta,0
+2023,210000,Marokko,732
+2023,210000,Marshallinseln,0
+2023,210000,Mauretanien,1
+2023,210000,Mauritius,0
+2023,210000,Mexiko,1
+2023,210000,Mikronesien,0
+2023,210000,Moldau,144
+2023,210000,Monaco,0
+2023,210000,Mongolei,3
+2023,210000,Montenegro,41
+2023,210000,Mosambik,1
+2023,210000,Myanmar,0
+2023,210000,Namibia,3
+2023,210000,Nepal,2
+2023,210000,Neuseeland,0
+2023,210000,Nicaragua,2
+2023,210000,Niederlande,62
+2023,210000,Niger,2
+2023,210000,Nigeria,109
+2023,210000,Niue,0
+2023,210000,Nordmazedonien,157
+2023,210000,Norwegen,2
+2023,210000,Oman,0
+2023,210000,Österreich,25
+2023,210000,Pakistan,58
+2023,210000,Palau,0
+2023,210000,Panama,1
+2023,210000,Papua-Neuguinea,0
+2023,210000,Paraguay,1
+2023,210000,Peru,3
+2023,210000,Philippinen,4
+2023,210000,Polen,991
+2023,210000,Portugal,41
+2023,210000,Ruanda,0
+2023,210000,Rumänien,1045
+2023,210000,Russische Föderation,376
+2023,210000,Salomonen,0
+2023,210000,Sambia,0
+2023,210000,Samoa,0
+2023,210000,Sao Tome und Principe,1
+2023,210000,Saudi-Arabien,3
+2023,210000,Schweden,9
+2023,210000,Schweiz,7
+2023,210000,Senegal,15
+2023,210000,Serbien,476
+2023,210000,Seychellen,0
+2023,210000,Sierra Leone,16
+2023,210000,Simbabwe,1
+2023,210000,Singapur,0
+2023,210000,Slowakei,90
+2023,210000,Slowenien,14
+2023,210000,Somalia,194
+2023,210000,Spanien,108
+2023,210000,Sri Lanka,9
+2023,210000,St. Kitts und Nevis,0
+2023,210000,St. Lucia,0
+2023,210000,St. Vincent,0
+2023,210000,Südafrika,1
+2023,210000,Südsudan,0
+2023,210000,Sudan,38
+2023,210000,Suriname,0
+2023,210000,Swasiland,0
+2023,210000,Syrien,2067
+2023,210000,Tadschikistan,14
+2023,210000,Taiwan,0
+2023,210000,Tansania,0
+2023,210000,Thailand,6
+2023,210000,Timor-Leste,0
+2023,210000,Togo,15
+2023,210000,Tonga,0
+2023,210000,Trinidad und Tobago,0
+2023,210000,Tschad,4
+2023,210000,Tschechische Republik,81
+2023,210000,Tunesien,418
+2023,210000,Türkei,814
+2023,210000,Turkmenistan,3
+2023,210000,Uganda,3
+2023,210000,Ukraine,395
+2023,210000,Ungarn,74
+2023,210000,Uruguay,0
+2023,210000,USA,22
+2023,210000,Usbekistan,1
+2023,210000,Vanuatu,0
+2023,210000,Venezuela,6
+2023,210000,Vereinigte Arabische Emirate,3
+2023,210000,Vietnam,20
+2023,210000,Belarus,32
+2023,210000,Zentralafrikanische Republik,1
+2023,210000,Zypern,0
+2023,210000,Staatenlos,83
+2023,210000,Ohne Angabe,23
+2023,210000,Ungeklärt,371
+2023,220000,Tatverdächtige insgesamt,490037
+2023,220000,Deutschland,315917
+2023,220000,Ausländer,174120
+2023,220000,Afghanistan,10547
+2023,220000,Ägypten,807
+2023,220000,Albanien,1535
+2023,220000,Algerien,2171
+2023,220000,Andorra,1
+2023,220000,Angola,155
+2023,220000,Antigua und Barbuda,1
+2023,220000,Äquatorialguinea,5
+2023,220000,Argentinien,42
+2023,220000,Armenien,440
+2023,220000,Aserbaidschan,547
+2023,220000,Äthiopien,290
+2023,220000,Australien,51
+2023,220000,Bahamas,2
+2023,220000,Bahrain,6
+2023,220000,Bangladesch,116
+2023,220000,Barbados,2
+2023,220000,Belgien,237
+2023,220000,Belize,0
+2023,220000,Benin,88
+2023,220000,Bhutan,0
+2023,220000,Bolivien,10
+2023,220000,Bosnien und Herzegowina,2105
+2023,220000,Botsuana,5
+2023,220000,Brasilien,420
+2023,220000,Brunei,0
+2023,220000,Bulgarien,6820
+2023,220000,Burkina Faso,66
+2023,220000,Burundi,29
+2023,220000,Chile,68
+2023,220000,China,419
+2023,220000,Cookinseln,0
+2023,220000,Costa Rica,10
+2023,220000,Cote d'Ivoire,253
+2023,220000,Dänemark,95
+2023,220000,Dominica,28
+2023,220000,Dominikanische Republik,156
+2023,220000,Dschibuti,6
+2023,220000,Ecuador,81
+2023,220000,El Salvador,8
+2023,220000,Eritrea,1604
+2023,220000,Estland,65
+2023,220000,Fidschi,5
+2023,220000,Finnland,41
+2023,220000,Frankreich,741
+2023,220000,Gabun,13
+2023,220000,Gambia,872
+2023,220000,Georgien,1215
+2023,220000,Ghana,672
+2023,220000,Grenada,3
+2023,220000,Griechenland,2402
+2023,220000,Großbritannien/Nordirland,502
+2023,220000,Guatemala,3
+2023,220000,Guinea,1243
+2023,220000,Guinea-Bissau,158
+2023,220000,Guyana,4
+2023,220000,Haiti,11
+2023,220000,Honduras,22
+2023,220000,Indien,827
+2023,220000,Indonesien,37
+2023,220000,Irak,6722
+2023,220000,Iran,3149
+2023,220000,Irland,105
+2023,220000,Island,4
+2023,220000,Israel,110
+2023,220000,Italien,4783
+2023,220000,Jamaika,56
+2023,220000,Japan,24
+2023,220000,Jemen,198
+2023,220000,Jordanien,269
+2023,220000,Kambodscha,5
+2023,220000,Kamerun,555
+2023,220000,Kanada,60
+2023,220000,Kap Verde,5
+2023,220000,Kasachstan,510
+2023,220000,Katar,5
+2023,220000,Kenia,244
+2023,220000,Kirgisistan,84
+2023,220000,Kiribati,0
+2023,220000,Kolumbien,260
+2023,220000,Komoren,2
+2023,220000,"Kongo, Demokratische Republik",159
+2023,220000,"Kongo, Republik",109
+2023,220000,"Korea, Republik",49
+2023,220000,"Korea, Volksrepublik",8
+2023,220000,Kosovo,3477
+2023,220000,Kroatien,2659
+2023,220000,Kuba,141
+2023,220000,Kuwait,17
+2023,220000,Laos,3
+2023,220000,Lesotho,0
+2023,220000,Lettland,712
+2023,220000,Libanon,1419
+2023,220000,Liberia,94
+2023,220000,Libyen,670
+2023,220000,Liechtenstein,2
+2023,220000,Litauen,869
+2023,220000,Luxemburg,156
+2023,220000,Madagaskar,10
+2023,220000,Malawi,6
+2023,220000,Malaysia,11
+2023,220000,Malediven,0
+2023,220000,Mali,164
+2023,220000,Malta,5
+2023,220000,Marokko,2879
+2023,220000,Marshallinseln,1
+2023,220000,Mauretanien,17
+2023,220000,Mauritius,7
+2023,220000,Mexiko,79
+2023,220000,Mikronesien,0
+2023,220000,Moldau,994
+2023,220000,Monaco,2
+2023,220000,Mongolei,77
+2023,220000,Montenegro,477
+2023,220000,Mosambik,32
+2023,220000,Myanmar,20
+2023,220000,Namibia,21
+2023,220000,Nepal,33
+2023,220000,Neuseeland,16
+2023,220000,Nicaragua,28
+2023,220000,Niederlande,1041
+2023,220000,Niger,50
+2023,220000,Nigeria,2304
+2023,220000,Niue,1
+2023,220000,Nordmazedonien,2040
+2023,220000,Norwegen,53
+2023,220000,Oman,3
+2023,220000,Österreich,723
+2023,220000,Pakistan,1043
+2023,220000,Palau,0
+2023,220000,Panama,2
+2023,220000,Papua-Neuguinea,1
+2023,220000,Paraguay,13
+2023,220000,Peru,103
+2023,220000,Philippinen,89
+2023,220000,Polen,11236
+2023,220000,Portugal,1027
+2023,220000,Ruanda,32
+2023,220000,Rumänien,10934
+2023,220000,Russische Föderation,3018
+2023,220000,Salomonen,0
+2023,220000,Sambia,11
+2023,220000,Samoa,2
+2023,220000,Sao Tome und Principe,1
+2023,220000,Saudi-Arabien,26
+2023,220000,Schweden,163
+2023,220000,Schweiz,285
+2023,220000,Senegal,187
+2023,220000,Serbien,4955
+2023,220000,Seychellen,4
+2023,220000,Sierra Leone,246
+2023,220000,Simbabwe,43
+2023,220000,Singapur,3
+2023,220000,Slowakei,861
+2023,220000,Slowenien,211
+2023,220000,Somalia,1884
+2023,220000,Spanien,1240
+2023,220000,Sri Lanka,242
+2023,220000,St. Kitts und Nevis,1
+2023,220000,St. Lucia,3
+2023,220000,St. Vincent,0
+2023,220000,Südafrika,56
+2023,220000,Südsudan,39
+2023,220000,Sudan,368
+2023,220000,Suriname,3
+2023,220000,Swasiland,0
+2023,220000,Syrien,20515
+2023,220000,Tadschikistan,165
+2023,220000,Taiwan,17
+2023,220000,Tansania,43
+2023,220000,Thailand,226
+2023,220000,Timor-Leste,0
+2023,220000,Togo,204
+2023,220000,Tonga,1
+2023,220000,Trinidad und Tobago,6
+2023,220000,Tschad,48
+2023,220000,Tschechische Republik,783
+2023,220000,Tunesien,2196
+2023,220000,Türkei,18316
+2023,220000,Turkmenistan,75
+2023,220000,Uganda,49
+2023,220000,Ukraine,9288
+2023,220000,Ungarn,1291
+2023,220000,Uruguay,7
+2023,220000,USA,729
+2023,220000,Usbekistan,117
+2023,220000,Vanuatu,0
+2023,220000,Venezuela,131
+2023,220000,Vereinigte Arabische Emirate,21
+2023,220000,Vietnam,647
+2023,220000,Belarus,305
+2023,220000,Zentralafrikanische Republik,7
+2023,220000,Zypern,7
+2023,220000,Staatenlos,515
+2023,220000,Ohne Angabe,139
+2023,220000,Ungeklärt,3090
+2023,222000,Tatverdächtige insgesamt,153475
+2023,222000,Deutschland,90250
+2023,222000,Ausländer,63225
+2023,222000,Afghanistan,4341
+2023,222000,Ägypten,274
+2023,222000,Albanien,631
+2023,222000,Algerien,1116
+2023,222000,Andorra,1
+2023,222000,Angola,41
+2023,222000,Antigua und Barbuda,0
+2023,222000,Äquatorialguinea,1
+2023,222000,Argentinien,10
+2023,222000,Armenien,154
+2023,222000,Aserbaidschan,188
+2023,222000,Äthiopien,127
+2023,222000,Australien,16
+2023,222000,Bahamas,0
+2023,222000,Bahrain,4
+2023,222000,Bangladesch,35
+2023,222000,Barbados,0
+2023,222000,Belgien,66
+2023,222000,Belize,0
+2023,222000,Benin,18
+2023,222000,Bhutan,0
+2023,222000,Bolivien,2
+2023,222000,Bosnien und Herzegowina,675
+2023,222000,Botsuana,2
+2023,222000,Brasilien,123
+2023,222000,Brunei,0
+2023,222000,Bulgarien,2713
+2023,222000,Burkina Faso,20
+2023,222000,Burundi,9
+2023,222000,Chile,20
+2023,222000,China,107
+2023,222000,Cookinseln,0
+2023,222000,Costa Rica,0
+2023,222000,Cote d'Ivoire,71
+2023,222000,Dänemark,31
+2023,222000,Dominica,10
+2023,222000,Dominikanische Republik,67
+2023,222000,Dschibuti,0
+2023,222000,Ecuador,23
+2023,222000,El Salvador,3
+2023,222000,Eritrea,747
+2023,222000,Estland,20
+2023,222000,Fidschi,3
+2023,222000,Finnland,12
+2023,222000,Frankreich,247
+2023,222000,Gabun,5
+2023,222000,Gambia,341
+2023,222000,Georgien,524
+2023,222000,Ghana,173
+2023,222000,Grenada,1
+2023,222000,Griechenland,772
+2023,222000,Großbritannien/Nordirland,139
+2023,222000,Guatemala,1
+2023,222000,Guinea,470
+2023,222000,Guinea-Bissau,62
+2023,222000,Guyana,1
+2023,222000,Haiti,4
+2023,222000,Honduras,8
+2023,222000,Indien,313
+2023,222000,Indonesien,9
+2023,222000,Irak,2851
+2023,222000,Iran,1004
+2023,222000,Irland,43
+2023,222000,Island,2
+2023,222000,Israel,37
+2023,222000,Italien,1342
+2023,222000,Jamaika,22
+2023,222000,Japan,2
+2023,222000,Jemen,72
+2023,222000,Jordanien,80
+2023,222000,Kambodscha,1
+2023,222000,Kamerun,121
+2023,222000,Kanada,17
+2023,222000,Kap Verde,2
+2023,222000,Kasachstan,154
+2023,222000,Katar,1
+2023,222000,Kenia,75
+2023,222000,Kirgisistan,19
+2023,222000,Kiribati,0
+2023,222000,Kolumbien,91
+2023,222000,Komoren,0
+2023,222000,"Kongo, Demokratische Republik",54
+2023,222000,"Kongo, Republik",36
+2023,222000,"Korea, Republik",13
+2023,222000,"Korea, Volksrepublik",2
+2023,222000,Kosovo,1271
+2023,222000,Kroatien,785
+2023,222000,Kuba,36
+2023,222000,Kuwait,10
+2023,222000,Laos,1
+2023,222000,Lesotho,0
+2023,222000,Lettland,228
+2023,222000,Libanon,562
+2023,222000,Liberia,24
+2023,222000,Libyen,366
+2023,222000,Liechtenstein,1
+2023,222000,Litauen,274
+2023,222000,Luxemburg,34
+2023,222000,Madagaskar,4
+2023,222000,Malawi,2
+2023,222000,Malaysia,4
+2023,222000,Malediven,0
+2023,222000,Mali,61
+2023,222000,Malta,1
+2023,222000,Marokko,1296
+2023,222000,Marshallinseln,0
+2023,222000,Mauretanien,4
+2023,222000,Mauritius,1
+2023,222000,Mexiko,24
+2023,222000,Mikronesien,0
+2023,222000,Moldau,366
+2023,222000,Monaco,0
+2023,222000,Mongolei,21
+2023,222000,Montenegro,160
+2023,222000,Mosambik,10
+2023,222000,Myanmar,5
+2023,222000,Namibia,7
+2023,222000,Nepal,10
+2023,222000,Neuseeland,3
+2023,222000,Nicaragua,16
+2023,222000,Niederlande,298
+2023,222000,Niger,23
+2023,222000,Nigeria,658
+2023,222000,Niue,0
+2023,222000,Nordmazedonien,678
+2023,222000,Norwegen,18
+2023,222000,Oman,0
+2023,222000,Österreich,199
+2023,222000,Pakistan,362
+2023,222000,Palau,0
+2023,222000,Panama,0
+2023,222000,Papua-Neuguinea,0
+2023,222000,Paraguay,3
+2023,222000,Peru,23
+2023,222000,Philippinen,27
+2023,222000,Polen,3416
+2023,222000,Portugal,292
+2023,222000,Ruanda,10
+2023,222000,Rumänien,4134
+2023,222000,Russische Föderation,1035
+2023,222000,Salomonen,0
+2023,222000,Sambia,5
+2023,222000,Samoa,1
+2023,222000,Sao Tome und Principe,0
+2023,222000,Saudi-Arabien,11
+2023,222000,Schweden,52
+2023,222000,Schweiz,66
+2023,222000,Senegal,56
+2023,222000,Serbien,1800
+2023,222000,Seychellen,1
+2023,222000,Sierra Leone,67
+2023,222000,Simbabwe,8
+2023,222000,Singapur,1
+2023,222000,Slowakei,326
+2023,222000,Slowenien,69
+2023,222000,Somalia,836
+2023,222000,Spanien,435
+2023,222000,Sri Lanka,73
+2023,222000,St. Kitts und Nevis,0
+2023,222000,St. Lucia,0
+2023,222000,St. Vincent,0
+2023,222000,Südafrika,12
+2023,222000,Südsudan,17
+2023,222000,Sudan,164
+2023,222000,Suriname,1
+2023,222000,Swasiland,0
+2023,222000,Syrien,9378
+2023,222000,Tadschikistan,42
+2023,222000,Taiwan,4
+2023,222000,Tansania,10
+2023,222000,Thailand,74
+2023,222000,Timor-Leste,0
+2023,222000,Togo,69
+2023,222000,Tonga,0
+2023,222000,Trinidad und Tobago,1
+2023,222000,Tschad,19
+2023,222000,Tschechische Republik,237
+2023,222000,Tunesien,1028
+2023,222000,Türkei,5671
+2023,222000,Turkmenistan,20
+2023,222000,Uganda,15
+2023,222000,Ukraine,2609
+2023,222000,Ungarn,325
+2023,222000,Uruguay,1
+2023,222000,USA,165
+2023,222000,Usbekistan,23
+2023,222000,Vanuatu,0
+2023,222000,Venezuela,52
+2023,222000,Vereinigte Arabische Emirate,5
+2023,222000,Vietnam,212
+2023,222000,Belarus,87
+2023,222000,Zentralafrikanische Republik,2
+2023,222000,Zypern,1
+2023,222000,Staatenlos,223
+2023,222000,Ohne Angabe,62
+2023,222000,Ungeklärt,1334
+2023,674000,Tatverdächtige insgesamt,118144
+2023,674000,Deutschland,88123
+2023,674000,Ausländer,30021
+2023,674000,Afghanistan,1441
+2023,674000,Ägypten,109
+2023,674000,Albanien,258
+2023,674000,Algerien,449
+2023,674000,Andorra,0
+2023,674000,Angola,26
+2023,674000,Antigua und Barbuda,0
+2023,674000,Äquatorialguinea,0
+2023,674000,Argentinien,17
+2023,674000,Armenien,50
+2023,674000,Aserbaidschan,85
+2023,674000,Äthiopien,43
+2023,674000,Australien,23
+2023,674000,Bahamas,1
+2023,674000,Bahrain,1
+2023,674000,Bangladesch,19
+2023,674000,Barbados,0
+2023,674000,Belgien,55
+2023,674000,Belize,0
+2023,674000,Benin,9
+2023,674000,Bhutan,0
+2023,674000,Bolivien,0
+2023,674000,Bosnien und Herzegowina,333
+2023,674000,Botsuana,0
+2023,674000,Brasilien,53
+2023,674000,Brunei,0
+2023,674000,Bulgarien,1175
+2023,674000,Burkina Faso,7
+2023,674000,Burundi,7
+2023,674000,Chile,13
+2023,674000,China,55
+2023,674000,Cookinseln,0
+2023,674000,Costa Rica,6
+2023,674000,Cote d'Ivoire,51
+2023,674000,Dänemark,33
+2023,674000,Dominica,3
+2023,674000,Dominikanische Republik,26
+2023,674000,Dschibuti,2
+2023,674000,Ecuador,11
+2023,674000,El Salvador,3
+2023,674000,Eritrea,255
+2023,674000,Estland,29
+2023,674000,Fidschi,1
+2023,674000,Finnland,7
+2023,674000,Frankreich,197
+2023,674000,Gabun,6
+2023,674000,Gambia,216
+2023,674000,Georgien,233
+2023,674000,Ghana,82
+2023,674000,Grenada,0
+2023,674000,Griechenland,389
+2023,674000,Großbritannien/Nordirland,139
+2023,674000,Guatemala,0
+2023,674000,Guinea,225
+2023,674000,Guinea-Bissau,39
+2023,674000,Guyana,0
+2023,674000,Haiti,5
+2023,674000,Honduras,3
+2023,674000,Indien,109
+2023,674000,Indonesien,3
+2023,674000,Irak,925
+2023,674000,Iran,476
+2023,674000,Irland,31
+2023,674000,Island,3
+2023,674000,Israel,26
+2023,674000,Italien,884
+2023,674000,Jamaika,8
+2023,674000,Japan,4
+2023,674000,Jemen,22
+2023,674000,Jordanien,40
+2023,674000,Kambodscha,0
+2023,674000,Kamerun,87
+2023,674000,Kanada,26
+2023,674000,Kap Verde,2
+2023,674000,Kasachstan,98
+2023,674000,Katar,1
+2023,674000,Kenia,42
+2023,674000,Kirgisistan,13
+2023,674000,Kiribati,0
+2023,674000,Kolumbien,34
+2023,674000,Komoren,0
+2023,674000,"Kongo, Demokratische Republik",22
+2023,674000,"Kongo, Republik",16
+2023,674000,"Korea, Republik",12
+2023,674000,"Korea, Volksrepublik",1
+2023,674000,Kosovo,465
+2023,674000,Kroatien,462
+2023,674000,Kuba,24
+2023,674000,Kuwait,2
+2023,674000,Laos,1
+2023,674000,Lesotho,0
+2023,674000,Lettland,203
+2023,674000,Libanon,193
+2023,674000,Liberia,5
+2023,674000,Libyen,155
+2023,674000,Liechtenstein,1
+2023,674000,Litauen,228
+2023,674000,Luxemburg,49
+2023,674000,Madagaskar,3
+2023,674000,Malawi,1
+2023,674000,Malaysia,1
+2023,674000,Malediven,0
+2023,674000,Mali,29
+2023,674000,Malta,1
+2023,674000,Marokko,660
+2023,674000,Marshallinseln,0
+2023,674000,Mauretanien,6
+2023,674000,Mauritius,0
+2023,674000,Mexiko,14
+2023,674000,Mikronesien,0
+2023,674000,Moldau,204
+2023,674000,Monaco,0
+2023,674000,Mongolei,8
+2023,674000,Montenegro,96
+2023,674000,Mosambik,4
+2023,674000,Myanmar,1
+2023,674000,Namibia,4
+2023,674000,Nepal,4
+2023,674000,Neuseeland,2
+2023,674000,Nicaragua,1
+2023,674000,Niederlande,259
+2023,674000,Niger,16
+2023,674000,Nigeria,302
+2023,674000,Niue,0
+2023,674000,Nordmazedonien,241
+2023,674000,Norwegen,15
+2023,674000,Oman,1
+2023,674000,Österreich,191
+2023,674000,Pakistan,139
+2023,674000,Palau,0
+2023,674000,Panama,0
+2023,674000,Papua-Neuguinea,0
+2023,674000,Paraguay,2
+2023,674000,Peru,14
+2023,674000,Philippinen,7
+2023,674000,Polen,3008
+2023,674000,Portugal,175
+2023,674000,Ruanda,7
+2023,674000,Rumänien,2052
+2023,674000,Russische Föderation,540
+2023,674000,Salomonen,0
+2023,674000,Sambia,2
+2023,674000,Samoa,0
+2023,674000,Sao Tome und Principe,0
+2023,674000,Saudi-Arabien,6
+2023,674000,Schweden,34
+2023,674000,Schweiz,110
+2023,674000,Senegal,29
+2023,674000,Serbien,808
+2023,674000,Seychellen,0
+2023,674000,Sierra Leone,34
+2023,674000,Simbabwe,6
+2023,674000,Singapur,1
+2023,674000,Slowakei,235
+2023,674000,Slowenien,38
+2023,674000,Somalia,404
+2023,674000,Spanien,275
+2023,674000,Sri Lanka,33
+2023,674000,St. Kitts und Nevis,0
+2023,674000,St. Lucia,0
+2023,674000,St. Vincent,0
+2023,674000,Südafrika,4
+2023,674000,Südsudan,10
+2023,674000,Sudan,97
+2023,674000,Suriname,3
+2023,674000,Swasiland,0
+2023,674000,Syrien,2928
+2023,674000,Tadschikistan,25
+2023,674000,Taiwan,3
+2023,674000,Tansania,2
+2023,674000,Thailand,32
+2023,674000,Timor-Leste,0
+2023,674000,Togo,31
+2023,674000,Tonga,0
+2023,674000,Trinidad und Tobago,0
+2023,674000,Tschad,12
+2023,674000,Tschechische Republik,252
+2023,674000,Tunesien,404
+2023,674000,Türkei,2433
+2023,674000,Turkmenistan,6
+2023,674000,Uganda,8
+2023,674000,Ukraine,1648
+2023,674000,Ungarn,249
+2023,674000,Uruguay,0
+2023,674000,USA,170
+2023,674000,Usbekistan,19
+2023,674000,Vanuatu,0
+2023,674000,Venezuela,22
+2023,674000,Vereinigte Arabische Emirate,3
+2023,674000,Vietnam,79
+2023,674000,Belarus,72
+2023,674000,Zentralafrikanische Republik,0
+2023,674000,Zypern,2
+2023,674000,Staatenlos,77
+2023,674000,Ohne Angabe,34
+2023,674000,Ungeklärt,510
+2023,890000,Tatverdächtige insgesamt,2017552
+2023,890000,Deutschland,1322571
+2023,890000,Ausländer,694981
+2023,890000,Afghanistan,32021
+2023,890000,Ägypten,2759
+2023,890000,Albanien,8151
+2023,890000,Algerien,9230
+2023,890000,Andorra,2
+2023,890000,Angola,475
+2023,890000,Antigua und Barbuda,3
+2023,890000,Äquatorialguinea,37
+2023,890000,Argentinien,300
+2023,890000,Armenien,2146
+2023,890000,Aserbaidschan,2104
+2023,890000,Äthiopien,882
+2023,890000,Australien,341
+2023,890000,Bahamas,6
+2023,890000,Bahrain,17
+2023,890000,Bangladesch,504
+2023,890000,Barbados,6
+2023,890000,Belgien,1942
+2023,890000,Belize,2
+2023,890000,Benin,399
+2023,890000,Bhutan,2
+2023,890000,Bolivien,65
+2023,890000,Bosnien und Herzegowina,8814
+2023,890000,Botsuana,13
+2023,890000,Brasilien,1487
+2023,890000,Brunei,0
+2023,890000,Bulgarien,27771
+2023,890000,Burkina Faso,198
+2023,890000,Burundi,206
+2023,890000,Chile,364
+2023,890000,China,1964
+2023,890000,Cookinseln,1
+2023,890000,Costa Rica,47
+2023,890000,Cote d'Ivoire,847
+2023,890000,Dänemark,803
+2023,890000,Dominica,84
+2023,890000,Dominikanische Republik,443
+2023,890000,Dschibuti,13
+2023,890000,Ecuador,275
+2023,890000,El Salvador,41
+2023,890000,Eritrea,4767
+2023,890000,Estland,400
+2023,890000,Fidschi,11
+2023,890000,Finnland,207
+2023,890000,Frankreich,6112
+2023,890000,Gabun,49
+2023,890000,Gambia,2957
+2023,890000,Georgien,13917
+2023,890000,Ghana,2672
+2023,890000,Grenada,5
+2023,890000,Griechenland,9499
+2023,890000,Großbritannien/Nordirland,2206
+2023,890000,Guatemala,21
+2023,890000,Guinea,3552
+2023,890000,Guinea-Bissau,447
+2023,890000,Guyana,6
+2023,890000,Haiti,49
+2023,890000,Honduras,59
+2023,890000,Indien,3926
+2023,890000,Indonesien,195
+2023,890000,Irak,19899
+2023,890000,Iran,10042
+2023,890000,Irland,643
+2023,890000,Island,27
+2023,890000,Israel,671
+2023,890000,Italien,20315
+2023,890000,Jamaika,174
+2023,890000,Japan,146
+2023,890000,Jemen,702
+2023,890000,Jordanien,887
+2023,890000,Kambodscha,24
+2023,890000,Kamerun,2265
+2023,890000,Kanada,393
+2023,890000,Kap Verde,27
+2023,890000,Kasachstan,1810
+2023,890000,Katar,28
+2023,890000,Kenia,723
+2023,890000,Kirgisistan,364
+2023,890000,Kiribati,1
+2023,890000,Kolumbien,952
+2023,890000,Komoren,6
+2023,890000,"Kongo, Demokratische Republik",616
+2023,890000,"Kongo, Republik",387
+2023,890000,"Korea, Republik",233
+2023,890000,"Korea, Volksrepublik",64
+2023,890000,Kosovo,12693
+2023,890000,Kroatien,11021
+2023,890000,Kuba,541
+2023,890000,Kuwait,80
+2023,890000,Laos,21
+2023,890000,Lesotho,2
+2023,890000,Lettland,3329
+2023,890000,Libanon,4333
+2023,890000,Liberia,261
+2023,890000,Libyen,2196
+2023,890000,Liechtenstein,9
+2023,890000,Litauen,3893
+2023,890000,Luxemburg,781
+2023,890000,Madagaskar,88
+2023,890000,Malawi,25
+2023,890000,Malaysia,52
+2023,890000,Malediven,2
+2023,890000,Mali,485
+2023,890000,Malta,41
+2023,890000,Marokko,10482
+2023,890000,Marshallinseln,2
+2023,890000,Mauretanien,86
+2023,890000,Mauritius,39
+2023,890000,Mexiko,363
+2023,890000,Mikronesien,1
+2023,890000,Moldau,8075
+2023,890000,Monaco,5
+2023,890000,Mongolei,246
+2023,890000,Montenegro,2049
+2023,890000,Mosambik,104
+2023,890000,Myanmar,66
+2023,890000,Namibia,67
+2023,890000,Nepal,173
+2023,890000,Neuseeland,71
+2023,890000,Nicaragua,71
+2023,890000,Niederlande,7322
+2023,890000,Niger,168
+2023,890000,Nigeria,7569
+2023,890000,Niue,2
+2023,890000,Nordmazedonien,8115
+2023,890000,Norwegen,277
+2023,890000,Oman,12
+2023,890000,Österreich,4204
+2023,890000,Pakistan,3790
+2023,890000,Palau,1
+2023,890000,Panama,18
+2023,890000,Papua-Neuguinea,5
+2023,890000,Paraguay,35
+2023,890000,Peru,388
+2023,890000,Philippinen,443
+2023,890000,Polen,50322
+2023,890000,Portugal,3876
+2023,890000,Ruanda,144
+2023,890000,Rumänien,63026
+2023,890000,Russische Föderation,9976
+2023,890000,Salomonen,2
+2023,890000,Sambia,36
+2023,890000,Samoa,3
+2023,890000,Sao Tome und Principe,5
+2023,890000,Saudi-Arabien,139
+2023,890000,Schweden,964
+2023,890000,Schweiz,2131
+2023,890000,Senegal,666
+2023,890000,Serbien,19779
+2023,890000,Seychellen,9
+2023,890000,Sierra Leone,711
+2023,890000,Simbabwe,173
+2023,890000,Singapur,23
+2023,890000,Slowakei,4682
+2023,890000,Slowenien,1021
+2023,890000,Somalia,4932
+2023,890000,Spanien,6047
+2023,890000,Sri Lanka,791
+2023,890000,St. Kitts und Nevis,8
+2023,890000,St. Lucia,10
+2023,890000,St. Vincent,0
+2023,890000,Südafrika,227
+2023,890000,Südsudan,117
+2023,890000,Sudan,1136
+2023,890000,Suriname,13
+2023,890000,Swasiland,2
+2023,890000,Syrien,58907
+2023,890000,Tadschikistan,725
+2023,890000,Taiwan,81
+2023,890000,Tansania,134
+2023,890000,Thailand,891
+2023,890000,Timor-Leste,3
+2023,890000,Togo,686
+2023,890000,Tonga,6
+2023,890000,Trinidad und Tobago,20
+2023,890000,Tschad,117
+2023,890000,Tschechische Republik,5724
+2023,890000,Tunesien,7449
+2023,890000,Türkei,61583
+2023,890000,Turkmenistan,309
+2023,890000,Uganda,189
+2023,890000,Ukraine,39680
+2023,890000,Ungarn,7485
+2023,890000,Uruguay,44
+2023,890000,USA,3629
+2023,890000,Usbekistan,546
+2023,890000,Vanuatu,0
+2023,890000,Venezuela,460
+2023,890000,Vereinigte Arabische Emirate,76
+2023,890000,Vietnam,2830
+2023,890000,Belarus,2285
+2023,890000,Zentralafrikanische Republik,30
+2023,890000,Zypern,61
+2023,890000,Staatenlos,1650
+2023,890000,Ohne Angabe,993
+2023,890000,Ungeklärt,16094
+2023,892000,Tatverdächtige insgesamt,190605
+2023,892000,Deutschland,111517
+2023,892000,Ausländer,79088
+2023,892000,Afghanistan,5219
+2023,892000,Ägypten,346
+2023,892000,Albanien,842
+2023,892000,Algerien,1729
+2023,892000,Andorra,1
+2023,892000,Angola,54
+2023,892000,Antigua und Barbuda,0
+2023,892000,Äquatorialguinea,2
+2023,892000,Argentinien,16
+2023,892000,Armenien,209
+2023,892000,Aserbaidschan,238
+2023,892000,Äthiopien,150
+2023,892000,Australien,17
+2023,892000,Bahamas,0
+2023,892000,Bahrain,5
+2023,892000,Bangladesch,48
+2023,892000,Barbados,0
+2023,892000,Belgien,75
+2023,892000,Belize,0
+2023,892000,Benin,26
+2023,892000,Bhutan,0
+2023,892000,Bolivien,4
+2023,892000,Bosnien und Herzegowina,866
+2023,892000,Botsuana,2
+2023,892000,Brasilien,152
+2023,892000,Brunei,0
+2023,892000,Bulgarien,3228
+2023,892000,Burkina Faso,22
+2023,892000,Burundi,12
+2023,892000,Chile,26
+2023,892000,China,129
+2023,892000,Cookinseln,0
+2023,892000,Costa Rica,0
+2023,892000,Cote d'Ivoire,97
+2023,892000,Dänemark,36
+2023,892000,Dominica,11
+2023,892000,Dominikanische Republik,72
+2023,892000,Dschibuti,0
+2023,892000,Ecuador,28
+2023,892000,El Salvador,4
+2023,892000,Eritrea,882
+2023,892000,Estland,24
+2023,892000,Fidschi,3
+2023,892000,Finnland,14
+2023,892000,Frankreich,304
+2023,892000,Gabun,7
+2023,892000,Gambia,436
+2023,892000,Georgien,956
+2023,892000,Ghana,232
+2023,892000,Grenada,1
+2023,892000,Griechenland,909
+2023,892000,Großbritannien/Nordirland,165
+2023,892000,Guatemala,2
+2023,892000,Guinea,595
+2023,892000,Guinea-Bissau,69
+2023,892000,Guyana,1
+2023,892000,Haiti,5
+2023,892000,Honduras,9
+2023,892000,Indien,384
+2023,892000,Indonesien,11
+2023,892000,Irak,3569
+2023,892000,Iran,1264
+2023,892000,Irland,49
+2023,892000,Island,2
+2023,892000,Israel,43
+2023,892000,Italien,1663
+2023,892000,Jamaika,28
+2023,892000,Japan,2
+2023,892000,Jemen,92
+2023,892000,Jordanien,104
+2023,892000,Kambodscha,2
+2023,892000,Kamerun,161
+2023,892000,Kanada,24
+2023,892000,Kap Verde,2
+2023,892000,Kasachstan,183
+2023,892000,Katar,1
+2023,892000,Kenia,91
+2023,892000,Kirgisistan,27
+2023,892000,Kiribati,0
+2023,892000,Kolumbien,102
+2023,892000,Komoren,0
+2023,892000,"Kongo, Demokratische Republik",65
+2023,892000,"Kongo, Republik",46
+2023,892000,"Korea, Republik",18
+2023,892000,"Korea, Volksrepublik",4
+2023,892000,Kosovo,1566
+2023,892000,Kroatien,955
+2023,892000,Kuba,52
+2023,892000,Kuwait,11
+2023,892000,Laos,2
+2023,892000,Lesotho,0
+2023,892000,Lettland,297
+2023,892000,Libanon,683
+2023,892000,Liberia,30
+2023,892000,Libyen,462
+2023,892000,Liechtenstein,1
+2023,892000,Litauen,344
+2023,892000,Luxemburg,39
+2023,892000,Madagaskar,7
+2023,892000,Malawi,2
+2023,892000,Malaysia,5
+2023,892000,Malediven,0
+2023,892000,Mali,77
+2023,892000,Malta,1
+2023,892000,Marokko,1874
+2023,892000,Marshallinseln,0
+2023,892000,Mauretanien,5
+2023,892000,Mauritius,2
+2023,892000,Mexiko,28
+2023,892000,Mikronesien,0
+2023,892000,Moldau,526
+2023,892000,Monaco,0
+2023,892000,Mongolei,24
+2023,892000,Montenegro,213
+2023,892000,Mosambik,11
+2023,892000,Myanmar,6
+2023,892000,Namibia,10
+2023,892000,Nepal,13
+2023,892000,Neuseeland,4
+2023,892000,Nicaragua,18
+2023,892000,Niederlande,369
+2023,892000,Niger,26
+2023,892000,Nigeria,802
+2023,892000,Niue,0
+2023,892000,Nordmazedonien,857
+2023,892000,Norwegen,20
+2023,892000,Oman,0
+2023,892000,Österreich,228
+2023,892000,Pakistan,452
+2023,892000,Palau,0
+2023,892000,Panama,1
+2023,892000,Papua-Neuguinea,0
+2023,892000,Paraguay,4
+2023,892000,Peru,32
+2023,892000,Philippinen,33
+2023,892000,Polen,4401
+2023,892000,Portugal,349
+2023,892000,Ruanda,13
+2023,892000,Rumänien,5262
+2023,892000,Russische Föderation,1362
+2023,892000,Salomonen,0
+2023,892000,Sambia,5
+2023,892000,Samoa,1
+2023,892000,Sao Tome und Principe,1
+2023,892000,Saudi-Arabien,12
+2023,892000,Schweden,64
+2023,892000,Schweiz,81
+2023,892000,Senegal,82
+2023,892000,Serbien,2271
+2023,892000,Seychellen,1
+2023,892000,Sierra Leone,85
+2023,892000,Simbabwe,13
+2023,892000,Singapur,1
+2023,892000,Slowakei,415
+2023,892000,Slowenien,81
+2023,892000,Somalia,1002
+2023,892000,Spanien,545
+2023,892000,Sri Lanka,85
+2023,892000,St. Kitts und Nevis,0
+2023,892000,St. Lucia,0
+2023,892000,St. Vincent,0
+2023,892000,Südafrika,14
+2023,892000,Südsudan,17
+2023,892000,Sudan,205
+2023,892000,Suriname,1
+2023,892000,Swasiland,0
+2023,892000,Syrien,11316
+2023,892000,Tadschikistan,68
+2023,892000,Taiwan,4
+2023,892000,Tansania,12
+2023,892000,Thailand,86
+2023,892000,Timor-Leste,0
+2023,892000,Togo,83
+2023,892000,Tonga,0
+2023,892000,Trinidad und Tobago,1
+2023,892000,Tschad,23
+2023,892000,Tschechische Republik,320
+2023,892000,Tunesien,1368
+2023,892000,Türkei,6880
+2023,892000,Turkmenistan,22
+2023,892000,Uganda,20
+2023,892000,Ukraine,3056
+2023,892000,Ungarn,420
+2023,892000,Uruguay,1
+2023,892000,USA,212
+2023,892000,Usbekistan,25
+2023,892000,Vanuatu,0
+2023,892000,Venezuela,59
+2023,892000,Vereinigte Arabische Emirate,6
+2023,892000,Vietnam,245
+2023,892000,Belarus,121
+2023,892000,Zentralafrikanische Republik,4
+2023,892000,Zypern,1
+2023,892000,Staatenlos,299
+2023,892000,Ohne Angabe,85
+2023,892000,Ungeklärt,1673
+2023,892500,Tatverdächtige insgesamt,2789
+2023,892500,Deutschland,1568
+2023,892500,Ausländer,1221
+2023,892500,Afghanistan,64
+2023,892500,Ägypten,5
+2023,892500,Albanien,20
+2023,892500,Algerien,28
+2023,892500,Andorra,0
+2023,892500,Angola,0
+2023,892500,Antigua und Barbuda,0
+2023,892500,Äquatorialguinea,0
+2023,892500,Argentinien,0
+2023,892500,Armenien,4
+2023,892500,Aserbaidschan,10
+2023,892500,Äthiopien,2
+2023,892500,Australien,0
+2023,892500,Bahamas,0
+2023,892500,Bahrain,0
+2023,892500,Bangladesch,0
+2023,892500,Barbados,0
+2023,892500,Belgien,1
+2023,892500,Belize,0
+2023,892500,Benin,0
+2023,892500,Bhutan,0
+2023,892500,Bolivien,0
+2023,892500,Bosnien und Herzegowina,17
+2023,892500,Botsuana,0
+2023,892500,Brasilien,2
+2023,892500,Brunei,0
+2023,892500,Bulgarien,32
+2023,892500,Burkina Faso,0
+2023,892500,Burundi,0
+2023,892500,Chile,0
+2023,892500,China,3
+2023,892500,Cookinseln,0
+2023,892500,Costa Rica,0
+2023,892500,Cote d'Ivoire,2
+2023,892500,Dänemark,0
+2023,892500,Dominica,0
+2023,892500,Dominikanische Republik,0
+2023,892500,Dschibuti,0
+2023,892500,Ecuador,0
+2023,892500,El Salvador,0
+2023,892500,Eritrea,15
+2023,892500,Estland,0
+2023,892500,Fidschi,0
+2023,892500,Finnland,0
+2023,892500,Frankreich,12
+2023,892500,Gabun,0
+2023,892500,Gambia,5
+2023,892500,Georgien,10
+2023,892500,Ghana,5
+2023,892500,Grenada,0
+2023,892500,Griechenland,11
+2023,892500,Großbritannien/Nordirland,5
+2023,892500,Guatemala,0
+2023,892500,Guinea,5
+2023,892500,Guinea-Bissau,1
+2023,892500,Guyana,0
+2023,892500,Haiti,0
+2023,892500,Honduras,0
+2023,892500,Indien,4
+2023,892500,Indonesien,0
+2023,892500,Irak,54
+2023,892500,Iran,22
+2023,892500,Irland,0
+2023,892500,Island,0
+2023,892500,Israel,0
+2023,892500,Italien,26
+2023,892500,Jamaika,0
+2023,892500,Japan,0
+2023,892500,Jemen,2
+2023,892500,Jordanien,4
+2023,892500,Kambodscha,1
+2023,892500,Kamerun,2
+2023,892500,Kanada,1
+2023,892500,Kap Verde,0
+2023,892500,Kasachstan,4
+2023,892500,Katar,0
+2023,892500,Kenia,1
+2023,892500,Kirgisistan,1
+2023,892500,Kiribati,0
+2023,892500,Kolumbien,2
+2023,892500,Komoren,0
+2023,892500,"Kongo, Demokratische Republik",2
+2023,892500,"Kongo, Republik",0
+2023,892500,"Korea, Republik",0
+2023,892500,"Korea, Volksrepublik",0
+2023,892500,Kosovo,21
+2023,892500,Kroatien,11
+2023,892500,Kuba,2
+2023,892500,Kuwait,0
+2023,892500,Laos,0
+2023,892500,Lesotho,0
+2023,892500,Lettland,2
+2023,892500,Libanon,11
+2023,892500,Liberia,1
+2023,892500,Libyen,7
+2023,892500,Liechtenstein,0
+2023,892500,Litauen,1
+2023,892500,Luxemburg,1
+2023,892500,Madagaskar,1
+2023,892500,Malawi,0
+2023,892500,Malaysia,0
+2023,892500,Malediven,0
+2023,892500,Mali,1
+2023,892500,Malta,0
+2023,892500,Marokko,29
+2023,892500,Marshallinseln,0
+2023,892500,Mauretanien,1
+2023,892500,Mauritius,0
+2023,892500,Mexiko,1
+2023,892500,Mikronesien,0
+2023,892500,Moldau,12
+2023,892500,Monaco,0
+2023,892500,Mongolei,0
+2023,892500,Montenegro,3
+2023,892500,Mosambik,0
+2023,892500,Myanmar,0
+2023,892500,Namibia,0
+2023,892500,Nepal,0
+2023,892500,Neuseeland,0
+2023,892500,Nicaragua,0
+2023,892500,Niederlande,7
+2023,892500,Niger,0
+2023,892500,Nigeria,5
+2023,892500,Niue,0
+2023,892500,Nordmazedonien,7
+2023,892500,Norwegen,0
+2023,892500,Oman,0
+2023,892500,Österreich,6
+2023,892500,Pakistan,3
+2023,892500,Palau,0
+2023,892500,Panama,0
+2023,892500,Papua-Neuguinea,0
+2023,892500,Paraguay,0
+2023,892500,Peru,0
+2023,892500,Philippinen,2
+2023,892500,Polen,73
+2023,892500,Portugal,7
+2023,892500,Ruanda,0
+2023,892500,Rumänien,80
+2023,892500,Russische Föderation,18
+2023,892500,Salomonen,0
+2023,892500,Sambia,0
+2023,892500,Samoa,0
+2023,892500,Sao Tome und Principe,0
+2023,892500,Saudi-Arabien,0
+2023,892500,Schweden,0
+2023,892500,Schweiz,1
+2023,892500,Senegal,0
+2023,892500,Serbien,37
+2023,892500,Seychellen,0
+2023,892500,Sierra Leone,0
+2023,892500,Simbabwe,0
+2023,892500,Singapur,0
+2023,892500,Slowakei,7
+2023,892500,Slowenien,0
+2023,892500,Somalia,25
+2023,892500,Spanien,3
+2023,892500,Sri Lanka,3
+2023,892500,St. Kitts und Nevis,0
+2023,892500,St. Lucia,0
+2023,892500,St. Vincent,0
+2023,892500,Südafrika,1
+2023,892500,Südsudan,0
+2023,892500,Sudan,4
+2023,892500,Suriname,0
+2023,892500,Swasiland,0
+2023,892500,Syrien,154
+2023,892500,Tadschikistan,6
+2023,892500,Taiwan,0
+2023,892500,Tansania,0
+2023,892500,Thailand,4
+2023,892500,Timor-Leste,0
+2023,892500,Togo,0
+2023,892500,Tonga,0
+2023,892500,Trinidad und Tobago,0
+2023,892500,Tschad,1
+2023,892500,Tschechische Republik,3
+2023,892500,Tunesien,22
+2023,892500,Türkei,165
+2023,892500,Turkmenistan,0
+2023,892500,Uganda,1
+2023,892500,Ukraine,32
+2023,892500,Ungarn,6
+2023,892500,Uruguay,0
+2023,892500,USA,0
+2023,892500,Usbekistan,0
+2023,892500,Vanuatu,0
+2023,892500,Venezuela,0
+2023,892500,Vereinigte Arabische Emirate,0
+2023,892500,Vietnam,4
+2023,892500,Belarus,2
+2023,892500,Zentralafrikanische Republik,0
+2023,892500,Zypern,0
+2023,892500,Staatenlos,13
+2023,892500,Ohne Angabe,0
+2023,892500,Ungeklärt,29
+2024,------,Tatverdächtige insgesamt,2184834
+2024,------,Deutschland,1271638
+2024,------,Ausländer,913196
+2024,------,Afghanistan,49427
+2024,------,Ägypten,4781
+2024,------,Albanien,13806
+2024,------,Algerien,11143
+2024,------,Andorra,4
+2024,------,Angola,890
+2024,------,Antigua und Barbuda,3
+2024,------,Äquatorialguinea,83
+2024,------,Argentinien,557
+2024,------,Armenien,3581
+2024,------,Aserbaidschan,3898
+2024,------,Äthiopien,2402
+2024,------,Australien,336
+2024,------,Bahamas,11
+2024,------,Bahrain,43
+2024,------,Bangladesch,989
+2024,------,Barbados,9
+2024,------,Belgien,1925
+2024,------,Belize,8
+2024,------,Benin,1032
+2024,------,Bhutan,12
+2024,------,Bolivien,115
+2024,------,Bosnien und Herzegowina,9557
+2024,------,Botsuana,19
+2024,------,Brasilien,1786
+2024,------,Brunei,0
+2024,------,Bulgarien,27940
+2024,------,Burkina Faso,426
+2024,------,Burundi,201
+2024,------,Chile,417
+2024,------,China,6025
+2024,------,Cookinseln,0
+2024,------,Costa Rica,90
+2024,------,Cote d'Ivoire,1390
+2024,------,Dominica,117
+2024,------,Dominikanische Republik,469
+2024,------,Dschibuti,71
+2024,------,Dänemark,745
+2024,------,Ecuador,348
+2024,------,El Salvador,66
+2024,------,Eritrea,5804
+2024,------,Estland,378
+2024,------,Fidschi,9
+2024,------,Finnland,178
+2024,------,Frankreich,5819
+2024,------,Gabun,56
+2024,------,Gambia,3161
+2024,------,Georgien,15751
+2024,------,Ghana,3618
+2024,------,Grenada,11
+2024,------,Griechenland,9037
+2024,------,Großbritannien/Nordirland,2504
+2024,------,Guatemala,53
+2024,------,Guinea,5453
+2024,------,Guinea-Bissau,526
+2024,------,Guyana,4
+2024,------,Haiti,70
+2024,------,Honduras,80
+2024,------,Indien,9552
+2024,------,Indonesien,807
+2024,------,Irak,23185
+2024,------,Iran,14699
+2024,------,Irland,586
+2024,------,Island,45
+2024,------,Israel,680
+2024,------,Italien,19353
+2024,------,Jamaika,257
+2024,------,Japan,195
+2024,------,Jemen,1733
+2024,------,Jordanien,1446
+2024,------,Kambodscha,123
+2024,------,Kamerun,3396
+2024,------,Kanada,501
+2024,------,Kap Verde,46
+2024,------,Kasachstan,2815
+2024,------,Katar,103
+2024,------,Kenia,1459
+2024,------,Kirgisistan,736
+2024,------,Kiribati,1
+2024,------,Kolumbien,2509
+2024,------,Komoren,22
+2024,------,"Kongo, Demokratische Republik",960
+2024,------,"Kongo, Republik",401
+2024,------,"Korea, Republik",312
+2024,------,"Korea, Volksrepublik",59
+2024,------,Kosovo,16187
+2024,------,Kroatien,10753
+2024,------,Kuba,924
+2024,------,Kuwait,330
+2024,------,Laos,53
+2024,------,Lesotho,5
+2024,------,Lettland,3104
+2024,------,Libanon,5386
+2024,------,Liberia,354
+2024,------,Libyen,3209
+2024,------,Liechtenstein,11
+2024,------,Litauen,3758
+2024,------,Luxemburg,710
+2024,------,Madagaskar,108
+2024,------,Malawi,89
+2024,------,Malaysia,129
+2024,------,Malediven,11
+2024,------,Mali,771
+2024,------,Malta,35
+2024,------,Marokko,13100
+2024,------,Marshallinseln,1
+2024,------,Mauretanien,118
+2024,------,Mauritius,81
+2024,------,Mexiko,848
+2024,------,Mikronesien,0
+2024,------,Moldau,9941
+2024,------,Monaco,4
+2024,------,Mongolei,1045
+2024,------,Montenegro,2425
+2024,------,Mosambik,152
+2024,------,Myanmar,256
+2024,------,Namibia,166
+2024,------,Nauru,0
+2024,------,Nepal,357
+2024,------,Neuseeland,77
+2024,------,Nicaragua,90
+2024,------,Niederlande,7503
+2024,------,Niger,278
+2024,------,Nigeria,9266
+2024,------,Niue,1
+2024,------,Nordmazedonien,10171
+2024,------,Norwegen,272
+2024,------,Oman,19
+2024,------,Österreich,4150
+2024,------,Pakistan,6331
+2024,------,Palau,0
+2024,------,Panama,28
+2024,------,Papua-Neuguinea,4
+2024,------,Paraguay,95
+2024,------,Peru,691
+2024,------,Philippinen,876
+2024,------,Polen,47771
+2024,------,Portugal,3755
+2024,------,Ruanda,304
+2024,------,Rumänien,65041
+2024,------,Russische Föderation,14901
+2024,------,Salomonen,5
+2024,------,Sambia,65
+2024,------,Samoa,3
+2024,------,San Marino,1
+2024,------,Sao Tome und Principe,16
+2024,------,Saudi-Arabien,335
+2024,------,Schweden,1085
+2024,------,Schweiz,1976
+2024,------,Senegal,985
+2024,------,Serbien,22072
+2024,------,Seychellen,19
+2024,------,Sierra Leone,1132
+2024,------,Simbabwe,388
+2024,------,Singapur,67
+2024,------,Slowakei,4529
+2024,------,Slowenien,986
+2024,------,Somalia,9333
+2024,------,Spanien,6248
+2024,------,Sri Lanka,1157
+2024,------,St. Kitts und Nevis,9
+2024,------,St. Lucia,5
+2024,------,St. Vincent,2
+2024,------,Sudan,1713
+2024,------,Suriname,15
+2024,------,Swasiland,8
+2024,------,Syrien,114889
+2024,------,Südafrika,628
+2024,------,Südsudan,213
+2024,------,Tadschikistan,1233
+2024,------,Taiwan,171
+2024,------,Tansania,319
+2024,------,Thailand,1809
+2024,------,Timor-Leste,8
+2024,------,Togo,770
+2024,------,Tonga,5
+2024,------,Trinidad und Tobago,22
+2024,------,Tschad,165
+2024,------,Tschechische Republik,5554
+2024,------,Tunesien,9666
+2024,------,Turkmenistan,781
+2024,------,Tuvalu,0
+2024,------,Türkei,93253
+2024,------,USA,3704
+2024,------,Uganda,521
+2024,------,Ukraine,55669
+2024,------,Ungarn,7736
+2024,------,Uruguay,35
+2024,------,Usbekistan,1475
+2024,------,Vanuatu,2
+2024,------,Vatikanstadt,0
+2024,------,Venezuela,1082
+2024,------,Vereinigte Arabische Emirate,197
+2024,------,Vietnam,7112
+2024,------,Belarus,2575
+2024,------,Zentralafrikanische Republik,48
+2024,------,Zypern,67
+2024,------,Staatenlos,2121
+2024,------,Ohne Angabe,939
+2024,------,Ungeklärt,19013
+2024,000000,Tatverdächtige insgesamt,3895
+2024,000000,Deutschland,2405
+2024,000000,Ausländer,1490
+2024,000000,Afghanistan,94
+2024,000000,Ägypten,7
+2024,000000,Albanien,17
+2024,000000,Algerien,20
+2024,000000,Andorra,0
+2024,000000,Angola,2
+2024,000000,Antigua und Barbuda,0
+2024,000000,Äquatorialguinea,0
+2024,000000,Argentinien,0
+2024,000000,Armenien,6
+2024,000000,Aserbaidschan,5
+2024,000000,Äthiopien,3
+2024,000000,Australien,0
+2024,000000,Bahamas,0
+2024,000000,Bahrain,0
+2024,000000,Bangladesch,0
+2024,000000,Barbados,0
+2024,000000,Belgien,1
+2024,000000,Belize,0
+2024,000000,Benin,0
+2024,000000,Bhutan,0
+2024,000000,Bolivien,0
+2024,000000,Bosnien und Herzegowina,7
+2024,000000,Botsuana,0
+2024,000000,Brasilien,3
+2024,000000,Brunei,0
+2024,000000,Bulgarien,42
+2024,000000,Burkina Faso,0
+2024,000000,Burundi,0
+2024,000000,Chile,1
+2024,000000,China,5
+2024,000000,Cookinseln,0
+2024,000000,Costa Rica,0
+2024,000000,Cote d'Ivoire,1
+2024,000000,Dominica,1
+2024,000000,Dominikanische Republik,0
+2024,000000,Dschibuti,0
+2024,000000,Dänemark,1
+2024,000000,Ecuador,0
+2024,000000,El Salvador,0
+2024,000000,Eritrea,13
+2024,000000,Estland,1
+2024,000000,Fidschi,1
+2024,000000,Finnland,1
+2024,000000,Frankreich,4
+2024,000000,Gabun,0
+2024,000000,Gambia,8
+2024,000000,Georgien,19
+2024,000000,Ghana,3
+2024,000000,Grenada,1
+2024,000000,Griechenland,12
+2024,000000,Großbritannien/Nordirland,4
+2024,000000,Guatemala,0
+2024,000000,Guinea,8
+2024,000000,Guinea-Bissau,0
+2024,000000,Guyana,0
+2024,000000,Haiti,0
+2024,000000,Honduras,0
+2024,000000,Indien,7
+2024,000000,Indonesien,1
+2024,000000,Irak,61
+2024,000000,Iran,22
+2024,000000,Irland,0
+2024,000000,Island,0
+2024,000000,Israel,1
+2024,000000,Italien,26
+2024,000000,Jamaika,2
+2024,000000,Japan,0
+2024,000000,Jemen,1
+2024,000000,Jordanien,3
+2024,000000,Kambodscha,0
+2024,000000,Kamerun,2
+2024,000000,Kanada,0
+2024,000000,Kap Verde,0
+2024,000000,Kasachstan,4
+2024,000000,Katar,0
+2024,000000,Kenia,0
+2024,000000,Kirgisistan,1
+2024,000000,Kiribati,0
+2024,000000,Kolumbien,0
+2024,000000,Komoren,0
+2024,000000,"Kongo, Demokratische Republik",0
+2024,000000,"Kongo, Republik",0
+2024,000000,"Korea, Republik",0
+2024,000000,"Korea, Volksrepublik",0
+2024,000000,Kosovo,25
+2024,000000,Kroatien,16
+2024,000000,Kuba,1
+2024,000000,Kuwait,0
+2024,000000,Laos,0
+2024,000000,Lesotho,0
+2024,000000,Lettland,7
+2024,000000,Libanon,12
+2024,000000,Liberia,0
+2024,000000,Libyen,3
+2024,000000,Liechtenstein,0
+2024,000000,Litauen,5
+2024,000000,Luxemburg,1
+2024,000000,Madagaskar,1
+2024,000000,Malawi,0
+2024,000000,Malaysia,0
+2024,000000,Malediven,1
+2024,000000,Mali,0
+2024,000000,Malta,0
+2024,000000,Marokko,29
+2024,000000,Marshallinseln,0
+2024,000000,Mauretanien,0
+2024,000000,Mauritius,0
+2024,000000,Mexiko,0
+2024,000000,Mikronesien,0
+2024,000000,Moldau,17
+2024,000000,Monaco,0
+2024,000000,Mongolei,0
+2024,000000,Montenegro,4
+2024,000000,Mosambik,0
+2024,000000,Myanmar,0
+2024,000000,Namibia,1
+2024,000000,Nauru,0
+2024,000000,Nepal,0
+2024,000000,Neuseeland,0
+2024,000000,Nicaragua,0
+2024,000000,Niederlande,17
+2024,000000,Niger,0
+2024,000000,Nigeria,17
+2024,000000,Niue,0
+2024,000000,Nordmazedonien,18
+2024,000000,Norwegen,0
+2024,000000,Oman,0
+2024,000000,Österreich,11
+2024,000000,Pakistan,8
+2024,000000,Palau,0
+2024,000000,Panama,1
+2024,000000,Papua-Neuguinea,0
+2024,000000,Paraguay,0
+2024,000000,Peru,1
+2024,000000,Philippinen,1
+2024,000000,Polen,73
+2024,000000,Portugal,4
+2024,000000,Ruanda,1
+2024,000000,Rumänien,89
+2024,000000,Russische Föderation,25
+2024,000000,Salomonen,0
+2024,000000,Sambia,0
+2024,000000,Samoa,0
+2024,000000,San Marino,0
+2024,000000,Sao Tome und Principe,0
+2024,000000,Saudi-Arabien,0
+2024,000000,Schweden,4
+2024,000000,Schweiz,3
+2024,000000,Senegal,0
+2024,000000,Serbien,45
+2024,000000,Seychellen,0
+2024,000000,Sierra Leone,1
+2024,000000,Simbabwe,0
+2024,000000,Singapur,0
+2024,000000,Slowakei,4
+2024,000000,Slowenien,2
+2024,000000,Somalia,19
+2024,000000,Spanien,7
+2024,000000,Sri Lanka,1
+2024,000000,St. Kitts und Nevis,0
+2024,000000,St. Lucia,0
+2024,000000,St. Vincent,0
+2024,000000,Sudan,4
+2024,000000,Suriname,0
+2024,000000,Swasiland,0
+2024,000000,Syrien,229
+2024,000000,Südafrika,0
+2024,000000,Südsudan,0
+2024,000000,Tadschikistan,1
+2024,000000,Taiwan,0
+2024,000000,Tansania,0
+2024,000000,Thailand,1
+2024,000000,Timor-Leste,0
+2024,000000,Togo,1
+2024,000000,Tonga,0
+2024,000000,Trinidad und Tobago,0
+2024,000000,Tschad,2
+2024,000000,Tschechische Republik,6
+2024,000000,Tunesien,27
+2024,000000,Turkmenistan,0
+2024,000000,Tuvalu,0
+2024,000000,Türkei,184
+2024,000000,USA,8
+2024,000000,Uganda,1
+2024,000000,Ukraine,57
+2024,000000,Ungarn,14
+2024,000000,Uruguay,0
+2024,000000,Usbekistan,5
+2024,000000,Vanuatu,0
+2024,000000,Vatikanstadt,0
+2024,000000,Venezuela,0
+2024,000000,Vereinigte Arabische Emirate,0
+2024,000000,Vietnam,5
+2024,000000,Belarus,2
+2024,000000,Zentralafrikanische Republik,0
+2024,000000,Zypern,0
+2024,000000,Staatenlos,4
+2024,000000,Ohne Angabe,1
+2024,000000,Ungeklärt,41
+2024,110000,Tatverdächtige insgesamt,31393
+2024,110000,Deutschland,18949
+2024,110000,Ausländer,12444
+2024,110000,Afghanistan,1284
+2024,110000,Ägypten,89
+2024,110000,Albanien,120
+2024,110000,Algerien,144
+2024,110000,Andorra,0
+2024,110000,Angola,9
+2024,110000,Antigua und Barbuda,0
+2024,110000,Äquatorialguinea,0
+2024,110000,Argentinien,3
+2024,110000,Armenien,30
+2024,110000,Aserbaidschan,40
+2024,110000,Äthiopien,31
+2024,110000,Australien,4
+2024,110000,Bahamas,0
+2024,110000,Bahrain,0
+2024,110000,Bangladesch,17
+2024,110000,Barbados,0
+2024,110000,Belgien,21
+2024,110000,Belize,0
+2024,110000,Benin,6
+2024,110000,Bhutan,0
+2024,110000,Bolivien,4
+2024,110000,Bosnien und Herzegowina,115
+2024,110000,Botsuana,1
+2024,110000,Brasilien,23
+2024,110000,Brunei,0
+2024,110000,Bulgarien,411
+2024,110000,Burkina Faso,1
+2024,110000,Burundi,4
+2024,110000,Chile,3
+2024,110000,China,23
+2024,110000,Cookinseln,0
+2024,110000,Costa Rica,2
+2024,110000,Cote d'Ivoire,21
+2024,110000,Dominica,1
+2024,110000,Dominikanische Republik,7
+2024,110000,Dschibuti,1
+2024,110000,Dänemark,8
+2024,110000,Ecuador,9
+2024,110000,El Salvador,2
+2024,110000,Eritrea,171
+2024,110000,Estland,3
+2024,110000,Fidschi,0
+2024,110000,Finnland,5
+2024,110000,Frankreich,37
+2024,110000,Gabun,3
+2024,110000,Gambia,75
+2024,110000,Georgien,56
+2024,110000,Ghana,56
+2024,110000,Grenada,0
+2024,110000,Griechenland,112
+2024,110000,Großbritannien/Nordirland,38
+2024,110000,Guatemala,1
+2024,110000,Guinea,132
+2024,110000,Guinea-Bissau,10
+2024,110000,Guyana,0
+2024,110000,Haiti,0
+2024,110000,Honduras,2
+2024,110000,Indien,119
+2024,110000,Indonesien,3
+2024,110000,Irak,614
+2024,110000,Iran,238
+2024,110000,Irland,12
+2024,110000,Island,1
+2024,110000,Israel,7
+2024,110000,Italien,297
+2024,110000,Jamaika,5
+2024,110000,Japan,1
+2024,110000,Jemen,18
+2024,110000,Jordanien,26
+2024,110000,Kambodscha,0
+2024,110000,Kamerun,35
+2024,110000,Kanada,7
+2024,110000,Kap Verde,0
+2024,110000,Kasachstan,22
+2024,110000,Katar,0
+2024,110000,Kenia,28
+2024,110000,Kirgisistan,5
+2024,110000,Kiribati,0
+2024,110000,Kolumbien,20
+2024,110000,Komoren,0
+2024,110000,"Kongo, Demokratische Republik",16
+2024,110000,"Kongo, Republik",11
+2024,110000,"Korea, Republik",7
+2024,110000,"Korea, Volksrepublik",0
+2024,110000,Kosovo,233
+2024,110000,Kroatien,129
+2024,110000,Kuba,20
+2024,110000,Kuwait,1
+2024,110000,Laos,0
+2024,110000,Lesotho,0
+2024,110000,Lettland,31
+2024,110000,Libanon,90
+2024,110000,Liberia,8
+2024,110000,Libyen,55
+2024,110000,Liechtenstein,0
+2024,110000,Litauen,58
+2024,110000,Luxemburg,5
+2024,110000,Madagaskar,1
+2024,110000,Malawi,0
+2024,110000,Malaysia,0
+2024,110000,Malediven,0
+2024,110000,Mali,12
+2024,110000,Malta,0
+2024,110000,Marokko,189
+2024,110000,Marshallinseln,0
+2024,110000,Mauretanien,1
+2024,110000,Mauritius,0
+2024,110000,Mexiko,7
+2024,110000,Mikronesien,0
+2024,110000,Moldau,48
+2024,110000,Monaco,0
+2024,110000,Mongolei,5
+2024,110000,Montenegro,23
+2024,110000,Mosambik,1
+2024,110000,Myanmar,2
+2024,110000,Namibia,4
+2024,110000,Nauru,0
+2024,110000,Nepal,7
+2024,110000,Neuseeland,0
+2024,110000,Nicaragua,2
+2024,110000,Niederlande,69
+2024,110000,Niger,5
+2024,110000,Nigeria,131
+2024,110000,Niue,0
+2024,110000,Nordmazedonien,136
+2024,110000,Norwegen,2
+2024,110000,Oman,0
+2024,110000,Österreich,73
+2024,110000,Pakistan,179
+2024,110000,Palau,0
+2024,110000,Panama,0
+2024,110000,Papua-Neuguinea,0
+2024,110000,Paraguay,1
+2024,110000,Peru,19
+2024,110000,Philippinen,8
+2024,110000,Polen,471
+2024,110000,Portugal,57
+2024,110000,Ruanda,12
+2024,110000,Rumänien,659
+2024,110000,Russische Föderation,97
+2024,110000,Salomonen,1
+2024,110000,Sambia,0
+2024,110000,Samoa,0
+2024,110000,San Marino,0
+2024,110000,Sao Tome und Principe,2
+2024,110000,Saudi-Arabien,5
+2024,110000,Schweden,10
+2024,110000,Schweiz,16
+2024,110000,Senegal,24
+2024,110000,Serbien,238
+2024,110000,Seychellen,0
+2024,110000,Sierra Leone,18
+2024,110000,Simbabwe,2
+2024,110000,Singapur,0
+2024,110000,Slowakei,48
+2024,110000,Slowenien,14
+2024,110000,Somalia,164
+2024,110000,Spanien,71
+2024,110000,Sri Lanka,21
+2024,110000,St. Kitts und Nevis,0
+2024,110000,St. Lucia,1
+2024,110000,St. Vincent,0
+2024,110000,Sudan,36
+2024,110000,Suriname,0
+2024,110000,Swasiland,0
+2024,110000,Syrien,1873
+2024,110000,Südafrika,2
+2024,110000,Südsudan,4
+2024,110000,Tadschikistan,16
+2024,110000,Taiwan,0
+2024,110000,Tansania,2
+2024,110000,Thailand,14
+2024,110000,Timor-Leste,0
+2024,110000,Togo,18
+2024,110000,Tonga,0
+2024,110000,Trinidad und Tobago,0
+2024,110000,Tschad,9
+2024,110000,Tschechische Republik,28
+2024,110000,Tunesien,202
+2024,110000,Turkmenistan,4
+2024,110000,Tuvalu,0
+2024,110000,Türkei,1215
+2024,110000,USA,69
+2024,110000,Uganda,8
+2024,110000,Ukraine,423
+2024,110000,Ungarn,61
+2024,110000,Uruguay,0
+2024,110000,Usbekistan,9
+2024,110000,Vanuatu,0
+2024,110000,Vatikanstadt,0
+2024,110000,Venezuela,11
+2024,110000,Vereinigte Arabische Emirate,3
+2024,110000,Vietnam,38
+2024,110000,Belarus,11
+2024,110000,Zentralafrikanische Republik,1
+2024,110000,Zypern,1
+2024,110000,Staatenlos,40
+2024,110000,Ohne Angabe,11
+2024,110000,Ungeklärt,222
+2024,210000,Tatverdächtige insgesamt,32676
+2024,210000,Deutschland,16770
+2024,210000,Ausländer,15906
+2024,210000,Afghanistan,781
+2024,210000,Ägypten,79
+2024,210000,Albanien,163
+2024,210000,Algerien,784
+2024,210000,Andorra,0
+2024,210000,Angola,7
+2024,210000,Antigua und Barbuda,0
+2024,210000,Äquatorialguinea,0
+2024,210000,Argentinien,3
+2024,210000,Armenien,47
+2024,210000,Aserbaidschan,39
+2024,210000,Äthiopien,29
+2024,210000,Australien,4
+2024,210000,Bahamas,0
+2024,210000,Bahrain,1
+2024,210000,Bangladesch,2
+2024,210000,Barbados,0
+2024,210000,Belgien,29
+2024,210000,Belize,0
+2024,210000,Benin,3
+2024,210000,Bhutan,0
+2024,210000,Bolivien,0
+2024,210000,Bosnien und Herzegowina,181
+2024,210000,Botsuana,0
+2024,210000,Brasilien,23
+2024,210000,Brunei,0
+2024,210000,Bulgarien,540
+2024,210000,Burkina Faso,3
+2024,210000,Burundi,2
+2024,210000,Chile,3
+2024,210000,China,9
+2024,210000,Cookinseln,0
+2024,210000,Costa Rica,0
+2024,210000,Cote d'Ivoire,19
+2024,210000,Dominica,0
+2024,210000,Dominikanische Republik,6
+2024,210000,Dschibuti,0
+2024,210000,Dänemark,12
+2024,210000,Ecuador,2
+2024,210000,El Salvador,0
+2024,210000,Eritrea,95
+2024,210000,Estland,2
+2024,210000,Fidschi,0
+2024,210000,Finnland,0
+2024,210000,Frankreich,32
+2024,210000,Gabun,1
+2024,210000,Gambia,88
+2024,210000,Georgien,372
+2024,210000,Ghana,32
+2024,210000,Grenada,0
+2024,210000,Griechenland,148
+2024,210000,Großbritannien/Nordirland,14
+2024,210000,Guatemala,0
+2024,210000,Guinea,145
+2024,210000,Guinea-Bissau,16
+2024,210000,Guyana,0
+2024,210000,Haiti,2
+2024,210000,Honduras,0
+2024,210000,Indien,50
+2024,210000,Indonesien,0
+2024,210000,Irak,571
+2024,210000,Iran,205
+2024,210000,Irland,7
+2024,210000,Island,0
+2024,210000,Israel,7
+2024,210000,Italien,240
+2024,210000,Jamaika,14
+2024,210000,Japan,1
+2024,210000,Jemen,19
+2024,210000,Jordanien,19
+2024,210000,Kambodscha,0
+2024,210000,Kamerun,32
+2024,210000,Kanada,4
+2024,210000,Kap Verde,0
+2024,210000,Kasachstan,22
+2024,210000,Katar,0
+2024,210000,Kenia,12
+2024,210000,Kirgisistan,5
+2024,210000,Kiribati,0
+2024,210000,Kolumbien,20
+2024,210000,Komoren,0
+2024,210000,"Kongo, Demokratische Republik",10
+2024,210000,"Kongo, Republik",7
+2024,210000,"Korea, Republik",1
+2024,210000,"Korea, Volksrepublik",0
+2024,210000,Kosovo,235
+2024,210000,Kroatien,153
+2024,210000,Kuba,7
+2024,210000,Kuwait,1
+2024,210000,Laos,0
+2024,210000,Lesotho,0
+2024,210000,Lettland,73
+2024,210000,Libanon,133
+2024,210000,Liberia,7
+2024,210000,Libyen,164
+2024,210000,Liechtenstein,0
+2024,210000,Litauen,81
+2024,210000,Luxemburg,1
+2024,210000,Madagaskar,1
+2024,210000,Malawi,0
+2024,210000,Malaysia,0
+2024,210000,Malediven,1
+2024,210000,Mali,14
+2024,210000,Malta,0
+2024,210000,Marokko,810
+2024,210000,Marshallinseln,0
+2024,210000,Mauretanien,3
+2024,210000,Mauritius,0
+2024,210000,Mexiko,2
+2024,210000,Mikronesien,0
+2024,210000,Moldau,94
+2024,210000,Monaco,0
+2024,210000,Mongolei,3
+2024,210000,Montenegro,55
+2024,210000,Mosambik,3
+2024,210000,Myanmar,1
+2024,210000,Namibia,2
+2024,210000,Nauru,0
+2024,210000,Nepal,3
+2024,210000,Neuseeland,2
+2024,210000,Nicaragua,0
+2024,210000,Niederlande,50
+2024,210000,Niger,3
+2024,210000,Nigeria,93
+2024,210000,Niue,0
+2024,210000,Nordmazedonien,130
+2024,210000,Norwegen,3
+2024,210000,Oman,0
+2024,210000,Österreich,43
+2024,210000,Pakistan,53
+2024,210000,Palau,0
+2024,210000,Panama,0
+2024,210000,Papua-Neuguinea,0
+2024,210000,Paraguay,0
+2024,210000,Peru,1
+2024,210000,Philippinen,3
+2024,210000,Polen,903
+2024,210000,Portugal,46
+2024,210000,Ruanda,4
+2024,210000,Rumänien,1146
+2024,210000,Russische Föderation,394
+2024,210000,Salomonen,0
+2024,210000,Sambia,1
+2024,210000,Samoa,0
+2024,210000,San Marino,0
+2024,210000,Sao Tome und Principe,0
+2024,210000,Saudi-Arabien,2
+2024,210000,Schweden,16
+2024,210000,Schweiz,7
+2024,210000,Senegal,27
+2024,210000,Serbien,432
+2024,210000,Seychellen,1
+2024,210000,Sierra Leone,15
+2024,210000,Simbabwe,2
+2024,210000,Singapur,0
+2024,210000,Slowakei,106
+2024,210000,Slowenien,10
+2024,210000,Somalia,206
+2024,210000,Spanien,128
+2024,210000,Sri Lanka,6
+2024,210000,St. Kitts und Nevis,0
+2024,210000,St. Lucia,0
+2024,210000,St. Vincent,0
+2024,210000,Sudan,52
+2024,210000,Suriname,0
+2024,210000,Swasiland,0
+2024,210000,Syrien,2419
+2024,210000,Südafrika,1
+2024,210000,Südsudan,4
+2024,210000,Tadschikistan,22
+2024,210000,Taiwan,0
+2024,210000,Tansania,1
+2024,210000,Thailand,8
+2024,210000,Timor-Leste,0
+2024,210000,Togo,22
+2024,210000,Tonga,0
+2024,210000,Trinidad und Tobago,0
+2024,210000,Tschad,6
+2024,210000,Tschechische Republik,93
+2024,210000,Tunesien,513
+2024,210000,Turkmenistan,5
+2024,210000,Tuvalu,0
+2024,210000,Türkei,856
+2024,210000,USA,28
+2024,210000,Uganda,2
+2024,210000,Ukraine,588
+2024,210000,Ungarn,102
+2024,210000,Uruguay,0
+2024,210000,Usbekistan,3
+2024,210000,Vanuatu,0
+2024,210000,Vatikanstadt,0
+2024,210000,Venezuela,10
+2024,210000,Vereinigte Arabische Emirate,1
+2024,210000,Vietnam,33
+2024,210000,Belarus,25
+2024,210000,Zentralafrikanische Republik,1
+2024,210000,Zypern,1
+2024,210000,Staatenlos,83
+2024,210000,Ohne Angabe,15
+2024,210000,Ungeklärt,368
+2024,220000,Tatverdächtige insgesamt,500280
+2024,220000,Deutschland,316598
+2024,220000,Ausländer,183682
+2024,220000,Afghanistan,11365
+2024,220000,Ägypten,857
+2024,220000,Albanien,1598
+2024,220000,Algerien,2340
+2024,220000,Andorra,0
+2024,220000,Angola,151
+2024,220000,Antigua und Barbuda,0
+2024,220000,Äquatorialguinea,9
+2024,220000,Argentinien,45
+2024,220000,Armenien,410
+2024,220000,Aserbaidschan,615
+2024,220000,Äthiopien,306
+2024,220000,Australien,60
+2024,220000,Bahamas,2
+2024,220000,Bahrain,4
+2024,220000,Bangladesch,125
+2024,220000,Barbados,5
+2024,220000,Belgien,272
+2024,220000,Belize,2
+2024,220000,Benin,113
+2024,220000,Bhutan,2
+2024,220000,Bolivien,9
+2024,220000,Bosnien und Herzegowina,2088
+2024,220000,Botsuana,6
+2024,220000,Brasilien,436
+2024,220000,Brunei,0
+2024,220000,Bulgarien,6887
+2024,220000,Burkina Faso,67
+2024,220000,Burundi,46
+2024,220000,Chile,55
+2024,220000,China,414
+2024,220000,Cookinseln,0
+2024,220000,Costa Rica,7
+2024,220000,Cote d'Ivoire,273
+2024,220000,Dominica,21
+2024,220000,Dominikanische Republik,133
+2024,220000,Dschibuti,4
+2024,220000,Dänemark,112
+2024,220000,Ecuador,63
+2024,220000,El Salvador,16
+2024,220000,Eritrea,1474
+2024,220000,Estland,65
+2024,220000,Fidschi,3
+2024,220000,Finnland,31
+2024,220000,Frankreich,731
+2024,220000,Gabun,17
+2024,220000,Gambia,806
+2024,220000,Georgien,1070
+2024,220000,Ghana,692
+2024,220000,Grenada,2
+2024,220000,Griechenland,2293
+2024,220000,Großbritannien/Nordirland,603
+2024,220000,Guatemala,6
+2024,220000,Guinea,1360
+2024,220000,Guinea-Bissau,139
+2024,220000,Guyana,2
+2024,220000,Haiti,13
+2024,220000,Honduras,25
+2024,220000,Indien,950
+2024,220000,Indonesien,40
+2024,220000,Irak,6652
+2024,220000,Iran,3196
+2024,220000,Irland,86
+2024,220000,Island,8
+2024,220000,Israel,114
+2024,220000,Italien,4659
+2024,220000,Jamaika,65
+2024,220000,Japan,22
+2024,220000,Jemen,242
+2024,220000,Jordanien,300
+2024,220000,Kambodscha,8
+2024,220000,Kamerun,626
+2024,220000,Kanada,64
+2024,220000,Kap Verde,9
+2024,220000,Kasachstan,523
+2024,220000,Katar,2
+2024,220000,Kenia,275
+2024,220000,Kirgisistan,108
+2024,220000,Kiribati,0
+2024,220000,Kolumbien,367
+2024,220000,Komoren,0
+2024,220000,"Kongo, Demokratische Republik",174
+2024,220000,"Kongo, Republik",93
+2024,220000,"Korea, Republik",55
+2024,220000,"Korea, Volksrepublik",14
+2024,220000,Kosovo,3699
+2024,220000,Kroatien,2575
+2024,220000,Kuba,155
+2024,220000,Kuwait,16
+2024,220000,Laos,3
+2024,220000,Lesotho,0
+2024,220000,Lettland,682
+2024,220000,Libanon,1454
+2024,220000,Liberia,86
+2024,220000,Libyen,698
+2024,220000,Liechtenstein,3
+2024,220000,Litauen,860
+2024,220000,Luxemburg,144
+2024,220000,Madagaskar,20
+2024,220000,Malawi,10
+2024,220000,Malaysia,12
+2024,220000,Malediven,1
+2024,220000,Mali,153
+2024,220000,Malta,5
+2024,220000,Marokko,2948
+2024,220000,Marshallinseln,0
+2024,220000,Mauretanien,25
+2024,220000,Mauritius,10
+2024,220000,Mexiko,80
+2024,220000,Mikronesien,0
+2024,220000,Moldau,891
+2024,220000,Monaco,0
+2024,220000,Mongolei,107
+2024,220000,Montenegro,495
+2024,220000,Mosambik,30
+2024,220000,Myanmar,16
+2024,220000,Namibia,33
+2024,220000,Nauru,0
+2024,220000,Nepal,30
+2024,220000,Neuseeland,11
+2024,220000,Nicaragua,28
+2024,220000,Niederlande,1135
+2024,220000,Niger,51
+2024,220000,Nigeria,2323
+2024,220000,Niue,1
+2024,220000,Nordmazedonien,2051
+2024,220000,Norwegen,48
+2024,220000,Oman,0
+2024,220000,Österreich,754
+2024,220000,Pakistan,1136
+2024,220000,Palau,0
+2024,220000,Panama,6
+2024,220000,Papua-Neuguinea,1
+2024,220000,Paraguay,13
+2024,220000,Peru,101
+2024,220000,Philippinen,91
+2024,220000,Polen,11347
+2024,220000,Portugal,983
+2024,220000,Ruanda,36
+2024,220000,Rumänien,11105
+2024,220000,Russische Föderation,3226
+2024,220000,Salomonen,1
+2024,220000,Sambia,9
+2024,220000,Samoa,1
+2024,220000,San Marino,0
+2024,220000,Sao Tome und Principe,1
+2024,220000,Saudi-Arabien,36
+2024,220000,Schweden,199
+2024,220000,Schweiz,267
+2024,220000,Senegal,222
+2024,220000,Serbien,4728
+2024,220000,Seychellen,2
+2024,220000,Sierra Leone,258
+2024,220000,Simbabwe,42
+2024,220000,Singapur,2
+2024,220000,Slowakei,958
+2024,220000,Slowenien,217
+2024,220000,Somalia,2053
+2024,220000,Spanien,1394
+2024,220000,Sri Lanka,279
+2024,220000,St. Kitts und Nevis,0
+2024,220000,St. Lucia,1
+2024,220000,St. Vincent,2
+2024,220000,Sudan,350
+2024,220000,Suriname,0
+2024,220000,Swasiland,0
+2024,220000,Syrien,23628
+2024,220000,Südafrika,52
+2024,220000,Südsudan,57
+2024,220000,Tadschikistan,155
+2024,220000,Taiwan,12
+2024,220000,Tansania,35
+2024,220000,Thailand,200
+2024,220000,Timor-Leste,4
+2024,220000,Togo,175
+2024,220000,Tonga,1
+2024,220000,Trinidad und Tobago,4
+2024,220000,Tschad,58
+2024,220000,Tschechische Republik,819
+2024,220000,Tunesien,2432
+2024,220000,Turkmenistan,55
+2024,220000,Tuvalu,0
+2024,220000,Türkei,19595
+2024,220000,USA,737
+2024,220000,Uganda,56
+2024,220000,Ukraine,11394
+2024,220000,Ungarn,1403
+2024,220000,Uruguay,6
+2024,220000,Usbekistan,109
+2024,220000,Vanuatu,0
+2024,220000,Vatikanstadt,0
+2024,220000,Venezuela,150
+2024,220000,Vereinigte Arabische Emirate,22
+2024,220000,Vietnam,648
+2024,220000,Belarus,300
+2024,220000,Zentralafrikanische Republik,11
+2024,220000,Zypern,15
+2024,220000,Staatenlos,549
+2024,220000,Ohne Angabe,166
+2024,220000,Ungeklärt,3222
+2024,222000,Tatverdächtige insgesamt,158432
+2024,222000,Deutschland,90835
+2024,222000,Ausländer,67597
+2024,222000,Afghanistan,4822
+2024,222000,Ägypten,360
+2024,222000,Albanien,649
+2024,222000,Algerien,1244
+2024,222000,Andorra,0
+2024,222000,Angola,41
+2024,222000,Antigua und Barbuda,0
+2024,222000,Äquatorialguinea,2
+2024,222000,Argentinien,14
+2024,222000,Armenien,151
+2024,222000,Aserbaidschan,192
+2024,222000,Äthiopien,107
+2024,222000,Australien,11
+2024,222000,Bahamas,1
+2024,222000,Bahrain,0
+2024,222000,Bangladesch,37
+2024,222000,Barbados,1
+2024,222000,Belgien,75
+2024,222000,Belize,0
+2024,222000,Benin,29
+2024,222000,Bhutan,2
+2024,222000,Bolivien,2
+2024,222000,Bosnien und Herzegowina,677
+2024,222000,Botsuana,1
+2024,222000,Brasilien,147
+2024,222000,Brunei,0
+2024,222000,Bulgarien,2765
+2024,222000,Burkina Faso,25
+2024,222000,Burundi,20
+2024,222000,Chile,22
+2024,222000,China,93
+2024,222000,Cookinseln,0
+2024,222000,Costa Rica,1
+2024,222000,Cote d'Ivoire,76
+2024,222000,Dominica,7
+2024,222000,Dominikanische Republik,61
+2024,222000,Dschibuti,2
+2024,222000,Dänemark,33
+2024,222000,Ecuador,23
+2024,222000,El Salvador,4
+2024,222000,Eritrea,675
+2024,222000,Estland,23
+2024,222000,Fidschi,1
+2024,222000,Finnland,10
+2024,222000,Frankreich,225
+2024,222000,Gabun,3
+2024,222000,Gambia,278
+2024,222000,Georgien,483
+2024,222000,Ghana,182
+2024,222000,Grenada,1
+2024,222000,Griechenland,731
+2024,222000,Großbritannien/Nordirland,180
+2024,222000,Guatemala,0
+2024,222000,Guinea,504
+2024,222000,Guinea-Bissau,57
+2024,222000,Guyana,1
+2024,222000,Haiti,4
+2024,222000,Honduras,6
+2024,222000,Indien,336
+2024,222000,Indonesien,10
+2024,222000,Irak,2800
+2024,222000,Iran,988
+2024,222000,Irland,28
+2024,222000,Island,2
+2024,222000,Israel,42
+2024,222000,Italien,1325
+2024,222000,Jamaika,23
+2024,222000,Japan,2
+2024,222000,Jemen,108
+2024,222000,Jordanien,101
+2024,222000,Kambodscha,5
+2024,222000,Kamerun,169
+2024,222000,Kanada,11
+2024,222000,Kap Verde,2
+2024,222000,Kasachstan,136
+2024,222000,Katar,1
+2024,222000,Kenia,78
+2024,222000,Kirgisistan,31
+2024,222000,Kiribati,0
+2024,222000,Kolumbien,113
+2024,222000,Komoren,0
+2024,222000,"Kongo, Demokratische Republik",50
+2024,222000,"Kongo, Republik",23
+2024,222000,"Korea, Republik",11
+2024,222000,"Korea, Volksrepublik",3
+2024,222000,Kosovo,1351
+2024,222000,Kroatien,755
+2024,222000,Kuba,49
+2024,222000,Kuwait,6
+2024,222000,Laos,1
+2024,222000,Lesotho,0
+2024,222000,Lettland,231
+2024,222000,Libanon,584
+2024,222000,Liberia,22
+2024,222000,Libyen,357
+2024,222000,Liechtenstein,1
+2024,222000,Litauen,276
+2024,222000,Luxemburg,37
+2024,222000,Madagaskar,3
+2024,222000,Malawi,2
+2024,222000,Malaysia,3
+2024,222000,Malediven,0
+2024,222000,Mali,51
+2024,222000,Malta,0
+2024,222000,Marokko,1318
+2024,222000,Marshallinseln,0
+2024,222000,Mauretanien,11
+2024,222000,Mauritius,3
+2024,222000,Mexiko,19
+2024,222000,Mikronesien,0
+2024,222000,Moldau,337
+2024,222000,Monaco,0
+2024,222000,Mongolei,30
+2024,222000,Montenegro,189
+2024,222000,Mosambik,10
+2024,222000,Myanmar,1
+2024,222000,Namibia,9
+2024,222000,Nauru,0
+2024,222000,Nepal,10
+2024,222000,Neuseeland,1
+2024,222000,Nicaragua,12
+2024,222000,Niederlande,327
+2024,222000,Niger,17
+2024,222000,Nigeria,637
+2024,222000,Niue,1
+2024,222000,Nordmazedonien,646
+2024,222000,Norwegen,22
+2024,222000,Oman,0
+2024,222000,Österreich,197
+2024,222000,Pakistan,453
+2024,222000,Palau,0
+2024,222000,Panama,2
+2024,222000,Papua-Neuguinea,1
+2024,222000,Paraguay,1
+2024,222000,Peru,24
+2024,222000,Philippinen,25
+2024,222000,Polen,3502
+2024,222000,Portugal,282
+2024,222000,Ruanda,11
+2024,222000,Rumänien,4092
+2024,222000,Russische Föderation,1160
+2024,222000,Salomonen,1
+2024,222000,Sambia,2
+2024,222000,Samoa,0
+2024,222000,San Marino,0
+2024,222000,Sao Tome und Principe,0
+2024,222000,Saudi-Arabien,10
+2024,222000,Schweden,72
+2024,222000,Schweiz,67
+2024,222000,Senegal,62
+2024,222000,Serbien,1603
+2024,222000,Seychellen,0
+2024,222000,Sierra Leone,84
+2024,222000,Simbabwe,8
+2024,222000,Singapur,0
+2024,222000,Slowakei,349
+2024,222000,Slowenien,64
+2024,222000,Somalia,929
+2024,222000,Spanien,502
+2024,222000,Sri Lanka,85
+2024,222000,St. Kitts und Nevis,0
+2024,222000,St. Lucia,0
+2024,222000,St. Vincent,1
+2024,222000,Sudan,162
+2024,222000,Suriname,0
+2024,222000,Swasiland,0
+2024,222000,Syrien,10762
+2024,222000,Südafrika,15
+2024,222000,Südsudan,21
+2024,222000,Tadschikistan,55
+2024,222000,Taiwan,4
+2024,222000,Tansania,6
+2024,222000,Thailand,66
+2024,222000,Timor-Leste,4
+2024,222000,Togo,48
+2024,222000,Tonga,0
+2024,222000,Trinidad und Tobago,1
+2024,222000,Tschad,25
+2024,222000,Tschechische Republik,240
+2024,222000,Tunesien,1197
+2024,222000,Turkmenistan,15
+2024,222000,Tuvalu,0
+2024,222000,Türkei,6317
+2024,222000,USA,169
+2024,222000,Uganda,20
+2024,222000,Ukraine,3569
+2024,222000,Ungarn,441
+2024,222000,Uruguay,0
+2024,222000,Usbekistan,24
+2024,222000,Vanuatu,0
+2024,222000,Vatikanstadt,0
+2024,222000,Venezuela,49
+2024,222000,Vereinigte Arabische Emirate,10
+2024,222000,Vietnam,201
+2024,222000,Belarus,91
+2024,222000,Zentralafrikanische Republik,3
+2024,222000,Zypern,1
+2024,222000,Staatenlos,240
+2024,222000,Ohne Angabe,45
+2024,222000,Ungeklärt,1419
+2024,674000,Tatverdächtige insgesamt,116843
+2024,674000,Deutschland,85942
+2024,674000,Ausländer,30901
+2024,674000,Afghanistan,1456
+2024,674000,Ägypten,114
+2024,674000,Albanien,217
+2024,674000,Algerien,451
+2024,674000,Andorra,1
+2024,674000,Angola,15
+2024,674000,Antigua und Barbuda,0
+2024,674000,Äquatorialguinea,0
+2024,674000,Argentinien,13
+2024,674000,Armenien,53
+2024,674000,Aserbaidschan,89
+2024,674000,Äthiopien,36
+2024,674000,Australien,26
+2024,674000,Bahamas,0
+2024,674000,Bahrain,1
+2024,674000,Bangladesch,19
+2024,674000,Barbados,2
+2024,674000,Belgien,58
+2024,674000,Belize,0
+2024,674000,Benin,9
+2024,674000,Bhutan,0
+2024,674000,Bolivien,2
+2024,674000,Bosnien und Herzegowina,336
+2024,674000,Botsuana,0
+2024,674000,Brasilien,84
+2024,674000,Brunei,0
+2024,674000,Bulgarien,1131
+2024,674000,Burkina Faso,9
+2024,674000,Burundi,14
+2024,674000,Chile,15
+2024,674000,China,49
+2024,674000,Cookinseln,0
+2024,674000,Costa Rica,0
+2024,674000,Cote d'Ivoire,33
+2024,674000,Dominica,1
+2024,674000,Dominikanische Republik,27
+2024,674000,Dschibuti,1
+2024,674000,Dänemark,28
+2024,674000,Ecuador,6
+2024,674000,El Salvador,6
+2024,674000,Eritrea,262
+2024,674000,Estland,19
+2024,674000,Fidschi,0
+2024,674000,Finnland,16
+2024,674000,Frankreich,251
+2024,674000,Gabun,5
+2024,674000,Gambia,158
+2024,674000,Georgien,172
+2024,674000,Ghana,91
+2024,674000,Grenada,0
+2024,674000,Griechenland,384
+2024,674000,Großbritannien/Nordirland,136
+2024,674000,Guatemala,0
+2024,674000,Guinea,244
+2024,674000,Guinea-Bissau,15
+2024,674000,Guyana,0
+2024,674000,Haiti,2
+2024,674000,Honduras,3
+2024,674000,Indien,123
+2024,674000,Indonesien,11
+2024,674000,Irak,955
+2024,674000,Iran,447
+2024,674000,Irland,30
+2024,674000,Island,3
+2024,674000,Israel,28
+2024,674000,Italien,944
+2024,674000,Jamaika,7
+2024,674000,Japan,8
+2024,674000,Jemen,35
+2024,674000,Jordanien,45
+2024,674000,Kambodscha,1
+2024,674000,Kamerun,91
+2024,674000,Kanada,21
+2024,674000,Kap Verde,1
+2024,674000,Kasachstan,82
+2024,674000,Katar,0
+2024,674000,Kenia,39
+2024,674000,Kirgisistan,15
+2024,674000,Kiribati,0
+2024,674000,Kolumbien,38
+2024,674000,Komoren,0
+2024,674000,"Kongo, Demokratische Republik",31
+2024,674000,"Kongo, Republik",12
+2024,674000,"Korea, Republik",22
+2024,674000,"Korea, Volksrepublik",0
+2024,674000,Kosovo,437
+2024,674000,Kroatien,456
+2024,674000,Kuba,18
+2024,674000,Kuwait,2
+2024,674000,Laos,0
+2024,674000,Lesotho,0
+2024,674000,Lettland,192
+2024,674000,Libanon,221
+2024,674000,Liberia,23
+2024,674000,Libyen,166
+2024,674000,Liechtenstein,1
+2024,674000,Litauen,221
+2024,674000,Luxemburg,39
+2024,674000,Madagaskar,4
+2024,674000,Malawi,2
+2024,674000,Malaysia,2
+2024,674000,Malediven,0
+2024,674000,Mali,42
+2024,674000,Malta,2
+2024,674000,Marokko,651
+2024,674000,Marshallinseln,0
+2024,674000,Mauretanien,3
+2024,674000,Mauritius,2
+2024,674000,Mexiko,15
+2024,674000,Mikronesien,0
+2024,674000,Moldau,159
+2024,674000,Monaco,1
+2024,674000,Mongolei,17
+2024,674000,Montenegro,85
+2024,674000,Mosambik,1
+2024,674000,Myanmar,0
+2024,674000,Namibia,4
+2024,674000,Nauru,0
+2024,674000,Nepal,6
+2024,674000,Neuseeland,1
+2024,674000,Nicaragua,1
+2024,674000,Niederlande,297
+2024,674000,Niger,15
+2024,674000,Nigeria,277
+2024,674000,Niue,0
+2024,674000,Nordmazedonien,261
+2024,674000,Norwegen,13
+2024,674000,Oman,0
+2024,674000,Österreich,198
+2024,674000,Pakistan,119
+2024,674000,Palau,0
+2024,674000,Panama,2
+2024,674000,Papua-Neuguinea,0
+2024,674000,Paraguay,0
+2024,674000,Peru,6
+2024,674000,Philippinen,13
+2024,674000,Polen,2971
+2024,674000,Portugal,201
+2024,674000,Ruanda,8
+2024,674000,Rumänien,2054
+2024,674000,Russische Föderation,541
+2024,674000,Salomonen,0
+2024,674000,Sambia,1
+2024,674000,Samoa,0
+2024,674000,San Marino,0
+2024,674000,Sao Tome und Principe,0
+2024,674000,Saudi-Arabien,13
+2024,674000,Schweden,47
+2024,674000,Schweiz,91
+2024,674000,Senegal,33
+2024,674000,Serbien,730
+2024,674000,Seychellen,0
+2024,674000,Sierra Leone,33
+2024,674000,Simbabwe,8
+2024,674000,Singapur,1
+2024,674000,Slowakei,231
+2024,674000,Slowenien,42
+2024,674000,Somalia,383
+2024,674000,Spanien,321
+2024,674000,Sri Lanka,32
+2024,674000,St. Kitts und Nevis,0
+2024,674000,St. Lucia,0
+2024,674000,St. Vincent,0
+2024,674000,Sudan,108
+2024,674000,Suriname,0
+2024,674000,Swasiland,0
+2024,674000,Syrien,3108
+2024,674000,Südafrika,12
+2024,674000,Südsudan,10
+2024,674000,Tadschikistan,24
+2024,674000,Taiwan,2
+2024,674000,Tansania,2
+2024,674000,Thailand,26
+2024,674000,Timor-Leste,0
+2024,674000,Togo,30
+2024,674000,Tonga,0
+2024,674000,Trinidad und Tobago,0
+2024,674000,Tschad,14
+2024,674000,Tschechische Republik,214
+2024,674000,Tunesien,495
+2024,674000,Turkmenistan,8
+2024,674000,Tuvalu,0
+2024,674000,Türkei,2530
+2024,674000,USA,168
+2024,674000,Uganda,4
+2024,674000,Ukraine,2114
+2024,674000,Ungarn,344
+2024,674000,Uruguay,1
+2024,674000,Usbekistan,24
+2024,674000,Vanuatu,0
+2024,674000,Vatikanstadt,0
+2024,674000,Venezuela,32
+2024,674000,Vereinigte Arabische Emirate,4
+2024,674000,Vietnam,80
+2024,674000,Belarus,62
+2024,674000,Zentralafrikanische Republik,2
+2024,674000,Zypern,5
+2024,674000,Staatenlos,91
+2024,674000,Ohne Angabe,25
+2024,674000,Ungeklärt,597
+2024,890000,Tatverdächtige insgesamt,1967731
+2024,890000,Deutschland,1270858
+2024,890000,Ausländer,696873
+2024,890000,Afghanistan,31397
+2024,890000,Ägypten,2759
+2024,890000,Albanien,8034
+2024,890000,Algerien,9100
+2024,890000,Andorra,4
+2024,890000,Angola,489
+2024,890000,Antigua und Barbuda,3
+2024,890000,Äquatorialguinea,41
+2024,890000,Argentinien,286
+2024,890000,Armenien,2048
+2024,890000,Aserbaidschan,2117
+2024,890000,Äthiopien,867
+2024,890000,Australien,300
+2024,890000,Bahamas,10
+2024,890000,Bahrain,15
+2024,890000,Bangladesch,564
+2024,890000,Barbados,8
+2024,890000,Belgien,1851
+2024,890000,Belize,2
+2024,890000,Benin,435
+2024,890000,Bhutan,3
+2024,890000,Bolivien,73
+2024,890000,Bosnien und Herzegowina,8458
+2024,890000,Botsuana,8
+2024,890000,Brasilien,1443
+2024,890000,Brunei,0
+2024,890000,Bulgarien,27819
+2024,890000,Burkina Faso,202
+2024,890000,Burundi,158
+2024,890000,Chile,338
+2024,890000,China,2163
+2024,890000,Cookinseln,0
+2024,890000,Costa Rica,45
+2024,890000,Cote d'Ivoire,873
+2024,890000,Dominica,78
+2024,890000,Dominikanische Republik,377
+2024,890000,Dschibuti,11
+2024,890000,Dänemark,741
+2024,890000,Ecuador,228
+2024,890000,El Salvador,50
+2024,890000,Eritrea,4407
+2024,890000,Estland,373
+2024,890000,Fidschi,8
+2024,890000,Finnland,176
+2024,890000,Frankreich,5705
+2024,890000,Gabun,41
+2024,890000,Gambia,2571
+2024,890000,Georgien,10537
+2024,890000,Ghana,2649
+2024,890000,Grenada,4
+2024,890000,Griechenland,9014
+2024,890000,Großbritannien/Nordirland,2332
+2024,890000,Guatemala,22
+2024,890000,Guinea,3688
+2024,890000,Guinea-Bissau,416
+2024,890000,Guyana,4
+2024,890000,Haiti,50
+2024,890000,Honduras,52
+2024,890000,Indien,4286
+2024,890000,Indonesien,199
+2024,890000,Irak,18928
+2024,890000,Iran,9868
+2024,890000,Irland,585
+2024,890000,Island,45
+2024,890000,Israel,620
+2024,890000,Italien,19285
+2024,890000,Jamaika,167
+2024,890000,Japan,139
+2024,890000,Jemen,742
+2024,890000,Jordanien,934
+2024,890000,Kambodscha,25
+2024,890000,Kamerun,2340
+2024,890000,Kanada,433
+2024,890000,Kap Verde,27
+2024,890000,Kasachstan,1710
+2024,890000,Katar,18
+2024,890000,Kenia,796
+2024,890000,Kirgisistan,460
+2024,890000,Kiribati,1
+2024,890000,Kolumbien,1261
+2024,890000,Komoren,6
+2024,890000,"Kongo, Demokratische Republik",615
+2024,890000,"Kongo, Republik",337
+2024,890000,"Korea, Republik",236
+2024,890000,"Korea, Volksrepublik",56
+2024,890000,Kosovo,13467
+2024,890000,Kroatien,10716
+2024,890000,Kuba,504
+2024,890000,Kuwait,67
+2024,890000,Laos,20
+2024,890000,Lesotho,1
+2024,890000,Lettland,3082
+2024,890000,Libanon,4327
+2024,890000,Liberia,273
+2024,890000,Libyen,2225
+2024,890000,Liechtenstein,11
+2024,890000,Litauen,3731
+2024,890000,Luxemburg,708
+2024,890000,Madagaskar,93
+2024,890000,Malawi,19
+2024,890000,Malaysia,58
+2024,890000,Malediven,3
+2024,890000,Mali,478
+2024,890000,Malta,35
+2024,890000,Marokko,10425
+2024,890000,Marshallinseln,1
+2024,890000,Mauretanien,89
+2024,890000,Mauritius,30
+2024,890000,Mexiko,399
+2024,890000,Mikronesien,0
+2024,890000,Moldau,6420
+2024,890000,Monaco,4
+2024,890000,Mongolei,346
+2024,890000,Montenegro,2116
+2024,890000,Mosambik,99
+2024,890000,Myanmar,65
+2024,890000,Namibia,83
+2024,890000,Nauru,0
+2024,890000,Nepal,168
+2024,890000,Neuseeland,62
+2024,890000,Nicaragua,67
+2024,890000,Niederlande,7404
+2024,890000,Niger,149
+2024,890000,Nigeria,7343
+2024,890000,Niue,1
+2024,890000,Nordmazedonien,7604
+2024,890000,Norwegen,267
+2024,890000,Oman,3
+2024,890000,Österreich,4111
+2024,890000,Pakistan,3862
+2024,890000,Palau,0
+2024,890000,Panama,19
+2024,890000,Papua-Neuguinea,3
+2024,890000,Paraguay,49
+2024,890000,Peru,394
+2024,890000,Philippinen,388
+2024,890000,Polen,47603
+2024,890000,Portugal,3746
+2024,890000,Ruanda,214
+2024,890000,Rumänien,64776
+2024,890000,Russische Föderation,10205
+2024,890000,Salomonen,3
+2024,890000,Sambia,31
+2024,890000,Samoa,1
+2024,890000,San Marino,1
+2024,890000,Sao Tome und Principe,7
+2024,890000,Saudi-Arabien,148
+2024,890000,Schweden,1050
+2024,890000,Schweiz,1962
+2024,890000,Senegal,668
+2024,890000,Serbien,19090
+2024,890000,Seychellen,14
+2024,890000,Sierra Leone,756
+2024,890000,Simbabwe,177
+2024,890000,Singapur,26
+2024,890000,Slowakei,4497
+2024,890000,Slowenien,982
+2024,890000,Somalia,5305
+2024,890000,Spanien,6219
+2024,890000,Sri Lanka,779
+2024,890000,St. Kitts und Nevis,2
+2024,890000,St. Lucia,5
+2024,890000,St. Vincent,2
+2024,890000,Sudan,1129
+2024,890000,Suriname,7
+2024,890000,Swasiland,1
+2024,890000,Syrien,64480
+2024,890000,Südafrika,208
+2024,890000,Südsudan,144
+2024,890000,Tadschikistan,720
+2024,890000,Taiwan,88
+2024,890000,Tansania,149
+2024,890000,Thailand,830
+2024,890000,Timor-Leste,4
+2024,890000,Togo,636
+2024,890000,Tonga,2
+2024,890000,Trinidad und Tobago,19
+2024,890000,Tschad,130
+2024,890000,Tschechische Republik,5474
+2024,890000,Tunesien,7708
+2024,890000,Turkmenistan,300
+2024,890000,Tuvalu,0
+2024,890000,Türkei,63682
+2024,890000,USA,3336
+2024,890000,Uganda,218
+2024,890000,Ukraine,44666
+2024,890000,Ungarn,7684
+2024,890000,Uruguay,25
+2024,890000,Usbekistan,599
+2024,890000,Vanuatu,0
+2024,890000,Vatikanstadt,0
+2024,890000,Venezuela,600
+2024,890000,Vereinigte Arabische Emirate,81
+2024,890000,Vietnam,3047
+2024,890000,Belarus,2136
+2024,890000,Zentralafrikanische Republik,29
+2024,890000,Zypern,67
+2024,890000,Staatenlos,1739
+2024,890000,Ohne Angabe,904
+2024,890000,Ungeklärt,16407
+2024,892000,Tatverdächtige insgesamt,197347
+2024,892000,Deutschland,112335
+2024,892000,Ausländer,85012
+2024,892000,Afghanistan,5894
+2024,892000,Ägypten,445
+2024,892000,Albanien,841
+2024,892000,Algerien,1832
+2024,892000,Andorra,0
+2024,892000,Angola,50
+2024,892000,Antigua und Barbuda,0
+2024,892000,Äquatorialguinea,2
+2024,892000,Argentinien,16
+2024,892000,Armenien,207
+2024,892000,Aserbaidschan,249
+2024,892000,Äthiopien,138
+2024,892000,Australien,17
+2024,892000,Bahamas,1
+2024,892000,Bahrain,1
+2024,892000,Bangladesch,46
+2024,892000,Barbados,1
+2024,892000,Belgien,109
+2024,892000,Belize,0
+2024,892000,Benin,30
+2024,892000,Bhutan,2
+2024,892000,Bolivien,5
+2024,892000,Bosnien und Herzegowina,874
+2024,892000,Botsuana,1
+2024,892000,Brasilien,174
+2024,892000,Brunei,0
+2024,892000,Bulgarien,3365
+2024,892000,Burkina Faso,28
+2024,892000,Burundi,23
+2024,892000,Chile,26
+2024,892000,China,115
+2024,892000,Cookinseln,0
+2024,892000,Costa Rica,1
+2024,892000,Cote d'Ivoire,93
+2024,892000,Dominica,7
+2024,892000,Dominikanische Republik,67
+2024,892000,Dschibuti,2
+2024,892000,Dänemark,47
+2024,892000,Ecuador,30
+2024,892000,El Salvador,5
+2024,892000,Eritrea,789
+2024,892000,Estland,25
+2024,892000,Fidschi,2
+2024,892000,Finnland,12
+2024,892000,Frankreich,268
+2024,892000,Gabun,4
+2024,892000,Gambia,384
+2024,892000,Georgien,848
+2024,892000,Ghana,239
+2024,892000,Grenada,2
+2024,892000,Griechenland,888
+2024,892000,Großbritannien/Nordirland,204
+2024,892000,Guatemala,0
+2024,892000,Guinea,642
+2024,892000,Guinea-Bissau,67
+2024,892000,Guyana,1
+2024,892000,Haiti,6
+2024,892000,Honduras,6
+2024,892000,Indien,414
+2024,892000,Indonesien,12
+2024,892000,Irak,3473
+2024,892000,Iran,1272
+2024,892000,Irland,39
+2024,892000,Island,3
+2024,892000,Israel,50
+2024,892000,Italien,1639
+2024,892000,Jamaika,39
+2024,892000,Japan,3
+2024,892000,Jemen,128
+2024,892000,Jordanien,126
+2024,892000,Kambodscha,5
+2024,892000,Kamerun,209
+2024,892000,Kanada,18
+2024,892000,Kap Verde,2
+2024,892000,Kasachstan,166
+2024,892000,Katar,1
+2024,892000,Kenia,98
+2024,892000,Kirgisistan,39
+2024,892000,Kiribati,0
+2024,892000,Kolumbien,139
+2024,892000,Komoren,0
+2024,892000,"Kongo, Demokratische Republik",62
+2024,892000,"Kongo, Republik",34
+2024,892000,"Korea, Republik",14
+2024,892000,"Korea, Volksrepublik",3
+2024,892000,Kosovo,1643
+2024,892000,Kroatien,938
+2024,892000,Kuba,64
+2024,892000,Kuwait,6
+2024,892000,Laos,1
+2024,892000,Lesotho,0
+2024,892000,Lettland,302
+2024,892000,Libanon,727
+2024,892000,Liberia,31
+2024,892000,Libyen,472
+2024,892000,Liechtenstein,1
+2024,892000,Litauen,362
+2024,892000,Luxemburg,40
+2024,892000,Madagaskar,5
+2024,892000,Malawi,2
+2024,892000,Malaysia,3
+2024,892000,Malediven,2
+2024,892000,Mali,64
+2024,892000,Malta,0
+2024,892000,Marokko,1962
+2024,892000,Marshallinseln,0
+2024,892000,Mauretanien,14
+2024,892000,Mauritius,3
+2024,892000,Mexiko,24
+2024,892000,Mikronesien,0
+2024,892000,Moldau,446
+2024,892000,Monaco,0
+2024,892000,Mongolei,35
+2024,892000,Montenegro,245
+2024,892000,Mosambik,13
+2024,892000,Myanmar,2
+2024,892000,Namibia,12
+2024,892000,Nauru,0
+2024,892000,Nepal,15
+2024,892000,Neuseeland,3
+2024,892000,Nicaragua,13
+2024,892000,Niederlande,410
+2024,892000,Niger,21
+2024,892000,Nigeria,777
+2024,892000,Niue,1
+2024,892000,Nordmazedonien,806
+2024,892000,Norwegen,25
+2024,892000,Oman,0
+2024,892000,Österreich,266
+2024,892000,Pakistan,553
+2024,892000,Palau,0
+2024,892000,Panama,3
+2024,892000,Papua-Neuguinea,1
+2024,892000,Paraguay,1
+2024,892000,Peru,33
+2024,892000,Philippinen,31
+2024,892000,Polen,4426
+2024,892000,Portugal,341
+2024,892000,Ruanda,18
+2024,892000,Rumänien,5393
+2024,892000,Russische Föderation,1493
+2024,892000,Salomonen,1
+2024,892000,Sambia,3
+2024,892000,Samoa,0
+2024,892000,San Marino,0
+2024,892000,Sao Tome und Principe,1
+2024,892000,Saudi-Arabien,12
+2024,892000,Schweden,103
+2024,892000,Schweiz,87
+2024,892000,Senegal,89
+2024,892000,Serbien,2079
+2024,892000,Seychellen,0
+2024,892000,Sierra Leone,105
+2024,892000,Simbabwe,11
+2024,892000,Singapur,0
+2024,892000,Slowakei,446
+2024,892000,Slowenien,79
+2024,892000,Somalia,1107
+2024,892000,Spanien,624
+2024,892000,Sri Lanka,93
+2024,892000,St. Kitts und Nevis,0
+2024,892000,St. Lucia,0
+2024,892000,St. Vincent,1
+2024,892000,Sudan,210
+2024,892000,Suriname,0
+2024,892000,Swasiland,0
+2024,892000,Syrien,13215
+2024,892000,Südafrika,16
+2024,892000,Südsudan,25
+2024,892000,Tadschikistan,84
+2024,892000,Taiwan,4
+2024,892000,Tansania,6
+2024,892000,Thailand,77
+2024,892000,Timor-Leste,4
+2024,892000,Togo,73
+2024,892000,Tonga,0
+2024,892000,Trinidad und Tobago,1
+2024,892000,Tschad,31
+2024,892000,Tschechische Republik,327
+2024,892000,Tunesien,1585
+2024,892000,Turkmenistan,21
+2024,892000,Tuvalu,0
+2024,892000,Türkei,7649
+2024,892000,USA,232
+2024,892000,Uganda,24
+2024,892000,Ukraine,4229
+2024,892000,Ungarn,550
+2024,892000,Uruguay,0
+2024,892000,Usbekistan,36
+2024,892000,Vanuatu,0
+2024,892000,Vatikanstadt,0
+2024,892000,Venezuela,61
+2024,892000,Vereinigte Arabische Emirate,11
+2024,892000,Vietnam,251
+2024,892000,Belarus,117
+2024,892000,Zentralafrikanische Republik,4
+2024,892000,Zypern,2
+2024,892000,Staatenlos,325
+2024,892000,Ohne Angabe,64
+2024,892000,Ungeklärt,1769
+2024,892500,Tatverdächtige insgesamt,2881
+2024,892500,Deutschland,1596
+2024,892500,Ausländer,1285
+2024,892500,Afghanistan,85
+2024,892500,Ägypten,4
+2024,892500,Albanien,15
+2024,892500,Algerien,20
+2024,892500,Andorra,0
+2024,892500,Angola,1
+2024,892500,Antigua und Barbuda,0
+2024,892500,Äquatorialguinea,0
+2024,892500,Argentinien,0
+2024,892500,Armenien,5
+2024,892500,Aserbaidschan,5
+2024,892500,Äthiopien,2
+2024,892500,Australien,0
+2024,892500,Bahamas,0
+2024,892500,Bahrain,0
+2024,892500,Bangladesch,0
+2024,892500,Barbados,0
+2024,892500,Belgien,1
+2024,892500,Belize,0
+2024,892500,Benin,0
+2024,892500,Bhutan,0
+2024,892500,Bolivien,0
+2024,892500,Bosnien und Herzegowina,5
+2024,892500,Botsuana,0
+2024,892500,Brasilien,3
+2024,892500,Brunei,0
+2024,892500,Bulgarien,36
+2024,892500,Burkina Faso,0
+2024,892500,Burundi,0
+2024,892500,Chile,0
+2024,892500,China,4
+2024,892500,Cookinseln,0
+2024,892500,Costa Rica,0
+2024,892500,Cote d'Ivoire,1
+2024,892500,Dominica,1
+2024,892500,Dominikanische Republik,0
+2024,892500,Dschibuti,0
+2024,892500,Dänemark,1
+2024,892500,Ecuador,0
+2024,892500,El Salvador,0
+2024,892500,Eritrea,13
+2024,892500,Estland,0
+2024,892500,Fidschi,1
+2024,892500,Finnland,1
+2024,892500,Frankreich,2
+2024,892500,Gabun,0
+2024,892500,Gambia,8
+2024,892500,Georgien,14
+2024,892500,Ghana,3
+2024,892500,Grenada,1
+2024,892500,Griechenland,9
+2024,892500,Großbritannien/Nordirland,4
+2024,892500,Guatemala,0
+2024,892500,Guinea,8
+2024,892500,Guinea-Bissau,0
+2024,892500,Guyana,0
+2024,892500,Haiti,0
+2024,892500,Honduras,0
+2024,892500,Indien,5
+2024,892500,Indonesien,0
+2024,892500,Irak,58
+2024,892500,Iran,19
+2024,892500,Irland,0
+2024,892500,Island,0
+2024,892500,Israel,0
+2024,892500,Italien,18
+2024,892500,Jamaika,2
+2024,892500,Japan,0
+2024,892500,Jemen,0
+2024,892500,Jordanien,2
+2024,892500,Kambodscha,0
+2024,892500,Kamerun,2
+2024,892500,Kanada,0
+2024,892500,Kap Verde,0
+2024,892500,Kasachstan,4
+2024,892500,Katar,0
+2024,892500,Kenia,0
+2024,892500,Kirgisistan,1
+2024,892500,Kiribati,0
+2024,892500,Kolumbien,0
+2024,892500,Komoren,0
+2024,892500,"Kongo, Demokratische Republik",0
+2024,892500,"Kongo, Republik",0
+2024,892500,"Korea, Republik",0
+2024,892500,"Korea, Volksrepublik",0
+2024,892500,Kosovo,22
+2024,892500,Kroatien,12
+2024,892500,Kuba,1
+2024,892500,Kuwait,0
+2024,892500,Laos,0
+2024,892500,Lesotho,0
+2024,892500,Lettland,6
+2024,892500,Libanon,11
+2024,892500,Liberia,0
+2024,892500,Libyen,2
+2024,892500,Liechtenstein,0
+2024,892500,Litauen,4
+2024,892500,Luxemburg,0
+2024,892500,Madagaskar,0
+2024,892500,Malawi,0
+2024,892500,Malaysia,0
+2024,892500,Malediven,1
+2024,892500,Mali,0
+2024,892500,Malta,0
+2024,892500,Marokko,28
+2024,892500,Marshallinseln,0
+2024,892500,Mauretanien,0
+2024,892500,Mauritius,0
+2024,892500,Mexiko,0
+2024,892500,Mikronesien,0
+2024,892500,Moldau,14
+2024,892500,Monaco,0
+2024,892500,Mongolei,0
+2024,892500,Montenegro,4
+2024,892500,Mosambik,0
+2024,892500,Myanmar,0
+2024,892500,Namibia,1
+2024,892500,Nauru,0
+2024,892500,Nepal,0
+2024,892500,Neuseeland,0
+2024,892500,Nicaragua,0
+2024,892500,Niederlande,14
+2024,892500,Niger,0
+2024,892500,Nigeria,13
+2024,892500,Niue,0
+2024,892500,Nordmazedonien,15
+2024,892500,Norwegen,0
+2024,892500,Oman,0
+2024,892500,Österreich,8
+2024,892500,Pakistan,6
+2024,892500,Palau,0
+2024,892500,Panama,1
+2024,892500,Papua-Neuguinea,0
+2024,892500,Paraguay,0
+2024,892500,Peru,0
+2024,892500,Philippinen,0
+2024,892500,Polen,63
+2024,892500,Portugal,4
+2024,892500,Ruanda,1
+2024,892500,Rumänien,75
+2024,892500,Russische Föderation,23
+2024,892500,Salomonen,0
+2024,892500,Sambia,0
+2024,892500,Samoa,0
+2024,892500,San Marino,0
+2024,892500,Sao Tome und Principe,0
+2024,892500,Saudi-Arabien,0
+2024,892500,Schweden,4
+2024,892500,Schweiz,3
+2024,892500,Senegal,0
+2024,892500,Serbien,30
+2024,892500,Seychellen,0
+2024,892500,Sierra Leone,1
+2024,892500,Simbabwe,0
+2024,892500,Singapur,0
+2024,892500,Slowakei,3
+2024,892500,Slowenien,2
+2024,892500,Somalia,19
+2024,892500,Spanien,5
+2024,892500,Sri Lanka,1
+2024,892500,St. Kitts und Nevis,0
+2024,892500,St. Lucia,0
+2024,892500,St. Vincent,0
+2024,892500,Sudan,3
+2024,892500,Suriname,0
+2024,892500,Swasiland,0
+2024,892500,Syrien,209
+2024,892500,Südafrika,0
+2024,892500,Südsudan,0
+2024,892500,Tadschikistan,1
+2024,892500,Taiwan,0
+2024,892500,Tansania,0
+2024,892500,Thailand,0
+2024,892500,Timor-Leste,0
+2024,892500,Togo,1
+2024,892500,Tonga,0
+2024,892500,Trinidad und Tobago,0
+2024,892500,Tschad,2
+2024,892500,Tschechische Republik,4
+2024,892500,Tunesien,27
+2024,892500,Turkmenistan,0
+2024,892500,Tuvalu,0
+2024,892500,Türkei,164
+2024,892500,USA,6
+2024,892500,Uganda,1
+2024,892500,Ukraine,51
+2024,892500,Ungarn,10
+2024,892500,Uruguay,0
+2024,892500,Usbekistan,5
+2024,892500,Vanuatu,0
+2024,892500,Vatikanstadt,0
+2024,892500,Venezuela,0
+2024,892500,Vereinigte Arabische Emirate,0
+2024,892500,Vietnam,4
+2024,892500,Belarus,0
+2024,892500,Zentralafrikanische Republik,0
+2024,892500,Zypern,0
+2024,892500,Staatenlos,4
+2024,892500,Ohne Angabe,1
+2024,892500,Ungeklärt,31
+2025,------,Tatverdächtige insgesamt,2054855
+2025,------,Ausländer,823609
+2025,------,Deutschland,1231246
+2025,------,Albanien,12527
+2025,------,Bosnien und Herzegowina,9481
+2025,------,Andorra,6
+2025,------,Belgien,1946
+2025,------,Bulgarien,27438
+2025,------,Dänemark,689
+2025,------,Estland,413
+2025,------,Finnland,178
+2025,------,Frankreich,5527
+2025,------,Kroatien,10256
+2025,------,Slowenien,1008
+2025,------,Griechenland,8653
+2025,------,Irland,639
+2025,------,Island,38
+2025,------,Italien,18868
+2025,------,Lettland,3248
+2025,------,Montenegro,2213
+2025,------,Liechtenstein,10
+2025,------,Litauen,3659
+2025,------,Luxemburg,688
+2025,------,Nordmazedonien,8953
+2025,------,Malta,33
+2025,------,Moldau,8964
+2025,------,Monaco,3
+2025,------,Niederlande,7078
+2025,------,Norwegen,254
+2025,------,Kosovo,16345
+2025,------,Österreich,3958
+2025,------,Polen,45513
+2025,------,Portugal,3848
+2025,------,Rumänien,65556
+2025,------,Slowakei,4594
+2025,------,San Marino,1
+2025,------,Schweden,1180
+2025,------,Schweiz,1765
+2025,------,Russische Föderation,13341
+2025,------,Spanien,6163
+2025,------,Türkei,79205
+2025,------,Tschechische Republik,5630
+2025,------,Ungarn,8116
+2025,------,Ukraine,56909
+2025,------,Großbritannien/Nordirland,2320
+2025,------,Belarus,2381
+2025,------,Serbien,21264
+2025,------,Zypern,63
+2025,------,Algerien,10764
+2025,------,Angola,937
+2025,------,Eritrea,5167
+2025,------,Äthiopien,1830
+2025,------,Lesotho,2
+2025,------,Botsuana,38
+2025,------,Benin,701
+2025,------,Dschibuti,41
+2025,------,Cote d'Ivoire,1113
+2025,------,Nigeria,7901
+2025,------,Simbabwe,399
+2025,------,Gabun,66
+2025,------,Gambia,2871
+2025,------,Ghana,3917
+2025,------,Mauretanien,152
+2025,------,Kap Verde,66
+2025,------,Kenia,1428
+2025,------,Komoren,15
+2025,------,"Kongo, Republik",394
+2025,------,"Kongo, Demokratische Republik",949
+2025,------,Liberia,337
+2025,------,Libyen,2924
+2025,------,Madagaskar,119
+2025,------,Mali,658
+2025,------,Marokko,11627
+2025,------,Mauritius,79
+2025,------,Mosambik,190
+2025,------,Niger,261
+2025,------,Malawi,48
+2025,------,Sambia,86
+2025,------,Burkina Faso,364
+2025,------,Guinea-Bissau,491
+2025,------,Guinea,4665
+2025,------,Kamerun,3271
+2025,------,Südafrika,545
+2025,------,Ruanda,333
+2025,------,Namibia,139
+2025,------,Sao Tome und Principe,16
+2025,------,Senegal,892
+2025,------,Seychellen,20
+2025,------,Sierra Leone,918
+2025,------,Somalia,8037
+2025,------,Äquatorialguinea,60
+2025,------,Sudan,1888
+2025,------,Südsudan,251
+2025,------,Swasiland,10
+2025,------,Tansania,353
+2025,------,Togo,692
+2025,------,Tschad,170
+2025,------,Tunesien,8438
+2025,------,Uganda,635
+2025,------,Ägypten,4511
+2025,------,Zentralafrikanische Republik,47
+2025,------,Burundi,200
+2025,------,Antigua und Barbuda,6
+2025,------,Barbados,7
+2025,------,Argentinien,619
+2025,------,Bahamas,11
+2025,------,Bolivien,102
+2025,------,Brasilien,1912
+2025,------,Guyana,4
+2025,------,Belize,11
+2025,------,Chile,454
+2025,------,Dominica,127
+2025,------,Costa Rica,80
+2025,------,Dominikanische Republik,472
+2025,------,Ecuador,300
+2025,------,El Salvador,66
+2025,------,Grenada,13
+2025,------,Guatemala,45
+2025,------,Haiti,49
+2025,------,Honduras,94
+2025,------,Kanada,495
+2025,------,Kolumbien,3201
+2025,------,Kuba,633
+2025,------,Mexiko,781
+2025,------,Nicaragua,89
+2025,------,Jamaika,268
+2025,------,Panama,29
+2025,------,Paraguay,133
+2025,------,Peru,745
+2025,------,Suriname,13
+2025,------,Uruguay,45
+2025,------,St. Lucia,7
+2025,------,Venezuela,1110
+2025,------,USA,3753
+2025,------,St. Vincent,6
+2025,------,St. Kitts und Nevis,20
+2025,------,Trinidad und Tobago,22
+2025,------,Jemen,1031
+2025,------,Armenien,3109
+2025,------,Afghanistan,40461
+2025,------,Bahrain,43
+2025,------,Aserbaidschan,3993
+2025,------,Bhutan,8
+2025,------,Myanmar,201
+2025,------,Georgien,12566
+2025,------,Sri Lanka,1217
+2025,------,Vietnam,8237
+2025,------,"Korea, Volksrepublik",71
+2025,------,Indien,10222
+2025,------,Indonesien,630
+2025,------,Irak,20394
+2025,------,Iran,12356
+2025,------,Israel,735
+2025,------,Japan,167
+2025,------,Kasachstan,2413
+2025,------,Jordanien,1485
+2025,------,Kambodscha,125
+2025,------,Katar,114
+2025,------,Kuwait,160
+2025,------,Laos,34
+2025,------,Kirgisistan,827
+2025,------,Libanon,5226
+2025,------,Malediven,16
+2025,------,Oman,30
+2025,------,Mongolei,790
+2025,------,Nepal,411
+2025,------,Bangladesch,893
+2025,------,Pakistan,5858
+2025,------,Philippinen,1127
+2025,------,Taiwan,153
+2025,------,"Korea, Republik",317
+2025,------,Vereinigte Arabische Emirate,98
+2025,------,Tadschikistan,1396
+2025,------,Turkmenistan,795
+2025,------,Saudi-Arabien,267
+2025,------,Singapur,67
+2025,------,Syrien,76755
+2025,------,Thailand,1765
+2025,------,Usbekistan,1580
+2025,------,China,6442
+2025,------,Malaysia,130
+2025,------,Timor-Leste,3
+2025,------,Australien,316
+2025,------,Salomonen,9
+2025,------,Fidschi,6
+2025,------,Kiribati,1
+2025,------,Neuseeland,62
+2025,------,Papua-Neuguinea,3
+2025,------,Tonga,2
+2025,------,Samoa,3
+2025,------,Mikronesien,1
+2025,------,Staatenlos,2176
+2025,------,Ungeklärt,16782
+2025,------,Ohne Angabe,860
+2025,000000,Tatverdächtige insgesamt,3691
+2025,000000,Ausländer,1530
+2025,000000,Deutschland,2161
+2025,000000,Albanien,32
+2025,000000,Bosnien und Herzegowina,43
+2025,000000,Andorra,0
+2025,000000,Belgien,1
+2025,000000,Bulgarien,37
+2025,000000,Dänemark,3
+2025,000000,Estland,1
+2025,000000,Finnland,0
+2025,000000,Frankreich,8
+2025,000000,Kroatien,21
+2025,000000,Slowenien,1
+2025,000000,Griechenland,21
+2025,000000,Irland,1
+2025,000000,Island,0
+2025,000000,Italien,38
+2025,000000,Lettland,4
+2025,000000,Montenegro,3
+2025,000000,Liechtenstein,0
+2025,000000,Litauen,9
+2025,000000,Luxemburg,0
+2025,000000,Nordmazedonien,16
+2025,000000,Malta,0
+2025,000000,Moldau,9
+2025,000000,Monaco,0
+2025,000000,Niederlande,16
+2025,000000,Norwegen,0
+2025,000000,Kosovo,35
+2025,000000,Österreich,8
+2025,000000,Polen,78
+2025,000000,Portugal,9
+2025,000000,Rumänien,99
+2025,000000,Slowakei,5
+2025,000000,San Marino,0
+2025,000000,Schweden,6
+2025,000000,Schweiz,0
+2025,000000,Russische Föderation,23
+2025,000000,Spanien,2
+2025,000000,Türkei,195
+2025,000000,Tschechische Republik,9
+2025,000000,Ungarn,4
+2025,000000,Ukraine,65
+2025,000000,Großbritannien/Nordirland,0
+2025,000000,Belarus,3
+2025,000000,Serbien,32
+2025,000000,Zypern,0
+2025,000000,Algerien,20
+2025,000000,Angola,2
+2025,000000,Eritrea,15
+2025,000000,Äthiopien,2
+2025,000000,Lesotho,0
+2025,000000,Botsuana,0
+2025,000000,Benin,0
+2025,000000,Dschibuti,0
+2025,000000,Cote d'Ivoire,1
+2025,000000,Nigeria,11
+2025,000000,Simbabwe,2
+2025,000000,Gabun,0
+2025,000000,Gambia,7
+2025,000000,Ghana,3
+2025,000000,Mauretanien,1
+2025,000000,Kap Verde,0
+2025,000000,Kenia,0
+2025,000000,Komoren,0
+2025,000000,"Kongo, Republik",2
+2025,000000,"Kongo, Demokratische Republik",1
+2025,000000,Liberia,0
+2025,000000,Libyen,2
+2025,000000,Madagaskar,0
+2025,000000,Mali,1
+2025,000000,Marokko,29
+2025,000000,Mauritius,0
+2025,000000,Mosambik,0
+2025,000000,Niger,0
+2025,000000,Malawi,0
+2025,000000,Sambia,0
+2025,000000,Burkina Faso,0
+2025,000000,Guinea-Bissau,1
+2025,000000,Guinea,8
+2025,000000,Kamerun,4
+2025,000000,Südafrika,1
+2025,000000,Ruanda,0
+2025,000000,Namibia,0
+2025,000000,Sao Tome und Principe,0
+2025,000000,Senegal,0
+2025,000000,Seychellen,0
+2025,000000,Sierra Leone,2
+2025,000000,Somalia,19
+2025,000000,Äquatorialguinea,0
+2025,000000,Sudan,3
+2025,000000,Südsudan,1
+2025,000000,Swasiland,0
+2025,000000,Tansania,0
+2025,000000,Togo,1
+2025,000000,Tschad,0
+2025,000000,Tunesien,34
+2025,000000,Uganda,0
+2025,000000,Ägypten,8
+2025,000000,Zentralafrikanische Republik,0
+2025,000000,Burundi,0
+2025,000000,Antigua und Barbuda,0
+2025,000000,Barbados,0
+2025,000000,Argentinien,0
+2025,000000,Bahamas,0
+2025,000000,Bolivien,0
+2025,000000,Brasilien,2
+2025,000000,Guyana,0
+2025,000000,Belize,0
+2025,000000,Chile,0
+2025,000000,Dominica,0
+2025,000000,Costa Rica,0
+2025,000000,Dominikanische Republik,0
+2025,000000,Ecuador,0
+2025,000000,El Salvador,0
+2025,000000,Grenada,0
+2025,000000,Guatemala,0
+2025,000000,Haiti,0
+2025,000000,Honduras,0
+2025,000000,Kanada,1
+2025,000000,Kolumbien,6
+2025,000000,Kuba,4
+2025,000000,Mexiko,0
+2025,000000,Nicaragua,0
+2025,000000,Jamaika,3
+2025,000000,Panama,0
+2025,000000,Paraguay,0
+2025,000000,Peru,0
+2025,000000,Suriname,1
+2025,000000,Uruguay,0
+2025,000000,St. Lucia,0
+2025,000000,Venezuela,1
+2025,000000,USA,6
+2025,000000,St. Vincent,0
+2025,000000,St. Kitts und Nevis,0
+2025,000000,Trinidad und Tobago,0
+2025,000000,Jemen,4
+2025,000000,Armenien,0
+2025,000000,Afghanistan,102
+2025,000000,Bahrain,1
+2025,000000,Aserbaidschan,5
+2025,000000,Bhutan,0
+2025,000000,Myanmar,0
+2025,000000,Georgien,10
+2025,000000,Sri Lanka,2
+2025,000000,Vietnam,15
+2025,000000,"Korea, Volksrepublik",0
+2025,000000,Indien,8
+2025,000000,Indonesien,1
+2025,000000,Irak,48
+2025,000000,Iran,20
+2025,000000,Israel,1
+2025,000000,Japan,0
+2025,000000,Kasachstan,2
+2025,000000,Jordanien,6
+2025,000000,Kambodscha,0
+2025,000000,Katar,0
+2025,000000,Kuwait,0
+2025,000000,Laos,0
+2025,000000,Kirgisistan,1
+2025,000000,Libanon,11
+2025,000000,Malediven,0
+2025,000000,Oman,0
+2025,000000,Mongolei,0
+2025,000000,Nepal,0
+2025,000000,Bangladesch,0
+2025,000000,Pakistan,3
+2025,000000,Philippinen,1
+2025,000000,Taiwan,0
+2025,000000,"Korea, Republik",1
+2025,000000,Vereinigte Arabische Emirate,0
+2025,000000,Tadschikistan,2
+2025,000000,Turkmenistan,0
+2025,000000,Saudi-Arabien,1
+2025,000000,Singapur,0
+2025,000000,Syrien,197
+2025,000000,Thailand,0
+2025,000000,Usbekistan,0
+2025,000000,China,6
+2025,000000,Malaysia,0
+2025,000000,Timor-Leste,0
+2025,000000,Australien,0
+2025,000000,Salomonen,0
+2025,000000,Fidschi,0
+2025,000000,Kiribati,0
+2025,000000,Neuseeland,0
+2025,000000,Papua-Neuguinea,0
+2025,000000,Tonga,0
+2025,000000,Samoa,0
+2025,000000,Mikronesien,0
+2025,000000,Staatenlos,10
+2025,000000,Ungeklärt,27
+2025,000000,Ohne Angabe,3
+2025,110000,Tatverdächtige insgesamt,32477
+2025,110000,Ausländer,12603
+2025,110000,Deutschland,19874
+2025,110000,Albanien,132
+2025,110000,Bosnien und Herzegowina,118
+2025,110000,Andorra,0
+2025,110000,Belgien,15
+2025,110000,Bulgarien,374
+2025,110000,Dänemark,7
+2025,110000,Estland,4
+2025,110000,Finnland,1
+2025,110000,Frankreich,42
+2025,110000,Kroatien,134
+2025,110000,Slowenien,13
+2025,110000,Griechenland,117
+2025,110000,Irland,7
+2025,110000,Island,0
+2025,110000,Italien,263
+2025,110000,Lettland,35
+2025,110000,Montenegro,25
+2025,110000,Liechtenstein,0
+2025,110000,Litauen,40
+2025,110000,Luxemburg,5
+2025,110000,Nordmazedonien,134
+2025,110000,Malta,0
+2025,110000,Moldau,37
+2025,110000,Monaco,0
+2025,110000,Niederlande,76
+2025,110000,Norwegen,3
+2025,110000,Kosovo,254
+2025,110000,Österreich,61
+2025,110000,Polen,458
+2025,110000,Portugal,82
+2025,110000,Rumänien,645
+2025,110000,Slowakei,46
+2025,110000,San Marino,0
+2025,110000,Schweden,18
+2025,110000,Schweiz,23
+2025,110000,Russische Föderation,112
+2025,110000,Spanien,85
+2025,110000,Türkei,1254
+2025,110000,Tschechische Republik,43
+2025,110000,Ungarn,89
+2025,110000,Ukraine,513
+2025,110000,Großbritannien/Nordirland,29
+2025,110000,Belarus,10
+2025,110000,Serbien,242
+2025,110000,Zypern,0
+2025,110000,Algerien,154
+2025,110000,Angola,14
+2025,110000,Eritrea,154
+2025,110000,Äthiopien,30
+2025,110000,Lesotho,0
+2025,110000,Botsuana,0
+2025,110000,Benin,4
+2025,110000,Dschibuti,1
+2025,110000,Cote d'Ivoire,24
+2025,110000,Nigeria,113
+2025,110000,Simbabwe,3
+2025,110000,Gabun,2
+2025,110000,Gambia,68
+2025,110000,Ghana,51
+2025,110000,Mauretanien,4
+2025,110000,Kap Verde,1
+2025,110000,Kenia,31
+2025,110000,Komoren,0
+2025,110000,"Kongo, Republik",8
+2025,110000,"Kongo, Demokratische Republik",18
+2025,110000,Liberia,8
+2025,110000,Libyen,62
+2025,110000,Madagaskar,4
+2025,110000,Mali,18
+2025,110000,Marokko,197
+2025,110000,Mauritius,4
+2025,110000,Mosambik,3
+2025,110000,Niger,1
+2025,110000,Malawi,1
+2025,110000,Sambia,1
+2025,110000,Burkina Faso,5
+2025,110000,Guinea-Bissau,10
+2025,110000,Guinea,140
+2025,110000,Kamerun,51
+2025,110000,Südafrika,7
+2025,110000,Ruanda,2
+2025,110000,Namibia,3
+2025,110000,Sao Tome und Principe,0
+2025,110000,Senegal,24
+2025,110000,Seychellen,2
+2025,110000,Sierra Leone,31
+2025,110000,Somalia,156
+2025,110000,Äquatorialguinea,2
+2025,110000,Sudan,56
+2025,110000,Südsudan,3
+2025,110000,Swasiland,0
+2025,110000,Tansania,7
+2025,110000,Togo,17
+2025,110000,Tschad,5
+2025,110000,Tunesien,158
+2025,110000,Uganda,6
+2025,110000,Ägypten,112
+2025,110000,Zentralafrikanische Republik,1
+2025,110000,Burundi,4
+2025,110000,Antigua und Barbuda,1
+2025,110000,Barbados,0
+2025,110000,Argentinien,4
+2025,110000,Bahamas,1
+2025,110000,Bolivien,1
+2025,110000,Brasilien,37
+2025,110000,Guyana,0
+2025,110000,Belize,0
+2025,110000,Chile,6
+2025,110000,Dominica,1
+2025,110000,Costa Rica,0
+2025,110000,Dominikanische Republik,8
+2025,110000,Ecuador,5
+2025,110000,El Salvador,3
+2025,110000,Grenada,0
+2025,110000,Guatemala,1
+2025,110000,Haiti,1
+2025,110000,Honduras,2
+2025,110000,Kanada,7
+2025,110000,Kolumbien,36
+2025,110000,Kuba,9
+2025,110000,Mexiko,6
+2025,110000,Nicaragua,1
+2025,110000,Jamaika,8
+2025,110000,Panama,2
+2025,110000,Paraguay,0
+2025,110000,Peru,22
+2025,110000,Suriname,0
+2025,110000,Uruguay,0
+2025,110000,St. Lucia,0
+2025,110000,Venezuela,20
+2025,110000,USA,83
+2025,110000,St. Vincent,0
+2025,110000,St. Kitts und Nevis,0
+2025,110000,Trinidad und Tobago,1
+2025,110000,Jemen,21
+2025,110000,Armenien,22
+2025,110000,Afghanistan,1222
+2025,110000,Bahrain,0
+2025,110000,Aserbaidschan,41
+2025,110000,Bhutan,0
+2025,110000,Myanmar,1
+2025,110000,Georgien,43
+2025,110000,Sri Lanka,24
+2025,110000,Vietnam,47
+2025,110000,"Korea, Volksrepublik",1
+2025,110000,Indien,153
+2025,110000,Indonesien,3
+2025,110000,Irak,593
+2025,110000,Iran,235
+2025,110000,Israel,10
+2025,110000,Japan,4
+2025,110000,Kasachstan,20
+2025,110000,Jordanien,26
+2025,110000,Kambodscha,0
+2025,110000,Katar,2
+2025,110000,Kuwait,2
+2025,110000,Laos,1
+2025,110000,Kirgisistan,2
+2025,110000,Libanon,93
+2025,110000,Malediven,0
+2025,110000,Oman,0
+2025,110000,Mongolei,1
+2025,110000,Nepal,7
+2025,110000,Bangladesch,22
+2025,110000,Pakistan,160
+2025,110000,Philippinen,8
+2025,110000,Taiwan,1
+2025,110000,"Korea, Republik",4
+2025,110000,Vereinigte Arabische Emirate,0
+2025,110000,Tadschikistan,18
+2025,110000,Turkmenistan,4
+2025,110000,Saudi-Arabien,5
+2025,110000,Singapur,0
+2025,110000,Syrien,1882
+2025,110000,Thailand,14
+2025,110000,Usbekistan,11
+2025,110000,China,38
+2025,110000,Malaysia,2
+2025,110000,Timor-Leste,0
+2025,110000,Australien,3
+2025,110000,Salomonen,0
+2025,110000,Fidschi,0
+2025,110000,Kiribati,0
+2025,110000,Neuseeland,0
+2025,110000,Papua-Neuguinea,0
+2025,110000,Tonga,0
+2025,110000,Samoa,0
+2025,110000,Mikronesien,0
+2025,110000,Staatenlos,35
+2025,110000,Ungeklärt,214
+2025,110000,Ohne Angabe,15
+2025,210000,Tatverdächtige insgesamt,30752
+2025,210000,Ausländer,14959
+2025,210000,Deutschland,15793
+2025,210000,Albanien,144
+2025,210000,Bosnien und Herzegowina,135
+2025,210000,Andorra,0
+2025,210000,Belgien,30
+2025,210000,Bulgarien,439
+2025,210000,Dänemark,3
+2025,210000,Estland,3
+2025,210000,Finnland,2
+2025,210000,Frankreich,54
+2025,210000,Kroatien,131
+2025,210000,Slowenien,8
+2025,210000,Griechenland,105
+2025,210000,Irland,8
+2025,210000,Island,1
+2025,210000,Italien,239
+2025,210000,Lettland,75
+2025,210000,Montenegro,45
+2025,210000,Liechtenstein,0
+2025,210000,Litauen,91
+2025,210000,Luxemburg,9
+2025,210000,Nordmazedonien,132
+2025,210000,Malta,1
+2025,210000,Moldau,126
+2025,210000,Monaco,0
+2025,210000,Niederlande,88
+2025,210000,Norwegen,1
+2025,210000,Kosovo,236
+2025,210000,Österreich,22
+2025,210000,Polen,921
+2025,210000,Portugal,50
+2025,210000,Rumänien,1144
+2025,210000,Slowakei,104
+2025,210000,San Marino,0
+2025,210000,Schweden,19
+2025,210000,Schweiz,15
+2025,210000,Russische Föderation,403
+2025,210000,Spanien,115
+2025,210000,Türkei,879
+2025,210000,Tschechische Republik,74
+2025,210000,Ungarn,109
+2025,210000,Ukraine,678
+2025,210000,Großbritannien/Nordirland,27
+2025,210000,Belarus,22
+2025,210000,Serbien,363
+2025,210000,Zypern,0
+2025,210000,Algerien,653
+2025,210000,Angola,9
+2025,210000,Eritrea,107
+2025,210000,Äthiopien,24
+2025,210000,Lesotho,0
+2025,210000,Botsuana,0
+2025,210000,Benin,6
+2025,210000,Dschibuti,0
+2025,210000,Cote d'Ivoire,17
+2025,210000,Nigeria,78
+2025,210000,Simbabwe,2
+2025,210000,Gabun,1
+2025,210000,Gambia,67
+2025,210000,Ghana,37
+2025,210000,Mauretanien,8
+2025,210000,Kap Verde,2
+2025,210000,Kenia,18
+2025,210000,Komoren,0
+2025,210000,"Kongo, Republik",13
+2025,210000,"Kongo, Demokratische Republik",9
+2025,210000,Liberia,7
+2025,210000,Libyen,182
+2025,210000,Madagaskar,0
+2025,210000,Mali,19
+2025,210000,Marokko,603
+2025,210000,Mauritius,0
+2025,210000,Mosambik,1
+2025,210000,Niger,2
+2025,210000,Malawi,0
+2025,210000,Sambia,1
+2025,210000,Burkina Faso,6
+2025,210000,Guinea-Bissau,14
+2025,210000,Guinea,137
+2025,210000,Kamerun,40
+2025,210000,Südafrika,2
+2025,210000,Ruanda,2
+2025,210000,Namibia,1
+2025,210000,Sao Tome und Principe,0
+2025,210000,Senegal,23
+2025,210000,Seychellen,1
+2025,210000,Sierra Leone,16
+2025,210000,Somalia,177
+2025,210000,Äquatorialguinea,1
+2025,210000,Sudan,50
+2025,210000,Südsudan,5
+2025,210000,Swasiland,0
+2025,210000,Tansania,1
+2025,210000,Togo,10
+2025,210000,Tschad,5
+2025,210000,Tunesien,425
+2025,210000,Uganda,2
+2025,210000,Ägypten,84
+2025,210000,Zentralafrikanische Republik,0
+2025,210000,Burundi,3
+2025,210000,Antigua und Barbuda,0
+2025,210000,Barbados,0
+2025,210000,Argentinien,2
+2025,210000,Bahamas,0
+2025,210000,Bolivien,0
+2025,210000,Brasilien,22
+2025,210000,Guyana,0
+2025,210000,Belize,0
+2025,210000,Chile,2
+2025,210000,Dominica,4
+2025,210000,Costa Rica,0
+2025,210000,Dominikanische Republik,6
+2025,210000,Ecuador,3
+2025,210000,El Salvador,0
+2025,210000,Grenada,0
+2025,210000,Guatemala,0
+2025,210000,Haiti,1
+2025,210000,Honduras,1
+2025,210000,Kanada,1
+2025,210000,Kolumbien,20
+2025,210000,Kuba,12
+2025,210000,Mexiko,1
+2025,210000,Nicaragua,1
+2025,210000,Jamaika,6
+2025,210000,Panama,0
+2025,210000,Paraguay,2
+2025,210000,Peru,6
+2025,210000,Suriname,0
+2025,210000,Uruguay,0
+2025,210000,St. Lucia,0
+2025,210000,Venezuela,11
+2025,210000,USA,17
+2025,210000,St. Vincent,0
+2025,210000,St. Kitts und Nevis,0
+2025,210000,Trinidad und Tobago,0
+2025,210000,Jemen,9
+2025,210000,Armenien,38
+2025,210000,Afghanistan,742
+2025,210000,Bahrain,0
+2025,210000,Aserbaidschan,39
+2025,210000,Bhutan,0
+2025,210000,Myanmar,0
+2025,210000,Georgien,278
+2025,210000,Sri Lanka,7
+2025,210000,Vietnam,20
+2025,210000,"Korea, Volksrepublik",0
+2025,210000,Indien,45
+2025,210000,Indonesien,0
+2025,210000,Irak,478
+2025,210000,Iran,204
+2025,210000,Israel,8
+2025,210000,Japan,0
+2025,210000,Kasachstan,23
+2025,210000,Jordanien,15
+2025,210000,Kambodscha,0
+2025,210000,Katar,1
+2025,210000,Kuwait,0
+2025,210000,Laos,0
+2025,210000,Kirgisistan,1
+2025,210000,Libanon,123
+2025,210000,Malediven,0
+2025,210000,Oman,0
+2025,210000,Mongolei,3
+2025,210000,Nepal,4
+2025,210000,Bangladesch,3
+2025,210000,Pakistan,52
+2025,210000,Philippinen,2
+2025,210000,Taiwan,0
+2025,210000,"Korea, Republik",1
+2025,210000,Vereinigte Arabische Emirate,2
+2025,210000,Tadschikistan,14
+2025,210000,Turkmenistan,5
+2025,210000,Saudi-Arabien,1
+2025,210000,Singapur,0
+2025,210000,Syrien,2323
+2025,210000,Thailand,8
+2025,210000,Usbekistan,3
+2025,210000,China,8
+2025,210000,Malaysia,2
+2025,210000,Timor-Leste,0
+2025,210000,Australien,2
+2025,210000,Salomonen,0
+2025,210000,Fidschi,0
+2025,210000,Kiribati,0
+2025,210000,Neuseeland,1
+2025,210000,Papua-Neuguinea,0
+2025,210000,Tonga,0
+2025,210000,Samoa,0
+2025,210000,Mikronesien,0
+2025,210000,Staatenlos,72
+2025,210000,Ungeklärt,365
+2025,210000,Ohne Angabe,17
+2025,220000,Tatverdächtige insgesamt,492737
+2025,220000,Ausländer,181557
+2025,220000,Deutschland,311180
+2025,220000,Albanien,1590
+2025,220000,Bosnien und Herzegowina,2040
+2025,220000,Andorra,0
+2025,220000,Belgien,261
+2025,220000,Bulgarien,6661
+2025,220000,Dänemark,93
+2025,220000,Estland,73
+2025,220000,Finnland,30
+2025,220000,Frankreich,684
+2025,220000,Kroatien,2484
+2025,220000,Slowenien,202
+2025,220000,Griechenland,2160
+2025,220000,Irland,116
+2025,220000,Island,8
+2025,220000,Italien,4698
+2025,220000,Lettland,698
+2025,220000,Montenegro,495
+2025,220000,Liechtenstein,2
+2025,220000,Litauen,833
+2025,220000,Luxemburg,180
+2025,220000,Nordmazedonien,1883
+2025,220000,Malta,6
+2025,220000,Moldau,791
+2025,220000,Monaco,0
+2025,220000,Niederlande,1105
+2025,220000,Norwegen,46
+2025,220000,Kosovo,3583
+2025,220000,Österreich,736
+2025,220000,Polen,11047
+2025,220000,Portugal,981
+2025,220000,Rumänien,10853
+2025,220000,Slowakei,915
+2025,220000,San Marino,1
+2025,220000,Schweden,254
+2025,220000,Schweiz,280
+2025,220000,Russische Föderation,3060
+2025,220000,Spanien,1425
+2025,220000,Türkei,19308
+2025,220000,Tschechische Republik,871
+2025,220000,Ungarn,1421
+2025,220000,Ukraine,13257
+2025,220000,Großbritannien/Nordirland,532
+2025,220000,Belarus,265
+2025,220000,Serbien,4553
+2025,220000,Zypern,13
+2025,220000,Algerien,2042
+2025,220000,Angola,175
+2025,220000,Eritrea,1413
+2025,220000,Äthiopien,291
+2025,220000,Lesotho,0
+2025,220000,Botsuana,6
+2025,220000,Benin,90
+2025,220000,Dschibuti,5
+2025,220000,Cote d'Ivoire,269
+2025,220000,Nigeria,2203
+2025,220000,Simbabwe,39
+2025,220000,Gabun,10
+2025,220000,Gambia,777
+2025,220000,Ghana,683
+2025,220000,Mauretanien,30
+2025,220000,Kap Verde,10
+2025,220000,Kenia,269
+2025,220000,Komoren,1
+2025,220000,"Kongo, Republik",94
+2025,220000,"Kongo, Demokratische Republik",193
+2025,220000,Liberia,73
+2025,220000,Libyen,702
+2025,220000,Madagaskar,17
+2025,220000,Mali,149
+2025,220000,Marokko,2620
+2025,220000,Mauritius,5
+2025,220000,Mosambik,32
+2025,220000,Niger,51
+2025,220000,Malawi,6
+2025,220000,Sambia,10
+2025,220000,Burkina Faso,53
+2025,220000,Guinea-Bissau,122
+2025,220000,Guinea,1372
+2025,220000,Kamerun,625
+2025,220000,Südafrika,56
+2025,220000,Ruanda,29
+2025,220000,Namibia,23
+2025,220000,Sao Tome und Principe,0
+2025,220000,Senegal,197
+2025,220000,Seychellen,3
+2025,220000,Sierra Leone,229
+2025,220000,Somalia,2063
+2025,220000,Äquatorialguinea,7
+2025,220000,Sudan,404
+2025,220000,Südsudan,70
+2025,220000,Swasiland,0
+2025,220000,Tansania,32
+2025,220000,Togo,179
+2025,220000,Tschad,45
+2025,220000,Tunesien,2244
+2025,220000,Uganda,49
+2025,220000,Ägypten,823
+2025,220000,Zentralafrikanische Republik,9
+2025,220000,Burundi,46
+2025,220000,Antigua und Barbuda,2
+2025,220000,Barbados,1
+2025,220000,Argentinien,41
+2025,220000,Bahamas,0
+2025,220000,Bolivien,9
+2025,220000,Brasilien,448
+2025,220000,Guyana,0
+2025,220000,Belize,3
+2025,220000,Chile,63
+2025,220000,Dominica,26
+2025,220000,Costa Rica,10
+2025,220000,Dominikanische Republik,136
+2025,220000,Ecuador,66
+2025,220000,El Salvador,11
+2025,220000,Grenada,2
+2025,220000,Guatemala,3
+2025,220000,Haiti,13
+2025,220000,Honduras,23
+2025,220000,Kanada,59
+2025,220000,Kolumbien,437
+2025,220000,Kuba,149
+2025,220000,Mexiko,87
+2025,220000,Nicaragua,22
+2025,220000,Jamaika,72
+2025,220000,Panama,4
+2025,220000,Paraguay,12
+2025,220000,Peru,94
+2025,220000,Suriname,1
+2025,220000,Uruguay,5
+2025,220000,St. Lucia,0
+2025,220000,Venezuela,198
+2025,220000,USA,781
+2025,220000,St. Vincent,1
+2025,220000,St. Kitts und Nevis,0
+2025,220000,Trinidad und Tobago,5
+2025,220000,Jemen,212
+2025,220000,Armenien,367
+2025,220000,Afghanistan,11205
+2025,220000,Bahrain,3
+2025,220000,Aserbaidschan,599
+2025,220000,Bhutan,0
+2025,220000,Myanmar,20
+2025,220000,Georgien,728
+2025,220000,Sri Lanka,270
+2025,220000,Vietnam,640
+2025,220000,"Korea, Volksrepublik",23
+2025,220000,Indien,1000
+2025,220000,Indonesien,35
+2025,220000,Irak,6122
+2025,220000,Iran,3206
+2025,220000,Israel,128
+2025,220000,Japan,25
+2025,220000,Kasachstan,468
+2025,220000,Jordanien,327
+2025,220000,Kambodscha,15
+2025,220000,Katar,1
+2025,220000,Kuwait,11
+2025,220000,Laos,1
+2025,220000,Kirgisistan,111
+2025,220000,Libanon,1418
+2025,220000,Malediven,0
+2025,220000,Oman,2
+2025,220000,Mongolei,91
+2025,220000,Nepal,37
+2025,220000,Bangladesch,119
+2025,220000,Pakistan,1044
+2025,220000,Philippinen,110
+2025,220000,Taiwan,17
+2025,220000,"Korea, Republik",58
+2025,220000,Vereinigte Arabische Emirate,11
+2025,220000,Tadschikistan,180
+2025,220000,Turkmenistan,53
+2025,220000,Saudi-Arabien,33
+2025,220000,Singapur,3
+2025,220000,Syrien,23918
+2025,220000,Thailand,214
+2025,220000,Usbekistan,131
+2025,220000,China,509
+2025,220000,Malaysia,10
+2025,220000,Timor-Leste,0
+2025,220000,Australien,49
+2025,220000,Salomonen,1
+2025,220000,Fidschi,0
+2025,220000,Kiribati,0
+2025,220000,Neuseeland,14
+2025,220000,Papua-Neuguinea,1
+2025,220000,Tonga,0
+2025,220000,Samoa,0
+2025,220000,Mikronesien,0
+2025,220000,Staatenlos,573
+2025,220000,Ungeklärt,3064
+2025,220000,Ohne Angabe,157
+2025,222000,Tatverdächtige insgesamt,153899
+2025,222000,Ausländer,65600
+2025,222000,Deutschland,88299
+2025,222000,Albanien,618
+2025,222000,Bosnien und Herzegowina,618
+2025,222000,Andorra,0
+2025,222000,Belgien,69
+2025,222000,Bulgarien,2657
+2025,222000,Dänemark,31
+2025,222000,Estland,23
+2025,222000,Finnland,7
+2025,222000,Frankreich,207
+2025,222000,Kroatien,699
+2025,222000,Slowenien,49
+2025,222000,Griechenland,593
+2025,222000,Irland,31
+2025,222000,Island,4
+2025,222000,Italien,1328
+2025,222000,Lettland,215
+2025,222000,Montenegro,179
+2025,222000,Liechtenstein,0
+2025,222000,Litauen,266
+2025,222000,Luxemburg,31
+2025,222000,Nordmazedonien,642
+2025,222000,Malta,0
+2025,222000,Moldau,284
+2025,222000,Monaco,0
+2025,222000,Niederlande,359
+2025,222000,Norwegen,17
+2025,222000,Kosovo,1309
+2025,222000,Österreich,191
+2025,222000,Polen,3230
+2025,222000,Portugal,262
+2025,222000,Rumänien,3877
+2025,222000,Slowakei,328
+2025,222000,San Marino,1
+2025,222000,Schweden,88
+2025,222000,Schweiz,71
+2025,222000,Russische Föderation,1117
+2025,222000,Spanien,526
+2025,222000,Türkei,6096
+2025,222000,Tschechische Republik,242
+2025,222000,Ungarn,380
+2025,222000,Ukraine,4384
+2025,222000,Großbritannien/Nordirland,142
+2025,222000,Belarus,70
+2025,222000,Serbien,1578
+2025,222000,Zypern,3
+2025,222000,Algerien,1065
+2025,222000,Angola,50
+2025,222000,Eritrea,624
+2025,222000,Äthiopien,107
+2025,222000,Lesotho,0
+2025,222000,Botsuana,3
+2025,222000,Benin,20
+2025,222000,Dschibuti,0
+2025,222000,Cote d'Ivoire,73
+2025,222000,Nigeria,559
+2025,222000,Simbabwe,13
+2025,222000,Gabun,2
+2025,222000,Gambia,282
+2025,222000,Ghana,179
+2025,222000,Mauretanien,13
+2025,222000,Kap Verde,5
+2025,222000,Kenia,85
+2025,222000,Komoren,1
+2025,222000,"Kongo, Republik",26
+2025,222000,"Kongo, Demokratische Republik",61
+2025,222000,Liberia,20
+2025,222000,Libyen,378
+2025,222000,Madagaskar,5
+2025,222000,Mali,55
+2025,222000,Marokko,1058
+2025,222000,Mauritius,2
+2025,222000,Mosambik,5
+2025,222000,Niger,17
+2025,222000,Malawi,2
+2025,222000,Sambia,2
+2025,222000,Burkina Faso,9
+2025,222000,Guinea-Bissau,40
+2025,222000,Guinea,507
+2025,222000,Kamerun,168
+2025,222000,Südafrika,12
+2025,222000,Ruanda,11
+2025,222000,Namibia,8
+2025,222000,Sao Tome und Principe,0
+2025,222000,Senegal,64
+2025,222000,Seychellen,2
+2025,222000,Sierra Leone,66
+2025,222000,Somalia,875
+2025,222000,Äquatorialguinea,2
+2025,222000,Sudan,165
+2025,222000,Südsudan,23
+2025,222000,Swasiland,0
+2025,222000,Tansania,9
+2025,222000,Togo,52
+2025,222000,Tschad,25
+2025,222000,Tunesien,994
+2025,222000,Uganda,20
+2025,222000,Ägypten,289
+2025,222000,Zentralafrikanische Republik,2
+2025,222000,Burundi,12
+2025,222000,Antigua und Barbuda,0
+2025,222000,Barbados,1
+2025,222000,Argentinien,12
+2025,222000,Bahamas,0
+2025,222000,Bolivien,0
+2025,222000,Brasilien,143
+2025,222000,Guyana,0
+2025,222000,Belize,2
+2025,222000,Chile,23
+2025,222000,Dominica,11
+2025,222000,Costa Rica,4
+2025,222000,Dominikanische Republik,49
+2025,222000,Ecuador,17
+2025,222000,El Salvador,5
+2025,222000,Grenada,2
+2025,222000,Guatemala,1
+2025,222000,Haiti,5
+2025,222000,Honduras,8
+2025,222000,Kanada,15
+2025,222000,Kolumbien,133
+2025,222000,Kuba,53
+2025,222000,Mexiko,15
+2025,222000,Nicaragua,8
+2025,222000,Jamaika,37
+2025,222000,Panama,3
+2025,222000,Paraguay,2
+2025,222000,Peru,30
+2025,222000,Suriname,0
+2025,222000,Uruguay,1
+2025,222000,St. Lucia,0
+2025,222000,Venezuela,59
+2025,222000,USA,151
+2025,222000,St. Vincent,0
+2025,222000,St. Kitts und Nevis,0
+2025,222000,Trinidad und Tobago,3
+2025,222000,Jemen,87
+2025,222000,Armenien,128
+2025,222000,Afghanistan,4536
+2025,222000,Bahrain,0
+2025,222000,Aserbaidschan,196
+2025,222000,Bhutan,0
+2025,222000,Myanmar,8
+2025,222000,Georgien,308
+2025,222000,Sri Lanka,97
+2025,222000,Vietnam,199
+2025,222000,"Korea, Volksrepublik",3
+2025,222000,Indien,366
+2025,222000,Indonesien,8
+2025,222000,Irak,2542
+2025,222000,Iran,988
+2025,222000,Israel,39
+2025,222000,Japan,5
+2025,222000,Kasachstan,110
+2025,222000,Jordanien,117
+2025,222000,Kambodscha,3
+2025,222000,Katar,1
+2025,222000,Kuwait,3
+2025,222000,Laos,0
+2025,222000,Kirgisistan,30
+2025,222000,Libanon,548
+2025,222000,Malediven,0
+2025,222000,Oman,2
+2025,222000,Mongolei,31
+2025,222000,Nepal,17
+2025,222000,Bangladesch,42
+2025,222000,Pakistan,335
+2025,222000,Philippinen,21
+2025,222000,Taiwan,5
+2025,222000,"Korea, Republik",19
+2025,222000,Vereinigte Arabische Emirate,4
+2025,222000,Tadschikistan,60
+2025,222000,Turkmenistan,14
+2025,222000,Saudi-Arabien,15
+2025,222000,Singapur,0
+2025,222000,Syrien,11148
+2025,222000,Thailand,67
+2025,222000,Usbekistan,41
+2025,222000,China,117
+2025,222000,Malaysia,0
+2025,222000,Timor-Leste,0
+2025,222000,Australien,11
+2025,222000,Salomonen,1
+2025,222000,Fidschi,0
+2025,222000,Kiribati,0
+2025,222000,Neuseeland,4
+2025,222000,Papua-Neuguinea,0
+2025,222000,Tonga,0
+2025,222000,Samoa,0
+2025,222000,Mikronesien,0
+2025,222000,Staatenlos,244
+2025,222000,Ungeklärt,1341
+2025,222000,Ohne Angabe,57
+2025,674000,Tatverdächtige insgesamt,114809
+2025,674000,Ausländer,30330
+2025,674000,Deutschland,84479
+2025,674000,Albanien,228
+2025,674000,Bosnien und Herzegowina,368
+2025,674000,Andorra,0
+2025,674000,Belgien,57
+2025,674000,Bulgarien,1136
+2025,674000,Dänemark,22
+2025,674000,Estland,21
+2025,674000,Finnland,12
+2025,674000,Frankreich,198
+2025,674000,Kroatien,426
+2025,674000,Slowenien,31
+2025,674000,Griechenland,352
+2025,674000,Irland,27
+2025,674000,Island,3
+2025,674000,Italien,903
+2025,674000,Lettland,211
+2025,674000,Montenegro,82
+2025,674000,Liechtenstein,1
+2025,674000,Litauen,222
+2025,674000,Luxemburg,40
+2025,674000,Nordmazedonien,223
+2025,674000,Malta,3
+2025,674000,Moldau,156
+2025,674000,Monaco,0
+2025,674000,Niederlande,280
+2025,674000,Norwegen,9
+2025,674000,Kosovo,474
+2025,674000,Österreich,170
+2025,674000,Polen,2883
+2025,674000,Portugal,152
+2025,674000,Rumänien,1924
+2025,674000,Slowakei,244
+2025,674000,San Marino,0
+2025,674000,Schweden,57
+2025,674000,Schweiz,92
+2025,674000,Russische Föderation,519
+2025,674000,Spanien,375
+2025,674000,Türkei,2532
+2025,674000,Tschechische Republik,263
+2025,674000,Ungarn,334
+2025,674000,Ukraine,2580
+2025,674000,Großbritannien/Nordirland,127
+2025,674000,Belarus,64
+2025,674000,Serbien,690
+2025,674000,Zypern,3
+2025,674000,Algerien,368
+2025,674000,Angola,27
+2025,674000,Eritrea,243
+2025,674000,Äthiopien,40
+2025,674000,Lesotho,0
+2025,674000,Botsuana,0
+2025,674000,Benin,8
+2025,674000,Dschibuti,0
+2025,674000,Cote d'Ivoire,48
+2025,674000,Nigeria,241
+2025,674000,Simbabwe,7
+2025,674000,Gabun,3
+2025,674000,Gambia,155
+2025,674000,Ghana,88
+2025,674000,Mauretanien,5
+2025,674000,Kap Verde,0
+2025,674000,Kenia,58
+2025,674000,Komoren,0
+2025,674000,"Kongo, Republik",8
+2025,674000,"Kongo, Demokratische Republik",29
+2025,674000,Liberia,20
+2025,674000,Libyen,171
+2025,674000,Madagaskar,1
+2025,674000,Mali,34
+2025,674000,Marokko,513
+2025,674000,Mauritius,2
+2025,674000,Mosambik,4
+2025,674000,Niger,8
+2025,674000,Malawi,1
+2025,674000,Sambia,0
+2025,674000,Burkina Faso,8
+2025,674000,Guinea-Bissau,20
+2025,674000,Guinea,241
+2025,674000,Kamerun,100
+2025,674000,Südafrika,9
+2025,674000,Ruanda,0
+2025,674000,Namibia,6
+2025,674000,Sao Tome und Principe,0
+2025,674000,Senegal,28
+2025,674000,Seychellen,0
+2025,674000,Sierra Leone,40
+2025,674000,Somalia,387
+2025,674000,Äquatorialguinea,0
+2025,674000,Sudan,101
+2025,674000,Südsudan,18
+2025,674000,Swasiland,0
+2025,674000,Tansania,5
+2025,674000,Togo,22
+2025,674000,Tschad,10
+2025,674000,Tunesien,392
+2025,674000,Uganda,6
+2025,674000,Ägypten,101
+2025,674000,Zentralafrikanische Republik,0
+2025,674000,Burundi,4
+2025,674000,Antigua und Barbuda,0
+2025,674000,Barbados,1
+2025,674000,Argentinien,10
+2025,674000,Bahamas,0
+2025,674000,Bolivien,1
+2025,674000,Brasilien,98
+2025,674000,Guyana,2
+2025,674000,Belize,0
+2025,674000,Chile,20
+2025,674000,Dominica,4
+2025,674000,Costa Rica,2
+2025,674000,Dominikanische Republik,19
+2025,674000,Ecuador,9
+2025,674000,El Salvador,2
+2025,674000,Grenada,1
+2025,674000,Guatemala,0
+2025,674000,Haiti,1
+2025,674000,Honduras,0
+2025,674000,Kanada,9
+2025,674000,Kolumbien,50
+2025,674000,Kuba,20
+2025,674000,Mexiko,10
+2025,674000,Nicaragua,5
+2025,674000,Jamaika,8
+2025,674000,Panama,0
+2025,674000,Paraguay,1
+2025,674000,Peru,17
+2025,674000,Suriname,1
+2025,674000,Uruguay,0
+2025,674000,St. Lucia,0
+2025,674000,Venezuela,32
+2025,674000,USA,149
+2025,674000,St. Vincent,0
+2025,674000,St. Kitts und Nevis,0
+2025,674000,Trinidad und Tobago,0
+2025,674000,Jemen,36
+2025,674000,Armenien,46
+2025,674000,Afghanistan,1389
+2025,674000,Bahrain,1
+2025,674000,Aserbaidschan,88
+2025,674000,Bhutan,0
+2025,674000,Myanmar,1
+2025,674000,Georgien,142
+2025,674000,Sri Lanka,40
+2025,674000,Vietnam,79
+2025,674000,"Korea, Volksrepublik",3
+2025,674000,Indien,131
+2025,674000,Indonesien,4
+2025,674000,Irak,768
+2025,674000,Iran,412
+2025,674000,Israel,22
+2025,674000,Japan,5
+2025,674000,Kasachstan,77
+2025,674000,Jordanien,36
+2025,674000,Kambodscha,3
+2025,674000,Katar,1
+2025,674000,Kuwait,3
+2025,674000,Laos,0
+2025,674000,Kirgisistan,14
+2025,674000,Libanon,235
+2025,674000,Malediven,0
+2025,674000,Oman,0
+2025,674000,Mongolei,9
+2025,674000,Nepal,8
+2025,674000,Bangladesch,21
+2025,674000,Pakistan,128
+2025,674000,Philippinen,16
+2025,674000,Taiwan,3
+2025,674000,"Korea, Republik",6
+2025,674000,Vereinigte Arabische Emirate,1
+2025,674000,Tadschikistan,29
+2025,674000,Turkmenistan,13
+2025,674000,Saudi-Arabien,6
+2025,674000,Singapur,1
+2025,674000,Syrien,3217
+2025,674000,Thailand,26
+2025,674000,Usbekistan,15
+2025,674000,China,60
+2025,674000,Malaysia,1
+2025,674000,Timor-Leste,0
+2025,674000,Australien,15
+2025,674000,Salomonen,1
+2025,674000,Fidschi,1
+2025,674000,Kiribati,0
+2025,674000,Neuseeland,7
+2025,674000,Papua-Neuguinea,0
+2025,674000,Tonga,0
+2025,674000,Samoa,0
+2025,674000,Mikronesien,0
+2025,674000,Staatenlos,90
+2025,674000,Ungeklärt,545
+2025,674000,Ohne Angabe,29
+2025,890000,Tatverdächtige insgesamt,1908383
+2025,890000,Ausländer,677951
+2025,890000,Deutschland,1230432
+2025,890000,Albanien,7299
+2025,890000,Bosnien und Herzegowina,8330
+2025,890000,Andorra,2
+2025,890000,Belgien,1847
+2025,890000,Bulgarien,27310
+2025,890000,Dänemark,687
+2025,890000,Estland,413
+2025,890000,Finnland,173
+2025,890000,Frankreich,5304
+2025,890000,Kroatien,10226
+2025,890000,Slowenien,1001
+2025,890000,Griechenland,8624
+2025,890000,Irland,639
+2025,890000,Island,38
+2025,890000,Italien,18774
+2025,890000,Lettland,3235
+2025,890000,Montenegro,1956
+2025,890000,Liechtenstein,11
+2025,890000,Litauen,3644
+2025,890000,Luxemburg,684
+2025,890000,Nordmazedonien,6929
+2025,890000,Malta,33
+2025,890000,Moldau,5550
+2025,890000,Monaco,3
+2025,890000,Niederlande,6937
+2025,890000,Norwegen,252
+2025,890000,Kosovo,13318
+2025,890000,Österreich,3916
+2025,890000,Polen,45381
+2025,890000,Portugal,3828
+2025,890000,Rumänien,65299
+2025,890000,Slowakei,4571
+2025,890000,San Marino,1
+2025,890000,Schweden,1137
+2025,890000,Schweiz,1748
+2025,890000,Russische Föderation,9755
+2025,890000,Spanien,6129
+2025,890000,Türkei,62143
+2025,890000,Tschechische Republik,5596
+2025,890000,Ungarn,8070
+2025,890000,Ukraine,48440
+2025,890000,Großbritannien/Nordirland,2167
+2025,890000,Belarus,1906
+2025,890000,Serbien,18544
+2025,890000,Zypern,63
+2025,890000,Algerien,8424
+2025,890000,Angola,486
+2025,890000,Eritrea,3854
+2025,890000,Äthiopien,843
+2025,890000,Lesotho,1
+2025,890000,Botsuana,12
+2025,890000,Benin,337
+2025,890000,Dschibuti,15
+2025,890000,Cote d'Ivoire,787
+2025,890000,Nigeria,6242
+2025,890000,Simbabwe,204
+2025,890000,Gabun,39
+2025,890000,Gambia,2329
+2025,890000,Ghana,2713
+2025,890000,Mauretanien,97
+2025,890000,Kap Verde,30
+2025,890000,Kenia,799
+2025,890000,Komoren,8
+2025,890000,"Kongo, Republik",312
+2025,890000,"Kongo, Demokratische Republik",628
+2025,890000,Liberia,258
+2025,890000,Libyen,2117
+2025,890000,Madagaskar,89
+2025,890000,Mali,452
+2025,890000,Marokko,9261
+2025,890000,Mauritius,32
+2025,890000,Mosambik,111
+2025,890000,Niger,150
+2025,890000,Malawi,27
+2025,890000,Sambia,29
+2025,890000,Burkina Faso,185
+2025,890000,Guinea-Bissau,361
+2025,890000,Guinea,3495
+2025,890000,Kamerun,2422
+2025,890000,Südafrika,210
+2025,890000,Ruanda,180
+2025,890000,Namibia,80
+2025,890000,Sao Tome und Principe,3
+2025,890000,Senegal,624
+2025,890000,Seychellen,14
+2025,890000,Sierra Leone,669
+2025,890000,Somalia,5074
+2025,890000,Äquatorialguinea,30
+2025,890000,Sudan,1283
+2025,890000,Südsudan,178
+2025,890000,Swasiland,4
+2025,890000,Tansania,121
+2025,890000,Togo,568
+2025,890000,Tschad,126
+2025,890000,Tunesien,6726
+2025,890000,Uganda,207
+2025,890000,Ägypten,2790
+2025,890000,Zentralafrikanische Republik,33
+2025,890000,Burundi,152
+2025,890000,Antigua und Barbuda,3
+2025,890000,Barbados,6
+2025,890000,Argentinien,250
+2025,890000,Bahamas,5
+2025,890000,Bolivien,60
+2025,890000,Brasilien,1488
+2025,890000,Guyana,3
+2025,890000,Belize,5
+2025,890000,Chile,382
+2025,890000,Dominica,77
+2025,890000,Costa Rica,48
+2025,890000,Dominikanische Republik,361
+2025,890000,Ecuador,176
+2025,890000,El Salvador,42
+2025,890000,Grenada,10
+2025,890000,Guatemala,25
+2025,890000,Haiti,40
+2025,890000,Honduras,62
+2025,890000,Kanada,431
+2025,890000,Kolumbien,1457
+2025,890000,Kuba,471
+2025,890000,Mexiko,346
+2025,890000,Nicaragua,57
+2025,890000,Jamaika,201
+2025,890000,Panama,17
+2025,890000,Paraguay,41
+2025,890000,Peru,422
+2025,890000,Suriname,9
+2025,890000,Uruguay,29
+2025,890000,St. Lucia,3
+2025,890000,Venezuela,626
+2025,890000,USA,3433
+2025,890000,St. Vincent,2
+2025,890000,St. Kitts und Nevis,1
+2025,890000,Trinidad und Tobago,18
+2025,890000,Jemen,671
+2025,890000,Armenien,1862
+2025,890000,Afghanistan,30304
+2025,890000,Bahrain,21
+2025,890000,Aserbaidschan,2206
+2025,890000,Bhutan,3
+2025,890000,Myanmar,76
+2025,890000,Georgien,8039
+2025,890000,Sri Lanka,798
+2025,890000,Vietnam,3417
+2025,890000,"Korea, Volksrepublik",68
+2025,890000,Indien,4682
+2025,890000,Indonesien,199
+2025,890000,Irak,17734
+2025,890000,Iran,9456
+2025,890000,Israel,667
+2025,890000,Japan,129
+2025,890000,Kasachstan,1495
+2025,890000,Jordanien,973
+2025,890000,Kambodscha,32
+2025,890000,Katar,25
+2025,890000,Kuwait,59
+2025,890000,Laos,10
+2025,890000,Kirgisistan,445
+2025,890000,Libanon,4277
+2025,890000,Malediven,2
+2025,890000,Oman,15
+2025,890000,Mongolei,290
+2025,890000,Nepal,164
+2025,890000,Bangladesch,549
+2025,890000,Pakistan,3737
+2025,890000,Philippinen,407
+2025,890000,Taiwan,88
+2025,890000,"Korea, Republik",252
+2025,890000,Vereinigte Arabische Emirate,49
+2025,890000,Tadschikistan,702
+2025,890000,Turkmenistan,250
+2025,890000,Saudi-Arabien,122
+2025,890000,Singapur,24
+2025,890000,Syrien,62915
+2025,890000,Thailand,862
+2025,890000,Usbekistan,583
+2025,890000,China,2505
+2025,890000,Malaysia,74
+2025,890000,Timor-Leste,0
+2025,890000,Australien,282
+2025,890000,Salomonen,8
+2025,890000,Fidschi,4
+2025,890000,Kiribati,0
+2025,890000,Neuseeland,52
+2025,890000,Papua-Neuguinea,2
+2025,890000,Tonga,1
+2025,890000,Samoa,3
+2025,890000,Mikronesien,1
+2025,890000,Staatenlos,1791
+2025,890000,Ungeklärt,14993
+2025,890000,Ohne Angabe,835
+2025,892000,Tatverdächtige insgesamt,192239
+2025,892000,Ausländer,82565
+2025,892000,Deutschland,109674
+2025,892000,Albanien,809
+2025,892000,Bosnien und Herzegowina,807
+2025,892000,Andorra,0
+2025,892000,Belgien,99
+2025,892000,Bulgarien,3151
+2025,892000,Dänemark,36
+2025,892000,Estland,28
+2025,892000,Finnland,9
+2025,892000,Frankreich,275
+2025,892000,Kroatien,858
+2025,892000,Slowenien,59
+2025,892000,Griechenland,730
+2025,892000,Irland,41
+2025,892000,Island,5
+2025,892000,Italien,1642
+2025,892000,Lettland,287
+2025,892000,Montenegro,223
+2025,892000,Liechtenstein,0
+2025,892000,Litauen,368
+2025,892000,Luxemburg,42
+2025,892000,Nordmazedonien,811
+2025,892000,Malta,1
+2025,892000,Moldau,416
+2025,892000,Monaco,0
+2025,892000,Niederlande,479
+2025,892000,Norwegen,19
+2025,892000,Kosovo,1641
+2025,892000,Österreich,237
+2025,892000,Polen,4142
+2025,892000,Portugal,331
+2025,892000,Rumänien,5184
+2025,892000,Slowakei,419
+2025,892000,San Marino,1
+2025,892000,Schweden,113
+2025,892000,Schweiz,95
+2025,892000,Russische Föderation,1463
+2025,892000,Spanien,654
+2025,892000,Türkei,7470
+2025,892000,Tschechische Republik,320
+2025,892000,Ungarn,515
+2025,892000,Ukraine,5105
+2025,892000,Großbritannien/Nordirland,172
+2025,892000,Belarus,95
+2025,892000,Serbien,2005
+2025,892000,Zypern,3
+2025,892000,Algerien,1568
+2025,892000,Angola,66
+2025,892000,Eritrea,745
+2025,892000,Äthiopien,132
+2025,892000,Lesotho,0
+2025,892000,Botsuana,3
+2025,892000,Benin,27
+2025,892000,Dschibuti,1
+2025,892000,Cote d'Ivoire,96
+2025,892000,Nigeria,673
+2025,892000,Simbabwe,18
+2025,892000,Gabun,3
+2025,892000,Gambia,362
+2025,892000,Ghana,240
+2025,892000,Mauretanien,20
+2025,892000,Kap Verde,6
+2025,892000,Kenia,112
+2025,892000,Komoren,1
+2025,892000,"Kongo, Republik",41
+2025,892000,"Kongo, Demokratische Republik",75
+2025,892000,Liberia,28
+2025,892000,Libyen,498
+2025,892000,Madagaskar,8
+2025,892000,Mali,74
+2025,892000,Marokko,1586
+2025,892000,Mauritius,3
+2025,892000,Mosambik,6
+2025,892000,Niger,20
+2025,892000,Malawi,2
+2025,892000,Sambia,3
+2025,892000,Burkina Faso,17
+2025,892000,Guinea-Bissau,54
+2025,892000,Guinea,653
+2025,892000,Kamerun,223
+2025,892000,Südafrika,16
+2025,892000,Ruanda,13
+2025,892000,Namibia,11
+2025,892000,Sao Tome und Principe,0
+2025,892000,Senegal,94
+2025,892000,Seychellen,3
+2025,892000,Sierra Leone,94
+2025,892000,Somalia,1038
+2025,892000,Äquatorialguinea,4
+2025,892000,Sudan,218
+2025,892000,Südsudan,24
+2025,892000,Swasiland,0
+2025,892000,Tansania,13
+2025,892000,Togo,71
+2025,892000,Tschad,28
+2025,892000,Tunesien,1329
+2025,892000,Uganda,22
+2025,892000,Ägypten,387
+2025,892000,Zentralafrikanische Republik,3
+2025,892000,Burundi,17
+2025,892000,Antigua und Barbuda,1
+2025,892000,Barbados,1
+2025,892000,Argentinien,16
+2025,892000,Bahamas,0
+2025,892000,Bolivien,0
+2025,892000,Brasilien,181
+2025,892000,Guyana,0
+2025,892000,Belize,2
+2025,892000,Chile,28
+2025,892000,Dominica,14
+2025,892000,Costa Rica,4
+2025,892000,Dominikanische Republik,60
+2025,892000,Ecuador,22
+2025,892000,El Salvador,6
+2025,892000,Grenada,2
+2025,892000,Guatemala,1
+2025,892000,Haiti,6
+2025,892000,Honduras,9
+2025,892000,Kanada,22
+2025,892000,Kolumbien,169
+2025,892000,Kuba,68
+2025,892000,Mexiko,20
+2025,892000,Nicaragua,9
+2025,892000,Jamaika,47
+2025,892000,Panama,5
+2025,892000,Paraguay,4
+2025,892000,Peru,45
+2025,892000,Suriname,1
+2025,892000,Uruguay,1
+2025,892000,St. Lucia,0
+2025,892000,Venezuela,75
+2025,892000,USA,200
+2025,892000,St. Vincent,0
+2025,892000,St. Kitts und Nevis,0
+2025,892000,Trinidad und Tobago,3
+2025,892000,Jemen,104
+2025,892000,Armenien,168
+2025,892000,Afghanistan,5571
+2025,892000,Bahrain,0
+2025,892000,Aserbaidschan,251
+2025,892000,Bhutan,0
+2025,892000,Myanmar,8
+2025,892000,Georgien,587
+2025,892000,Sri Lanka,108
+2025,892000,Vietnam,245
+2025,892000,"Korea, Volksrepublik",4
+2025,892000,Indien,446
+2025,892000,Indonesien,9
+2025,892000,Irak,3179
+2025,892000,Iran,1252
+2025,892000,Israel,49
+2025,892000,Japan,8
+2025,892000,Kasachstan,138
+2025,892000,Jordanien,138
+2025,892000,Kambodscha,3
+2025,892000,Katar,3
+2025,892000,Kuwait,4
+2025,892000,Laos,0
+2025,892000,Kirgisistan,31
+2025,892000,Libanon,687
+2025,892000,Malediven,0
+2025,892000,Oman,2
+2025,892000,Mongolei,33
+2025,892000,Nepal,23
+2025,892000,Bangladesch,50
+2025,892000,Pakistan,428
+2025,892000,Philippinen,27
+2025,892000,Taiwan,6
+2025,892000,"Korea, Republik",21
+2025,892000,Vereinigte Arabische Emirate,5
+2025,892000,Tadschikistan,80
+2025,892000,Turkmenistan,20
+2025,892000,Saudi-Arabien,17
+2025,892000,Singapur,0
+2025,892000,Syrien,13518
+2025,892000,Thailand,81
+2025,892000,Usbekistan,47
+2025,892000,China,146
+2025,892000,Malaysia,2
+2025,892000,Timor-Leste,0
+2025,892000,Australien,15
+2025,892000,Salomonen,1
+2025,892000,Fidschi,0
+2025,892000,Kiribati,0
+2025,892000,Neuseeland,5
+2025,892000,Papua-Neuguinea,0
+2025,892000,Tonga,0
+2025,892000,Samoa,0
+2025,892000,Mikronesien,0
+2025,892000,Staatenlos,315
+2025,892000,Ungeklärt,1716
+2025,892000,Ohne Angabe,83
+2025,892500,Tatverdächtige insgesamt,2893
+2025,892500,Ausländer,1358
+2025,892500,Deutschland,1535
+2025,892500,Albanien,26
+2025,892500,Bosnien und Herzegowina,43
+2025,892500,Andorra,0
+2025,892500,Belgien,1
+2025,892500,Bulgarien,33
+2025,892500,Dänemark,1
+2025,892500,Estland,1
+2025,892500,Finnland,0
+2025,892500,Frankreich,8
+2025,892500,Kroatien,14
+2025,892500,Slowenien,1
+2025,892500,Griechenland,17
+2025,892500,Irland,1
+2025,892500,Island,0
+2025,892500,Italien,35
+2025,892500,Lettland,4
+2025,892500,Montenegro,2
+2025,892500,Liechtenstein,0
+2025,892500,Litauen,8
+2025,892500,Luxemburg,0
+2025,892500,Nordmazedonien,15
+2025,892500,Malta,0
+2025,892500,Moldau,8
+2025,892500,Monaco,0
+2025,892500,Niederlande,15
+2025,892500,Norwegen,0
+2025,892500,Kosovo,33
+2025,892500,Österreich,5
+2025,892500,Polen,69
+2025,892500,Portugal,6
+2025,892500,Rumänien,86
+2025,892500,Slowakei,4
+2025,892500,San Marino,0
+2025,892500,Schweden,6
+2025,892500,Schweiz,0
+2025,892500,Russische Föderation,19
+2025,892500,Spanien,2
+2025,892500,Türkei,181
+2025,892500,Tschechische Republik,8
+2025,892500,Ungarn,4
+2025,892500,Ukraine,58
+2025,892500,Großbritannien/Nordirland,0
+2025,892500,Belarus,3
+2025,892500,Serbien,27
+2025,892500,Zypern,0
+2025,892500,Algerien,20
+2025,892500,Angola,2
+2025,892500,Eritrea,14
+2025,892500,Äthiopien,1
+2025,892500,Lesotho,0
+2025,892500,Botsuana,0
+2025,892500,Benin,0
+2025,892500,Dschibuti,0
+2025,892500,Cote d'Ivoire,0
+2025,892500,Nigeria,7
+2025,892500,Simbabwe,1
+2025,892500,Gabun,0
+2025,892500,Gambia,7
+2025,892500,Ghana,3
+2025,892500,Mauretanien,1
+2025,892500,Kap Verde,0
+2025,892500,Kenia,0
+2025,892500,Komoren,0
+2025,892500,"Kongo, Republik",2
+2025,892500,"Kongo, Demokratische Republik",1
+2025,892500,Liberia,0
+2025,892500,Libyen,2
+2025,892500,Madagaskar,0
+2025,892500,Mali,1
+2025,892500,Marokko,25
+2025,892500,Mauritius,0
+2025,892500,Mosambik,0
+2025,892500,Niger,0
+2025,892500,Malawi,0
+2025,892500,Sambia,0
+2025,892500,Burkina Faso,0
+2025,892500,Guinea-Bissau,1
+2025,892500,Guinea,8
+2025,892500,Kamerun,3
+2025,892500,Südafrika,1
+2025,892500,Ruanda,0
+2025,892500,Namibia,0
+2025,892500,Sao Tome und Principe,0
+2025,892500,Senegal,0
+2025,892500,Seychellen,0
+2025,892500,Sierra Leone,1
+2025,892500,Somalia,19
+2025,892500,Äquatorialguinea,0
+2025,892500,Sudan,3
+2025,892500,Südsudan,1
+2025,892500,Swasiland,0
+2025,892500,Tansania,0
+2025,892500,Togo,1
+2025,892500,Tschad,0
+2025,892500,Tunesien,32
+2025,892500,Uganda,0
+2025,892500,Ägypten,3
+2025,892500,Zentralafrikanische Republik,0
+2025,892500,Burundi,0
+2025,892500,Antigua und Barbuda,0
+2025,892500,Barbados,0
+2025,892500,Argentinien,0
+2025,892500,Bahamas,0
+2025,892500,Bolivien,0
+2025,892500,Brasilien,2
+2025,892500,Guyana,0
+2025,892500,Belize,0
+2025,892500,Chile,0
+2025,892500,Dominica,0
+2025,892500,Costa Rica,0
+2025,892500,Dominikanische Republik,0
+2025,892500,Ecuador,0
+2025,892500,El Salvador,0
+2025,892500,Grenada,0
+2025,892500,Guatemala,0
+2025,892500,Haiti,0
+2025,892500,Honduras,0
+2025,892500,Kanada,1
+2025,892500,Kolumbien,6
+2025,892500,Kuba,4
+2025,892500,Mexiko,0
+2025,892500,Nicaragua,0
+2025,892500,Jamaika,3
+2025,892500,Panama,0
+2025,892500,Paraguay,0
+2025,892500,Peru,0
+2025,892500,Suriname,1
+2025,892500,Uruguay,0
+2025,892500,St. Lucia,0
+2025,892500,Venezuela,1
+2025,892500,USA,5
+2025,892500,St. Vincent,0
+2025,892500,St. Kitts und Nevis,0
+2025,892500,Trinidad und Tobago,0
+2025,892500,Jemen,4
+2025,892500,Armenien,0
+2025,892500,Afghanistan,98
+2025,892500,Bahrain,0
+2025,892500,Aserbaidschan,2
+2025,892500,Bhutan,0
+2025,892500,Myanmar,0
+2025,892500,Georgien,9
+2025,892500,Sri Lanka,1
+2025,892500,Vietnam,14
+2025,892500,"Korea, Volksrepublik",0
+2025,892500,Indien,5
+2025,892500,Indonesien,0
+2025,892500,Irak,40
+2025,892500,Iran,17
+2025,892500,Israel,0
+2025,892500,Japan,0
+2025,892500,Kasachstan,1
+2025,892500,Jordanien,3
+2025,892500,Kambodscha,0
+2025,892500,Katar,0
+2025,892500,Kuwait,0
+2025,892500,Laos,0
+2025,892500,Kirgisistan,0
+2025,892500,Libanon,11
+2025,892500,Malediven,0
+2025,892500,Oman,0
+2025,892500,Mongolei,0
+2025,892500,Nepal,0
+2025,892500,Bangladesch,0
+2025,892500,Pakistan,3
+2025,892500,Philippinen,0
+2025,892500,Taiwan,0
+2025,892500,"Korea, Republik",1
+2025,892500,Vereinigte Arabische Emirate,0
+2025,892500,Tadschikistan,1
+2025,892500,Turkmenistan,0
+2025,892500,Saudi-Arabien,1
+2025,892500,Singapur,0
+2025,892500,Syrien,180
+2025,892500,Thailand,0
+2025,892500,Usbekistan,0
+2025,892500,China,6
+2025,892500,Malaysia,0
+2025,892500,Timor-Leste,0
+2025,892500,Australien,0
+2025,892500,Salomonen,0
+2025,892500,Fidschi,0
+2025,892500,Kiribati,0
+2025,892500,Neuseeland,0
+2025,892500,Papua-Neuguinea,0
+2025,892500,Tonga,0
+2025,892500,Samoa,0
+2025,892500,Mikronesien,0
+2025,892500,Staatenlos,10
+2025,892500,Ungeklärt,21
+2025,892500,Ohne Angabe,3

@@ -1,0 +1,57 @@
+---
+// Auswahl des Stands einer Grafik, nur in der Ansicht „alles“. Gespeichert wird sofort
+// über redaktion.mjs; danach meldet das Feld „standgeaendert“ mit dem neuen Stand.
+import { texte, type Sprache } from "../i18n";
+import { WAEHLBAR, type Stand } from "../lib/grafiken";
+
+interface Props {
+  sprache: Sprache;
+  slug: string;
+  stand: Stand;
+  beschriftung: string;
+}
+const { sprache, slug, stand, beschriftung } = Astro.props;
+const t = texte(sprache).vorschau;
+---
+
+<select class="wahl" data-slug={slug} data-stand={stand} autocomplete="off" aria-label={beschriftung}>
+  {WAEHLBAR.map((s) => <option value={s} selected={s === stand}>{t[s]}</option>)}
+</select>
+<small class="meldung" role="status"></small>
+
+<script>
+  import { speichere } from "../lib/speichern";
+
+  for (const wahl of document.querySelectorAll<HTMLSelectElement>("select.wahl")) {
+    const meldung = wahl.nextElementSibling as HTMLElement;
+    wahl.addEventListener("change", async () => {
+      const fehler = await speichere(wahl, meldung, "stand", { slug: wahl.dataset.slug, stand: wahl.value });
+      if (fehler) wahl.value = wahl.dataset.stand!;
+      else {
+        wahl.dataset.stand = wahl.value;
+        wahl.dispatchEvent(new CustomEvent("standgeaendert", { bubbles: true, detail: wahl.value }));
+      }
+    });
+  }
+</script>
+
+<style>
+  select {
+    max-width: 100%;
+    padding: 0.4em 0.6em;
+    border: 1px solid var(--linie);
+    border-radius: 8px;
+    font: inherit;
+    font-size: 0.92rem;
+  }
+  .meldung {
+    margin-left: 6px;
+  }
+  .meldung:empty {
+    display: none;
+  }
+  .meldung:global(.fehler) {
+    color: #b3261e;
+    font-weight: 600;
+  }
+</style>

@@ -1,0 +1,445 @@
+---
+import Betrachter from "../components/Betrachter.astro";
+import Notiz from "../components/Notiz.astro";
+import Standwahl from "../components/Standwahl.astro";
+import GrafikKarte from "../components/GrafikKarte.astro";
+import Hinweis from "../components/Hinweis.astro";
+import Teilen from "../components/Teilen.astro";
+import Titel from "../components/Titel.astro";
+import { FEEDBACK, GRAFIK_LIZENZ } from "../einstellungen.mjs";
+import { texte, type Sprache } from "../i18n";
+import { findeThema } from "../inhalte/themen";
+import Basis from "../layouts/Basis.astro";
+import { datum, zelle } from "../lib/format";
+import { csvVon, dateiAdresse, dateienVon, grafikenIn, verwandteGrafiken, WAEHLBAR } from "../lib/grafiken";
+import { adresse } from "../lib/routen";
+import { strukturierteDaten } from "../lib/seo";
+import { VORSCHAU } from "../lib/umgebung";
+
+const ZEILEN = 100;
+
+interface Props {
+  sprache: Sprache;
+  slug: string;
+}
+const { sprache, slug } = Astro.props;
+const t = texte(sprache);
+const g = t.grafik;
+const grafiken = grafikenIn(sprache);
+const grafik = grafiken.find((x) => x.slug === slug)!;
+const inhalt = grafik.texte[sprache]!;
+const dateien = dateienVon(grafik, sprache);
+const { rubrik, bereich, thema } = findeThema(grafik.thema);
+const route = { art: "grafik", slug } as const;
+const seite = new URL(adresse(sprache, route), Astro.site).href;
+const png = dateiAdresse(grafik, dateien.png);
+
+const csv = csvVon(grafik, sprache);
+const [kopf = [], ...zeilen] = csv ?? [];
+const tabelle = zeilen.slice(0, ZEILEN).map((z) => z.map((wert, i) => zelle(sprache, kopf[i]!, wert)));
+const weitere = verwandteGrafiken(slug, sprache);
+const stand = grafik.geaendert ?? grafik.veroeffentlicht ?? grafik.stand;
+const korrekturen = (grafik.korrekturen ?? []).filter((k) => k.grund[sprache]);
+const rubrikAdresse = adresse(sprache, { art: "rubrik", id: rubrik.id });
+const bereichAdresse = adresse(sprache, { art: "bereich", rubrik: rubrik.id, id: bereich.id });
+const host = (url: string) => new URL(url).hostname.replace(/^www\./, "");
+
+const suchtitel = inhalt.seitentitel ?? (sprache === "de" ? grafik.seitentitel : undefined);
+const beschreibung = inhalt.beschreibung ?? ((sprache === "de" && grafik.beschreibung) || inhalt.untertitel);
+const absolut = (pfad: string) => new URL(pfad, Astro.site).href;
+const daten = strukturierteDaten({
+  name: suchtitel ?? inhalt.titel,
+  beschreibung,
+  sprache,
+  seite,
+  bild: absolut(png),
+  csv: dateien.csv && absolut(dateiAdresse(grafik, dateien.csv)),
+  herausgeber: t.seite.name,
+  quelle: inhalt.quelle,
+  quellenLinks: [...new Set(grafik.quellen.flatMap((q) => q.links))],
+  pfad: [
+    { name: rubrik.texte[sprache].titel, adresse: absolut(rubrikAdresse) },
+    { name: bereich.texte[sprache].titel, adresse: absolut(bereichAdresse) },
+    { name: inhalt.titel, adresse: seite },
+  ],
+  lizenz: GRAFIK_LIZENZ?.url[sprache],
+});
+---
+
+<Basis
+  sprache={sprache}
+  route={route}
+  titel={suchtitel ?? inhalt.titel}
+  titelAllein={!!suchtitel}
+  beschreibung={beschreibung}
+  daten={daten}
+  bild={{ adresse: dateiAdresse(grafik, dateien.teilen), alt: inhalt.titel }}
+>
+  <article class="huelle">
+    <nav class="pfad" aria-label="Breadcrumb">
+      <a href={rubrikAdresse}>{rubrik.texte[sprache].titel}</a>
+      <span aria-hidden="true">•</span>
+      <a href={bereichAdresse}>{bereich.texte[sprache].titel}</a>
+      <span aria-hidden="true">•</span>
+      <a href={`${bereichAdresse}#${thema.id}`}>{thema.texte[sprache].titel}</a>
+    </nav>
+
+    {suchtitel && <p class="stichzeile">{suchtitel}</p>}
+    <h1>{inhalt.titel}</h1>
+    <p class="unter">{inhalt.untertitel}</p>
+
+    {
+      grafik.entwurf && (
+        <div class="hinweiskasten standkasten" data-stand={grafik.status}>
+          <Standwahl sprache={sprache} slug={slug} stand={grafik.status} beschriftung={t.vorschau.stand} />
+          {WAEHLBAR.map((s) => <span data-fuer={s}>{t.vorschau.hinweise[s]}</span>)}
+          {!csv && <span>{t.vorschau.nurBild}</span>}
+        </div>
+      )
+    }
+
+    <Notiz art="grafik" id={slug} />
+
+    <figure style={`--bildbreite: ${grafik.breite / 2}px`}>
+      <a href={png} title={g.vergroessern} data-vergroessern>
+        <img
+          src={dateiAdresse(grafik, dateien.svg ?? dateien.png)}
+          alt={`${inhalt.titel}. ${inhalt.untertitel}`}
+          width={grafik.breite / 2}
+          height={grafik.hoehe / 2}
+          fetchpriority="high"
+        />
+      </a>
+      <figcaption>
+        <a class="knopf" href={png} data-vergroessern>{g.vergroessern}</a>
+      </figcaption>
+    </figure>
+    <Betrachter sprache={sprache} />
+
+    <div class="aktionen">
+      <details class="teilen-kasten">
+        <summary class="knopf haupt">{g.teilen}</summary>
+        <div class="tafel">
+          <Teilen
+            sprache={sprache}
+            titel={inhalt.titel}
+            seite={seite}
+            bild={new URL(png, Astro.site).href}
+            bildPfad={png}
+            dateiname={dateien.png}
+            breite={grafik.breite}
+            hoehe={grafik.hoehe}
+            stand={stand}
+          />
+        </div>
+      </details>
+      <span class="laden">
+        <span class="leise klein">{g.herunterladen}:</span>
+        <a class="knopf" href={png} download>{g.bildPng}</a>
+        {dateien.svg && <a class="knopf" href={dateiAdresse(grafik, dateien.svg)} download>{g.bildSvg}</a>}
+        {dateien.csv && <a class="knopf" href={dateiAdresse(grafik, dateien.csv)} download>{g.daten}</a>}
+      </span>
+    </div>
+
+    <div class="schmal text">
+      <section>
+        <Titel>{g.hinweise}</Titel>
+        <ul>
+          {inhalt.hinweise.map((h) => <li><Hinweis sprache={sprache} text={h} /></li>)}
+        </ul>
+        {/* Die genaue Angabe mit Tabelle und Lizenz steht auf der Grafik und unter „Daten weiterverwenden“ */}
+        <p>
+          <strong>{grafik.quellen.length > 1 ? g.quellen : g.quelle}:</strong>{" "}
+          {grafik.quellen.map((q, i) => (
+            <>
+              {i > 0 && "; "}
+              {q.datenseite ? <a href={q.datenseite} rel="noopener">{q.anbieter}</a> : q.anbieter}
+            </>
+          ))}
+        </p>
+        {grafik.quellen.map((q) => q.pflichthinweis && <p class="leise klein" lang="en">{q.pflichthinweis}</p>)}
+        <p class="leise klein">
+          {
+            grafik.veroeffentlicht
+              ? `${g.veroeffentlicht}: ${datum(sprache, grafik.veroeffentlicht)}${grafik.geaendert ? ` · ${g.geaendert}: ${datum(sprache, grafik.geaendert)}` : ""}`
+              : `${g.stand}: ${datum(sprache, grafik.stand)}`
+          }
+        </p>
+        {
+          korrekturen.length > 0 && (
+            <>
+              <p class="klein"><strong>{g.korrekturen}</strong></p>
+              <ul class="leise klein">
+                {korrekturen.map((k) => <li>{datum(sprache, k.datum)}: {k.grund[sprache]}</li>)}
+              </ul>
+            </>
+          )
+        }
+        {
+          FEEDBACK && (
+            <p>
+              <a href={`${adresse(sprache, { art: "feedback" })}?seite=${encodeURIComponent(adresse(sprache, route))}`}>
+                {t.feedback.zurGrafik}
+              </a>
+            </p>
+          )
+        }
+      </section>
+    </div>
+
+    {csv ? (
+      <section class="daten">
+        <Titel>{g.datenTitel}</Titel>
+        <details>
+          <summary>{g.tabelleZeigen}</summary>
+          <p class="leise klein">
+            {g.tabelleRundung}
+            {zeilen.length > ZEILEN && ` ${g.tabelleAuszug(ZEILEN, zeilen.length)}`}{" "}
+            <a href={dateiAdresse(grafik, dateien.csv!)} download>{g.csvLaden}</a>
+          </p>
+          <div class="rollen" tabindex="0" role="region" aria-label={g.datenTitel}>
+            <table>
+              <thead>
+                <tr>{kopf.map((k) => <th scope="col">{k}</th>)}</tr>
+              </thead>
+              <tbody>
+                {
+                  tabelle.map((z) => (
+                    <tr>
+                      {z.map((feld) => (
+                        <td class={feld.zahl ? "zahl" : undefined}>{feld.text}</td>
+                      ))}
+                    </tr>
+                  ))
+                }
+              </tbody>
+            </table>
+          </div>
+        </details>
+        <details class="weiter">
+          <summary>{g.weiterverwenden}</summary>
+          <p>{g.weiterverwendenText}</p>
+          <p><strong>{g.quellenangabe}:</strong> {inhalt.quelle}</p>
+          <ul>
+            {grafik.quellen.map((q) => (
+              <li>
+                <strong>{q.anbieter}:</strong> {[q.lizenz, ...q.bedingungen].join("; ")}
+                {q.links.map((url) => (
+                  <>
+                    {" · "}
+                    <a href={url} rel="noopener">{host(url)}</a>
+                  </>
+                ))}
+              </li>
+            ))}
+          </ul>
+        </details>
+      </section>
+    ) : (
+      <section class="daten">
+        <Titel>{g.datenTitel}</Titel>
+        <p>{g.ohneDaten(grafik.ohneDaten.map((q) => q.anbieter))}</p>
+      </section>
+    )}
+
+    <div class="schmal text">
+      {
+        (GRAFIK_LIZENZ || VORSCHAU) && (
+          <section>
+            <Titel>{g.nutzung}</Titel>
+            {GRAFIK_LIZENZ ? (
+              <p>
+                {g.nutzungLizenz} <a href={GRAFIK_LIZENZ.url[sprache]}>{GRAFIK_LIZENZ.name}</a>. {g.nutzungAnbieter}
+              </p>
+            ) : (
+              <p class="hinweiskasten">{t.vorschau.lizenzOffen}</p>
+            )}
+          </section>
+        )
+      }
+    </div>
+
+    {
+      weitere.length > 0 && (
+        <section class="weitere">
+          <Titel>{g.weitere}</Titel>
+          <ul class="gitter">
+            {weitere.map((x) => (
+              <GrafikKarte sprache={sprache} grafik={x} />
+            ))}
+          </ul>
+        </section>
+      )
+    }
+  </article>
+</Basis>
+
+<script>
+  document.addEventListener("standgeaendert", (e) => {
+    document.querySelector<HTMLElement>(".standkasten")!.dataset.stand = (e as CustomEvent<string>).detail;
+  });
+</script>
+
+<style>
+  .standkasten {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 14px;
+  }
+  /* nur der Hinweis zum gewählten Stand */
+  .standkasten [data-fuer] {
+    display: none;
+  }
+  .standkasten[data-stand="freigegeben"] [data-fuer="freigegeben"],
+  .standkasten[data-stand="bearbeitung"] [data-fuer="bearbeitung"],
+  .standkasten[data-stand="entwurf"] [data-fuer="entwurf"],
+  .standkasten[data-stand="intern"] [data-fuer="intern"] {
+    display: inline;
+  }
+  article {
+    padding-block: 24px 56px;
+  }
+  .pfad {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 10px;
+    margin-bottom: 12px;
+    font-size: 0.88rem;
+  }
+  .pfad a {
+    padding-block: 6px;
+  }
+  .pfad span {
+    color: var(--akzent);
+  }
+  h1 {
+    max-width: 900px;
+  }
+  .stichzeile {
+    margin-bottom: 4px;
+    color: var(--text-leise);
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+  .unter {
+    max-width: 820px;
+    color: var(--text-leise);
+    font-size: 1.1rem;
+  }
+  /* nie breiter als gezeichnet, sonst würde die Schrift schmaler Grafiken zu groß */
+  figure {
+    --innen: clamp(2px, 1vw, 14px);
+    max-width: calc(var(--bildbreite) + 2 * var(--innen) + 2px);
+    margin: 24px 0 0;
+    padding: var(--innen);
+    border: 1px solid var(--linie);
+    border-radius: 14px;
+    background: #fff;
+  }
+  figure a:has(img) {
+    display: block;
+    cursor: zoom-in;
+  }
+  figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  figcaption {
+    display: none;
+    justify-content: center;
+    padding: 8px;
+  }
+  /* auf schmalen Bildschirmen ist die Schrift in der Grafik klein */
+  @media (max-width: 900px) {
+    figcaption {
+      display: flex;
+    }
+  }
+  .aktionen {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 12px 20px;
+    margin: 16px 0 40px;
+  }
+  .teilen-kasten[open] {
+    flex-basis: 100%;
+  }
+  .teilen-kasten > summary {
+    list-style: none;
+  }
+  .teilen-kasten > summary::-webkit-details-marker {
+    display: none;
+  }
+  .teilen-kasten > summary::after {
+    content: "▾";
+  }
+  .teilen-kasten[open] > summary::after {
+    content: "▴";
+  }
+  .tafel {
+    max-width: 760px;
+    margin-top: 12px;
+    padding: 18px;
+    border: 1px solid var(--linie);
+    border-radius: 14px;
+    background: var(--flaeche);
+  }
+  .laden {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  @media (max-width: 640px) {
+    h1 {
+      font-size: 1.4rem;
+    }
+    .unter {
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+    figure {
+      margin-top: 12px;
+    }
+    .teilen-kasten {
+      flex-basis: 100%;
+    }
+    .teilen-kasten > summary {
+      display: flex;
+      justify-content: center;
+    }
+    .tafel {
+      padding: 14px;
+    }
+    .laden {
+      display: grid;
+      grid-template-columns: 1fr;
+      width: 100%;
+    }
+    .laden .knopf {
+      justify-content: center;
+    }
+  }
+  .text section {
+    margin-bottom: 40px;
+  }
+  .daten {
+    margin-bottom: 40px;
+  }
+  .daten summary {
+    padding-block: 8px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  .weiter {
+    margin-top: 8px;
+  }
+  .weiter li {
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+  }
+</style>

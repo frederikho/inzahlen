@@ -1,0 +1,10 @@
+kennung,erhebung,gruppe,delikt,quote_deutsch,quote_auslaendisch,abgesichert
+gewalt2007,KFN 2007/08,Jugendliche,Gewalt insgesamt,19.3661,28.0748,keine Angabe
+gewalt2015,KFN 2015,Jugendliche,Gewalt insgesamt,13.0893,25.9577,keine Angabe
+gewalt2017,KFN 2017,Jugendliche,Gewalt insgesamt,14.0963,26.3807,ja
+gewalt2024,KFN 2024,Jugendliche,Gewalt insgesamt,8.5696,20.3148,ja
+raub2007,KFN 2007/08,Jugendliche,Raub,36.1053,41.9658,keine Angabe
+schwer2007,KFN 2007/08,Jugendliche,schwere Körperverletzung,38.9838,38.4074,keine Angabe
+leicht2007,KFN 2007/08,Jugendliche,leichte Körperverletzung,14.9411,23.162,keine Angabe
+bochum,Bochum 1998,Erwachsene,"Diebstahl, Raub, Körperverletzung",29.8,34.2,nein
+mansel,Mansel/Albrecht 2003,Erwachsene,"verschiedene, auch Eigentum",38.6,52.0,mit Kontrollen nein

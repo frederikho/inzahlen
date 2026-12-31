@@ -1,0 +1,275 @@
+# Katalog der Grafiken auf der Website.
+#
+# name     Dateiname in output/charts (ohne Endung)
+# slug     Adresse auf der Website: /grafiken/<slug>/. Nach der Veröffentlichung
+#          nicht mehr ändern, sonst brechen geteilte Links.
+# thema    Kennung aus src/inhalte/themen.ts
+# quellen  Kennungen aus data/lizenzen.toml: alles, was in der Grafik oder ihrer
+#          CSV-Datei steckt. Hat eine davon bei „auszuege“ nicht „ja“, erscheint
+#          die Grafik nur als Bild, ohne CSV, Tabelle und SVG.
+# titel    optional: ersetzt auf der Website den Titel der Grafik
+# seitentitel   Titel für Suchmaschinen und Browser-Reiter, steht auch über der
+#          Überschrift; höchstens 75 Zeichen, mit den Wörtern, nach denen man sucht
+# beschreibung  Text unter dem Suchtreffer, 70–160 Zeichen, ohne Befunde, die
+#          sich mit neuen Daten ändern
+# status   optional, wählbar auf jeder Grafikseite der Ansicht „alles“ und auf /redaktion/:
+#          "freigegeben"  zur Veröffentlichung freigegeben; nur solche Grafiken
+#                         veröffentlicht website.py, und nur sie erscheinen in der
+#                         Ansicht „wie veröffentlicht“ (localhost:4322)
+#          "bearbeitung"  unter Bearbeitung
+#          "intern"       soll nicht veröffentlicht werden
+#          Ohne Angabe: erster Entwurf. Ohne Wirkung, sobald sie veröffentlicht ist.
+# start    optional: auf der Startseite zeigen (kleinste Zahl zuerst)
+# nur_im_artikel  optional: true, wenn die Grafik nur in einem Artikel stehen soll. Ihre
+#          Seite gibt es weiter, sie fehlt aber in Übersichten, auf der Startseite
+#          und unter „Das könnte Sie auch interessieren“.
+# stichworte  optional: zusätzliche Suchwörter, etwa Straftaten, die nur auf der
+#          Grafik stehen. Länder und Straftaten aus der CSV findet die Suche selbst.
+# verwandt  optional: Adressen (slug) eng verwandter Grafiken. Sie stehen unter
+#          „Das könnte Sie auch interessieren“ zuerst, in dieser Reihenfolge. Eine
+#          Verknüpfung gilt in beide Richtungen; es genügt, sie einmal einzutragen.
+#          Den Rest bis drei füllt die Website nach Thema, Ländern und Straftaten.
+#
+# Die Reihenfolge hier ist die Reihenfolge innerhalb eines Themas.
+
+[[grafik]]
+name = "07_anteil_deutsche_nichtdeutsche"
+slug = "anteil-deutsche-und-auslaender"
+seitentitel = "Anteil ausländischer Tatverdächtiger in Deutschland 2025"
+beschreibung = "Anteil der Deutschen und Ausländer an den Tatverdächtigen mit Wohnsitz in Deutschland, verglichen mit ihrem Anteil an der Bevölkerung."
+thema = "anteile"
+quellen = ["bka_pks"]
+verwandt = ["ueberrepraesentation-schrittweise", "opfer-von-straftaten", "von-1000-tatverdaechtigen"]
+status = "freigegeben"
+
+[[grafik]]
+name = "09_von_1000_tatverdaechtigen"
+slug = "von-1000-tatverdaechtigen"
+seitentitel = "Wer sind die Tatverdächtigen in Deutschland? Von 1.000 Personen"
+beschreibung = "Alle Tatverdächtigen 2025 auf 1.000 heruntergerechnet: Deutsche und Ausländer aus Europa, dem Nahen Osten und anderen Regionen."
+thema = "anteile"
+quellen = ["bka_pks", "destatis"]
+verwandt = ["anteil-deutsche-und-auslaender", "rate-und-anteil"]
+status = "freigegeben"
+
+[[grafik]]
+name = "10_haeufigkeit_gegen_anteil"
+slug = "rate-und-anteil"
+seitentitel = "Kriminalitätsrate und Anteil je Staatsbürgerschaft in Deutschland"
+beschreibung = "Gefährliche Körperverletzung 2025: Kriminalitätsrate je Staatsbürgerschaft und Anteil an allen Tatverdächtigen."
+thema = "anteile"
+quellen = ["bka_pks", "destatis"]
+status = "freigegeben"
+
+[[grafik]]
+name = "06_ueberrepraesentation_schrittweise"
+slug = "ueberrepraesentation-schrittweise"
+seitentitel = "Sind Ausländer in Deutschland krimineller? Raten im Vergleich"
+beschreibung = "Wie stark Ausländer unter Tatverdächtigen überrepräsentiert sind, hängt von der Rechnung ab. Vergleich für 2025."
+thema = "einordnung"
+quellen = ["bka_pks"]
+verwandt = ["alters-und-geschlechtsbereinigte-raten"]
+status = "freigegeben"
+
+[[grafik]]
+name = "05_ansaessige_alters_geschlechtsbereinigt"
+slug = "alters-und-geschlechtsbereinigte-raten"
+seitentitel = "Ausländerkriminalität in Deutschland: um Alter und Geschlecht bereinigt"
+beschreibung = "Tatverdächtige mit Wohnsitz in Deutschland je 100.000 Einwohner, 2009–2025, bereinigt um Alter und Geschlecht."
+stichworte = ["Straftaten gegen das Leben", "Raub", "Körperverletzung"]
+thema = "einordnung"
+quellen = ["bka_pks"]
+verwandt = ["ueberrepraesentation-schrittweise", "altersaufbau", "einkommen-und-verdachtsrate"]
+status = "freigegeben"
+start = 1
+
+[[grafik]]
+name = "11_altersaufbau"
+slug = "altersaufbau"
+seitentitel = "Altersaufbau von Deutschen und Ausländern in Deutschland"
+beschreibung = "Anteil der Altersgruppen nach Geschlecht, Ende 2025: Deutsche im Vergleich mit anderen Staatsbürgerschaften."
+thema = "einordnung"
+quellen = ["destatis"]
+verwandt = ["alters-und-geschlechtsbereinigte-raten"]
+status = "freigegeben"
+start = 2
+
+[[grafik]]
+name = "56_deutsche_nach_alter_und_geschlecht"
+slug = "deutsche-nach-alter-und-geschlecht"
+seitentitel = "Kriminalität in Deutschland: Deutsche nach Alter und Geschlecht"
+beschreibung = "Wie viele von 1.000 deutschen Jungen, Mädchen, Männern und Frauen die Polizei als Tatverdächtige ermittelt, je Altersgruppe."
+stichworte = ["Jugendkriminalität", "Jugendliche", "Kinder", "Männer", "Frauen", "Alter", "Geschlecht"]
+thema = "einordnung"
+quellen = ["bka_pks"]
+verwandt = ["straftaten-der-deutschen-nach-alter", "altersaufbau", "alters-und-geschlechtsbereinigte-raten"]
+status = "freigegeben"
+
+[[grafik]]
+name = "59_deutsche_nach_straftat_und_alter"
+slug = "straftaten-der-deutschen-nach-alter"
+seitentitel = "Straftaten in Deutschland: Deutsche nach Alter und Geschlecht"
+beschreibung = "Diebstahl, Körperverletzung, Betrug und Drogen: Tatverdächtige je 1.000 Deutsche nach Alter und Geschlecht."
+stichworte = ["Jugendkriminalität", "Jugendliche", "Ladendiebstahl", "Männer", "Frauen", "Alter", "Geschlecht"]
+thema = "einordnung"
+quellen = ["bka_pks"]
+status = "freigegeben"
+
+[[grafik]]
+name = "48_maenner_und_frauen_nach_land"
+slug = "maenner-und-frauen-nach-staatsangehoerigkeit"
+seitentitel = "Männer und Frauen unter Ausländern in Deutschland nach Herkunftsland"
+beschreibung = "Wie viele Männer, wie viele Frauen? Anteile für 14 Staatsbürgerschaften und Deutsche in Deutschland, Ende 2025."
+stichworte = ["Geschlecht", "Bevölkerung", "Herkunftsländer"]
+thema = "einordnung"
+quellen = ["destatis"]
+verwandt = ["altersaufbau"]
+status = "freigegeben"
+
+[[grafik]]
+name = "26_einkommen_zusammenhang"
+slug = "einkommen-und-verdachtsrate"
+seitentitel = "Einkommen und Kriminalität von Ausländern in Deutschland"
+beschreibung = "Kriminalitätsrate bei Körperverletzung 2025 und mittlerer Lohn je Staatsbürgerschaft: Zusammenhang und Streuung."
+thema = "einordnung"
+quellen = ["bka_pks", "destatis", "arbeitsagentur"]
+verwandt = ["algerier-und-aegypter", "alters-und-geschlechtsbereinigte-raten", "westliche-auslaender"]
+start = 5
+status = "freigegeben"
+
+[[grafik]]
+name = "51_algerier_und_aegypter"
+slug = "algerier-und-aegypter"
+seitentitel = "Algerier und Ägypter in Deutschland: Kriminalität, Lohn, Bildung"
+beschreibung = "Zwei Gruppen aus Nordafrika im Vergleich zu Deutschen: Kriminalitätsrate, Anteil junger Männer, Arbeitslose, Lohn und Studienabschluss."
+thema = "staatsangehoerigkeiten"
+quellen = ["bka_pks", "destatis", "arbeitsagentur"]
+verwandt = ["einkommen-und-verdachtsrate"]
+status = "freigegeben"
+
+[[grafik]]
+name = "12_westliche_laender"
+slug = "westliche-auslaender"
+seitentitel = "Kriminalität westlicher Ausländer in Deutschland 2023–2025"
+beschreibung = "Kriminalitätsraten in Deutschland: Menschen aus Westeuropa, den USA, Kanada und Australien im Vergleich zu Deutschen."
+thema = "staatsangehoerigkeiten"
+quellen = ["bka_pks", "destatis"]
+verwandt = ["westliche-auslaender-sachbeschaedigung", "opfer-und-verdacht-nach-staatsangehoerigkeit"]
+status = "freigegeben"
+start = 6
+
+[[grafik]]
+name = "49_westliche_laender_sachbeschaedigung"
+slug = "westliche-auslaender-sachbeschaedigung"
+seitentitel = "Sachbeschädigung: westliche Ausländer in Deutschland 2023–2025"
+beschreibung = "Tatverdächtige bei Sachbeschädigung: Menschen aus Westeuropa, den USA, Kanada und Australien im Vergleich zu Deutschen."
+thema = "staatsangehoerigkeiten"
+quellen = ["bka_pks", "destatis"]
+verwandt = ["westliche-auslaender"]
+status = "freigegeben"
+
+[[grafik]]
+name = "45_verurteilte_nach_straftat"
+slug = "verurteilte-und-tatverdaechtige-nach-straftat"
+seitentitel = "Ausländer unter Verurteilten und Tatverdächtigen in Deutschland"
+beschreibung = "Anteil der Ausländer unter Tatverdächtigen und rechtskräftig Verurteilten im Vergleich, insgesamt und für sechs Straftaten."
+stichworte = ["Verurteilung", "Strafverfolgung", "Diebstahl", "Raub", "Körperverletzung", "Vergewaltigung"]
+thema = "einordnung"
+quellen = ["bka_pks", "destatis_strafverfolgung"]
+verwandt = ["anteil-deutsche-und-auslaender"]
+status = "freigegeben"
+
+[[grafik]]
+name = "32_opfer_nach_straftat"
+slug = "opfer-von-straftaten"
+seitentitel = "Ausländer als Opfer von Straftaten in Deutschland 2023–2025"
+beschreibung = "Wie oft Ausländer im Vergleich zu Deutschen Opfer von Mord, Körperverletzung, Raub und Sexualdelikten werden."
+thema = "opfer"
+quellen = ["bka_pks", "destatis"]
+verwandt = ["opfer-und-verdacht-nach-staatsangehoerigkeit", "weibliche-opfer"]
+status = "freigegeben"
+
+[[grafik]]
+name = "33_opfer_gegen_verdacht"
+slug = "opfer-und-verdacht-nach-staatsangehoerigkeit"
+seitentitel = "Opfer von Körperverletzung in Deutschland nach Staatsbürgerschaft"
+beschreibung = "Opfer- und Kriminalitätsraten bei Körperverletzung 2025 je Staatsbürgerschaft im Vergleich zu Deutschen."
+thema = "opfer"
+quellen = ["bka_pks", "destatis"]
+verwandt = ["opfer-von-straftaten"]
+status = "freigegeben"
+
+[[grafik]]
+name = "31_opfer_frauen"
+slug = "weibliche-opfer"
+seitentitel = "Gewalt gegen ausländische Frauen in Deutschland 2025"
+beschreibung = "Weibliche Opfer je Einwohnerin: ausländische im Vergleich zu deutschen Frauen, etwa bei häuslicher Gewalt."
+thema = "opfer"
+quellen = ["bka_lagebild", "bka_pks"]
+verwandt = ["opfer-von-straftaten", "opfer-und-verdacht-nach-staatsangehoerigkeit", "dunkelfeld-anzeigen"]
+status = "freigegeben"
+
+[[grafik]]
+name = "24_gleiche_herkunft_deutschland_usa"
+slug = "gleiche-herkunft-deutschland-und-usa"
+seitentitel = "Kriminalität nach Religion des Herkunftslands: Deutschland und USA"
+beschreibung = "Einwanderer aus muslimisch und christlich geprägten Ländern in Deutschland und den USA, jeweils im Vergleich zu Einheimischen."
+thema = "staatsangehoerigkeiten"
+quellen = ["bka_pks", "destatis", "us_census", "pew_religion"]
+verwandt = ["algerier-und-aegypter", "rate-und-anteil", "ueberrepraesentation-schrittweise"]
+start = 4
+status = "freigegeben"
+
+[[grafik]]
+name = "41_dunkelfeld_faktor"
+slug = "dunkelfeld-faktor"
+seitentitel = "Anzeigeverhalten in Deutschland: Herkunft des Täters"
+beschreibung = "Befragungen: Wie viel häufiger Opfer und Zeugen eine Tat anzeigen, wenn der Täter als Ausländer gilt."
+stichworte = ["Dunkelfeld", "Anzeige"]
+thema = "dunkelfeld"
+quellen = ["kfn_anzeige", "gutachten_gewalt_2018", "mansel_albrecht_2003", "schwind_2001"]
+status = "freigegeben"
+
+[[grafik]]
+name = "38_dunkelfeld_anzeigen"
+slug = "dunkelfeld-anzeigen"
+seitentitel = "Anzeigen in Deutschland: ausländische und deutsche Täter"
+beschreibung = "Wie viel Prozent der erlebten Taten Opfer und Zeugen anzeigen, je nach Herkunft des Täters. Befragungen in Deutschland."
+stichworte = ["Dunkelfeld", "Anzeige"]
+thema = "dunkelfeld"
+quellen = ["kfn_anzeige", "gutachten_gewalt_2018", "mansel_albrecht_2003", "schwind_2001"]
+verwandt = ["dunkelfeld-faktor", "verurteilte-und-tatverdaechtige-nach-straftat"]
+start = 3
+status = "freigegeben"
+
+[[grafik]]
+name = "54_auslaender_im_kaiserreich"
+slug = "auslaender-im-kaiserreich"
+seitentitel = "Ausländer und Kriminalität in Deutschland im Kaiserreich"
+beschreibung = "Verurteilte je 1.000 Einwohner im Deutschen Reich 1885 bis 1910: Ausländer und Deutsche im Vergleich."
+stichworte = ["Kaiserreich", "Geschichte", "Verurteilte", "Deutsches Reich"]
+thema = "geschichte"
+quellen = ["reichsstatistik"]
+status = "freigegeben"
+
+[[grafik]]
+name = "57_straftaten_im_kaiserreich"
+slug = "mehr-betrug-mehr-schlaegereien"
+seitentitel = "Betrug, Sachbeschädigung, Körperverletzung in Deutschland"
+beschreibung = "Verurteilte je 100.000 strafmündige Zivilpersonen nach vier Straftaten. Welcher Zeitraum gemeint ist, zeigen die Achsen."
+stichworte = ["Kaiserreich", "Geschichte", "Verurteilte", "Betrug", "Sachbeschädigung", "Urkundenfälschung", "Gefährliche Körperverletzung"]
+thema = "geschichte"
+quellen = ["reichsstatistik"]
+verwandt = ["verurteilte-nach-straftat-seit-2007", "auslaender-im-kaiserreich", "verurteilte-und-tatverdaechtige-nach-straftat"]
+status = "freigegeben"
+
+[[grafik]]
+name = "58_straftaten_seit_2007"
+slug = "verurteilte-nach-straftat-seit-2007"
+seitentitel = "Verurteilte in Deutschland seit 2007: Betrug, Körperverletzung"
+beschreibung = "Verurteilte je 100.000 Strafmündige in Deutschland seit 2007, nach vier Straftaten. Zahlen des Statistischen Bundesamts."
+stichworte = ["Verurteilte", "Betrug", "Sachbeschädigung", "Urkundenfälschung", "Gefährliche Körperverletzung"]
+thema = "entwicklung"
+quellen = ["destatis", "destatis_strafverfolgung", "destatis_strafverfolgung_baende"]
+verwandt = ["mehr-betrug-mehr-schlaegereien", "verurteilte-und-tatverdaechtige-nach-straftat"]
+status = "freigegeben"

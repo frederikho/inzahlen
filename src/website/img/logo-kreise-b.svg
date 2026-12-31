@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 332 40" width="332" height="40" fill="none">
+  
+  <g transform="translate(0, 4)">
+    <circle cx="4.8" cy="27.2" r="4.8" fill="#0F2537" opacity="0.55" />
+    <circle cx="11.5" cy="6.6" r="6.6" fill="#0F2537" opacity="0.85" />
+    <circle cx="23.6" cy="18.5" r="8.4" fill="#1B9E77" />
+  </g>
+
+  
+  <text x="44" y="27.5" font-family="&#39;IBM Plex Sans&#39;, &#39;Inter&#39;, -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="22" letter-spacing="-0.02em" fill="#0F2537">
+    <tspan font-weight="700">Migration</tspan>
+    <tspan font-weight="400" fill="#334E68" dx="4">in Zahlen</tspan>
+  </text>
+</svg>

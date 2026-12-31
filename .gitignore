@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+.~lock.*
+
+# Downloads und Ergebnisse; lassen sich neu laden bzw. erzeugen
+data/raw/
+data/cache/
+output/
+
+# Weitergabe ungeklärt (siehe DATENQUELLEN.md); erzeugt erheben.py
+data/processed/herkunftsland_unfrei.csv
+data/processed/muslimanteil.csv
+data/processed/toetungsrate_seit_1873.csv
+data/processed/wahrnehmung_zuwanderung.csv
+
+# Website: installierte Pakete und gebaute Seiten
+src/website/node_modules/
+src/website/.astro/
+src/website/dist/
+src/website/dist-vorschau/
+src/website/dist-englisch/

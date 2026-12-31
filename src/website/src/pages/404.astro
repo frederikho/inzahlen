@@ -1,0 +1,34 @@
+---
+// GitHub Pages zeigt für alle unbekannten Adressen diese eine Seite.
+import Kreise from "../components/Kreise.astro";
+import { standardSprache, texte } from "../i18n";
+import Basis from "../layouts/Basis.astro";
+import { adresse } from "../lib/routen";
+
+const t = texte(standardSprache);
+---
+
+<Basis sprache={standardSprache} titel={t.fehler.titel} nichtIndexieren>
+  <div class="huelle abschnitt fehler">
+    <Kreise lage={3} class="bild" />
+    <h1>{t.fehler.titel}</h1>
+    <p>{t.fehler.text}</p>
+    <p>
+      <a class="knopf haupt" href={adresse(standardSprache, { art: "grafiken" })}>{t.nav.grafiken}</a>
+      <a class="knopf" href={adresse(standardSprache, { art: "start" })}>{t.nav.start}</a>
+    </p>
+  </div>
+</Basis>
+
+<style>
+  .fehler {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .fehler :global(.bild) {
+    width: 200px;
+    margin-bottom: 24px;
+  }
+</style>

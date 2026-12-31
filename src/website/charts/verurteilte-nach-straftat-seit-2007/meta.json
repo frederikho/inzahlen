@@ -1,0 +1,130 @@
+{
+  "slug": "verurteilte-nach-straftat-seit-2007",
+  "name": "58_straftaten_seit_2007",
+  "stand": "2026-12-31",
+  "veroeffentlicht": "2026-12-31",
+  "breite": 1700,
+  "hoehe": 1452,
+  "vorschau": {
+    "breite": 1100,
+    "hoehe": 683
+  },
+  "ausschnitt": [
+    0.1962,
+    0.9234
+  ],
+  "masse": {
+    "en": {
+      "breite": 1700,
+      "hoehe": 1484,
+      "vorschau": {
+        "breite": 1100,
+        "hoehe": 734
+      },
+      "ausschnitt": [
+        0.1331,
+        0.8984
+      ]
+    }
+  },
+  "texte": {
+    "de": {
+      "titel": "Weniger Betrug, weniger Sachbeschädigung, weniger Schlägereien",
+      "untertitel": "Verurteilte je 100.000 strafmündige Einwohner, Deutschland 2007 bis 2025.",
+      "hinweise": [
+        "Weniger Verurteilte heißt nicht ebenso viel weniger Taten. Verurteilungen hängen auch davon ab, was angezeigt, aufgeklärt und angeklagt wird. Bei gefährlicher und schwerer Körperverletzung ging die Zahl der Tatverdächtigen bei der Polizei seit 2009 viel weniger zurück als die der Verurteilten.",
+        "Bei gefährlicher Körperverletzung lag der niedrigste Wert 2022 (21,7 je 100.000); seither stieg er auf 24,0. Urkundenfälschung schwankt stark: 41 je 100.000 im Jahr 2022.",
+        "Die Reihe beginnt 2007, weil die Statistik seitdem alle Bundesländer umfasst. Strafmündig ist man ab 14 Jahren. Betrug: § 263 StGB, ohne Untreue und Erschleichen von Leistungen. Urkundenfälschung: §§ 267 bis 281 StGB. Sachbeschädigung: §§ 303 bis 305a StGB."
+      ],
+      "quelle": "Statistisches Bundesamt (Destatis), Strafverfolgung 2007–2025 (Fachserie 10 Reihe 3, Statistische Berichte) und Bevölkerungsfortschreibung; eigene Berechnung."
+    },
+    "en": {
+      "titel": "Less fraud, less property damage, fewer brawls",
+      "untertitel": "People convicted per 100,000 residents of criminally responsible age, Germany, 2007 to 2025.",
+      "hinweise": [
+        "Fewer convictions do not mean an equally large drop in offences. Convictions also depend on what is reported, solved and brought to trial. For aggravated assault, the number of suspects recorded by the police has fallen much less since 2009 than the number of people convicted.",
+        "The lowest value for aggravated assault was in 2022 (21.7 per 100,000); since then it has risen to 24.0. Forgery of documents fluctuates strongly: 41 per 100,000 in 2022.",
+        "The series starts in 2007 because the statistics have covered all federal states since then. The age of criminal responsibility is 14. Fraud: section 263 of the Criminal Code (StGB), excluding breach of trust and obtaining services by deception. Forgery of documents: sections 267 to 281. Property damage: sections 303 to 305a."
+      ],
+      "quelle": "Federal Statistical Office of Germany (Destatis), Strafverfolgung (convictions) 2007–2025 (Fachserie 10 Reihe 3, Statistische Berichte) and Bevölkerungsfortschreibung (population estimates); own calculation.",
+      "adresse": "convictions-by-offence-since-2007",
+      "seitentitel": "Convictions in Germany since 2007: fraud, assault, forgery",
+      "beschreibung": "People convicted per 100,000 residents of criminally responsible age in Germany since 2007, by four offences. Official figures.",
+      "stichworte": [
+        "Aggravated assault",
+        "Forgery of documents",
+        "Fraud",
+        "Property damage"
+      ]
+    }
+  },
+  "quellen": [
+    {
+      "id": "destatis",
+      "anbieter": "Statistisches Bundesamt (Destatis)",
+      "inhalt": "Ausländerzentralregister und Bevölkerungsfortschreibung (statistische Berichte)",
+      "lizenz": "Weiterverbreitung mit Quellenangabe gestattet",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Änderungen, Kürzungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.destatis.de/DE/Service/Impressum/copyright-allgemein.html"
+      ],
+      "datenseite": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/_inhalt.html"
+    },
+    {
+      "id": "destatis_strafverfolgung",
+      "anbieter": "Statistisches Bundesamt (Destatis)",
+      "inhalt": "Strafverfolgungsstatistik: rechtskräftig Verurteilte nach Staatsangehörigkeit und Straftat (statistische Berichte)",
+      "lizenz": "Weiterverbreitung mit Quellenangabe gestattet",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Änderungen, Kürzungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.destatis.de/DE/Service/Impressum/copyright-allgemein.html"
+      ],
+      "datenseite": "https://www.destatis.de/DE/Themen/Staat/Justiz-Rechtspflege/Publikationen/_publikationen-innen-strafverfolgung.html"
+    },
+    {
+      "id": "destatis_strafverfolgung_baende",
+      "anbieter": "Statistisches Bundesamt (Destatis)",
+      "inhalt": "Fachserie 10 Reihe 3, Strafverfolgung, Jahresbände 2007 bis 2021 (PDF)",
+      "lizenz": "Weiterverbreitung mit Quellenangabe gestattet",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Änderungen, Kürzungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [],
+      "datenseite": "https://www.statistischebibliothek.de/mir/receive/DESerie_mods_00000107"
+    }
+  ],
+  "dateien": {
+    "de": {
+      "png": "verurteilte-nach-straftat-seit-2007.png",
+      "svg": "verurteilte-nach-straftat-seit-2007.svg",
+      "csv": "verurteilte-nach-straftat-seit-2007.csv",
+      "vorschau": "verurteilte-nach-straftat-seit-2007_vorschau.webp",
+      "teilen": "verurteilte-nach-straftat-seit-2007_teilen.png"
+    },
+    "en": {
+      "png": "verurteilte-nach-straftat-seit-2007_en.png",
+      "svg": "verurteilte-nach-straftat-seit-2007_en.svg",
+      "csv": "verurteilte-nach-straftat-seit-2007.csv",
+      "vorschau": "verurteilte-nach-straftat-seit-2007_en_vorschau.webp",
+      "teilen": "verurteilte-nach-straftat-seit-2007_en_teilen.png"
+    }
+  },
+  "pruefsummen": {
+    "verurteilte-nach-straftat-seit-2007.csv": "d4ea4eaefe4e69463175273b7a96f43574d2f742281c137e2dddff085aabf362",
+    "verurteilte-nach-straftat-seit-2007.png": "9d5c94d780f88795356d698b46ac1ef6fdfcea434609b4984f764dfa2f502d11",
+    "verurteilte-nach-straftat-seit-2007.svg": "ac59606e5e43f4f5ad428afb0e5fa9917ce36af40218d45396de6a6eb5fdbbc5",
+    "verurteilte-nach-straftat-seit-2007_en.png": "a25aa47c51423969c0ddc40683918f9d1230ea9a0e90ac6204a12419e121ba55",
+    "verurteilte-nach-straftat-seit-2007_en.svg": "7124b38e3239d7c57848ed779fb803dcdd01ef94e8222ce81971295e10ed372e",
+    "verurteilte-nach-straftat-seit-2007_en_teilen.png": "89932d7a35552fd701710a8b7aed23764720cf7598c9351f29ad44d90fd6a41f",
+    "verurteilte-nach-straftat-seit-2007_en_vorschau.webp": "b20d175a6a14b3ec039d4abd68d242d86090ca70f061e20901bacce2229c6113",
+    "verurteilte-nach-straftat-seit-2007_teilen.png": "8a1c2bdac2ae75e173eb6518740f61c2f9d33b61d380f76ebb2b881fffd81304",
+    "verurteilte-nach-straftat-seit-2007_vorschau.webp": "9c085af8a7b73e278972b3b22db079798b9e83d756ddf4c68f17262496af9690"
+  }
+}

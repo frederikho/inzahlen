@@ -1,0 +1,27 @@
+---
+// Abschnittsüberschrift mit den drei Punkten
+import Zeichen from "./Zeichen.astro";
+
+interface Props {
+  id?: string;
+}
+const { id } = Astro.props;
+---
+
+<h2 id={id}>
+  <Zeichen variante="kreise-b" groesse={20} />
+  <span><slot /></span>
+</h2>
+
+<style>
+  h2 {
+    display: flex;
+    align-items: baseline;
+    gap: 0.55em;
+    scroll-margin-top: 24px;
+  }
+  h2 :global(svg) {
+    flex: none;
+    align-self: center;
+  }
+</style>

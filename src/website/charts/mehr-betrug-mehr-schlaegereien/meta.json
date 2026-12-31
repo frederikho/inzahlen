@@ -1,0 +1,102 @@
+{
+  "slug": "mehr-betrug-mehr-schlaegereien",
+  "name": "57_straftaten_im_kaiserreich",
+  "stand": "2026-12-31",
+  "veroeffentlicht": "2026-12-31",
+  "breite": 1700,
+  "hoehe": 1454,
+  "vorschau": {
+    "breite": 1100,
+    "hoehe": 654
+  },
+  "ausschnitt": [
+    0.196,
+    0.8908
+  ],
+  "masse": {
+    "en": {
+      "breite": 1700,
+      "hoehe": 1368,
+      "vorschau": {
+        "breite": 1100,
+        "hoehe": 655
+      },
+      "ausschnitt": [
+        0.1443,
+        0.8839
+      ]
+    }
+  },
+  "texte": {
+    "de": {
+      "titel": "Mehr Betrug, mehr Sachbeschädigung, mehr Schlägereien",
+      "untertitel": "Verurteilte je 100.000 strafmündige Zivilpersonen.",
+      "hinweise": [
+        "Die Grafik zeigt das Deutsche Reich von 1882 bis 1912, nicht die Gegenwart. Strafmündig war man damals ab 12 Jahren.",
+        "Der Titel vergleicht 1882 mit 1912. Bei gefährlicher Körperverletzung lag der Höchststand 1901 (248 je 100.000), bei Sachbeschädigung 1902 (49); danach gingen die Zahlen zurück.",
+        "Verurteilungen hängen auch davon ab, was angezeigt und verfolgt wird."
+      ],
+      "quelle": "Statistische Jahrbücher für das Deutsche Reich 1903, 1908, 1914 und 1939/40; eigene Berechnung."
+    },
+    "en": {
+      "titel": "More fraud, more property damage, more brawls",
+      "untertitel": "People convicted per 100,000 civilians of criminally responsible age.",
+      "hinweise": [
+        "The chart shows the German Empire from 1882 to 1912, not the present day. At that time the age of criminal responsibility was 12.",
+        "The title compares 1882 with 1912. Aggravated assault peaked in 1901 (248 per 100,000) and property damage in 1902 (49); after that the figures fell.",
+        "Convictions also depend on what is reported and prosecuted."
+      ],
+      "quelle": "Statistische Jahrbücher für das Deutsche Reich (statistical yearbooks) 1903, 1908, 1914 and 1939/40; own calculation.",
+      "adresse": "more-fraud-more-brawls",
+      "seitentitel": "Fraud, property damage and assault in Germany",
+      "beschreibung": "People convicted per 100,000 civilians of criminally responsible age, by four offences. The axes show which period is meant.",
+      "stichworte": [
+        "Aggravated assault",
+        "Forgery of documents",
+        "Fraud",
+        "Property damage"
+      ]
+    }
+  },
+  "quellen": [
+    {
+      "id": "reichsstatistik",
+      "anbieter": "Kaiserliches Statistisches Amt und Statistisches Reichsamt",
+      "inhalt": "Statistische Jahrbücher für das Deutsche Reich 1903 (S. 206 f.), 1908 (S. 258 f.), 1914 (S. 2, 332 f.), 1934 (S. 42 f.), 1936 (S. 52 f., 56 f.), 1937 (S. 54 f.), 1938 (S. 58 f.), 1939/40 (S. 625) und 1941/42 (S. 84 f., 88 f.), Statistik des Deutschen Reichs Band 451 (Scans der Universitätsbibliothek Mannheim); Zahlen von Hand übertragen",
+      "lizenz": "Schutzfrist abgelaufen (amtliche Werke ohne genannten Urheber, erschienen spätestens 1942)",
+      "auszuege": "ja",
+      "bedingungen": [],
+      "links": [
+        "https://www.gesetze-im-internet.de/urhg/__66.html"
+      ],
+      "datenseite": "https://digi.bib.uni-mannheim.de/fileadmin/statjahrb/"
+    }
+  ],
+  "dateien": {
+    "de": {
+      "png": "mehr-betrug-mehr-schlaegereien.png",
+      "svg": "mehr-betrug-mehr-schlaegereien.svg",
+      "csv": "mehr-betrug-mehr-schlaegereien.csv",
+      "vorschau": "mehr-betrug-mehr-schlaegereien_vorschau.webp",
+      "teilen": "mehr-betrug-mehr-schlaegereien_teilen.png"
+    },
+    "en": {
+      "png": "mehr-betrug-mehr-schlaegereien_en.png",
+      "svg": "mehr-betrug-mehr-schlaegereien_en.svg",
+      "csv": "mehr-betrug-mehr-schlaegereien.csv",
+      "vorschau": "mehr-betrug-mehr-schlaegereien_en_vorschau.webp",
+      "teilen": "mehr-betrug-mehr-schlaegereien_en_teilen.png"
+    }
+  },
+  "pruefsummen": {
+    "mehr-betrug-mehr-schlaegereien.csv": "dc2494c12f787c8d7e889aab85163b57ebcda5537a6347d9ea927d8943926908",
+    "mehr-betrug-mehr-schlaegereien.png": "3d8e18c9ff69cccab17dcbb0e1e6a2b3c66ead59366461b603f6f3fc11e41055",
+    "mehr-betrug-mehr-schlaegereien.svg": "f70c1832b0c68e7247aebd9efc982973271c22b30a0346a44c43424342652ac8",
+    "mehr-betrug-mehr-schlaegereien_en.png": "0aa99565309f9c3124dfa1220fea8e30b80ff450dd584abc69cca7c279ae62b1",
+    "mehr-betrug-mehr-schlaegereien_en.svg": "55573f3ac73a82a11cbbcc1124ef0a2ac1f13f8e275eac186d7beb4f4b18736c",
+    "mehr-betrug-mehr-schlaegereien_en_teilen.png": "3d782745f7bfcbb829c10bbd7e1ff18c034a96ecbd9ffbf267c80fa658091e8a",
+    "mehr-betrug-mehr-schlaegereien_en_vorschau.webp": "9d0f33069ee616fff23a07cfca006b3847c9cd5dbfa9a30b3a6163a9017a03f0",
+    "mehr-betrug-mehr-schlaegereien_teilen.png": "39ce1aee5dcd75a0034afd5057156dfb247cd4c48e0ecc730ce097dc37b63804",
+    "mehr-betrug-mehr-schlaegereien_vorschau.webp": "8f52e96bcf4bd3577d1ac77831a1f390e42dc80241a65bfb905ed7f0b0b29443"
+  }
+}

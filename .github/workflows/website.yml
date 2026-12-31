@@ -1,4 +1,14 @@
-# Platzhalter; der erste Export ersetzt diese Datei.
+# Baut die Website und veröffentlicht sie auf GitHub Pages (inzahlen.org). Läuft
+# nur im öffentlichen Repository, bei jedem Push dorthin; der Push aus
+# src/publish/export.py ist die bewusste Entscheidung zur Veröffentlichung.
+# Vorher in den Repository-Einstellungen unter Pages als Quelle „GitHub Actions“
+# wählen und die Domain eintragen.
+#
+# Englisch (infigures.org) liegt als fertige Seite im Repository `infigures`, weil
+# eine Pages-Seite nur eine eigene Domain haben kann. Es wird erst gebaut, wenn hier
+# die Variable INFIGURES auf 1 steht; dann verweisen beide Seiten auch aufeinander.
+# Nötig ist dafür das Secret INFIGURES_SCHLUESSEL (Deploy-Schlüssel mit
+# Schreibrecht, der nur für `infigures` gilt).
 name: Website veröffentlichen
 
 on:
@@ -11,16 +21,81 @@ permissions:
   pages: write
   id-token: write
 
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
 jobs:
+  bauen:
+    if: github.repository == 'frederikho/inzahlen'
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: src/website
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: src/website/package-lock.json
+      - run: npm ci
+      - run: npm run check
+      # STRENG bricht ab, solange Pflichtseiten unvollständig sind
+      - run: npm run build
+        env:
+          STRENG: "1"
+          BEIDE_DOMAINS: ${{ vars.INFIGURES }}
+          # Name und Anschrift fürs Impressum; als Secret, damit sie nicht im Protokoll stehen
+          ANBIETER: ${{ secrets.ANBIETER }}
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: src/website/dist
+
   veroeffentlichen:
+    if: github.repository == 'frederikho/inzahlen'
+    needs: bauen
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.pages.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/upload-pages-artifact@v5
-        with:
-          path: public
       - id: pages
         uses: actions/deploy-pages@v5
+
+  englisch:
+    if: github.repository == 'frederikho/inzahlen' && vars.INFIGURES == '1'
+    needs: veroeffentlichen
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    defaults:
+      run:
+        working-directory: src/website
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: src/website/package-lock.json
+      - run: npm ci
+      - run: npm run build:englisch
+        env:
+          STRENG: "1"
+          ANBIETER: ${{ secrets.ANBIETER }}
+      - uses: actions/checkout@v7
+        with:
+          repository: frederikho/infigures
+          ssh-key: ${{ secrets.INFIGURES_SCHLUESSEL }}
+          path: infigures
+      # `infigures` enthält nur die fertige Seite in public/ und einen Workflow, der sie
+      # auf Pages veröffentlicht. Die Seite wird jedes Mal ohne Verlauf überschrieben.
+      - working-directory: infigures
+        run: |
+          rm -rf public
+          mv ../src/website/dist-englisch public
+          git checkout -q --orphan neu
+          git add -A
+          git -c user.name=frederikho -c user.email=61349553+frederikho@users.noreply.github.com commit -q -m "Built from inzahlen ${GITHUB_SHA::7}"
+          git push --force origin neu:main

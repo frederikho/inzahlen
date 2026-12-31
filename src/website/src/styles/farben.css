@@ -1,0 +1,26 @@
+/* Die Farben der Website an einer Stelle. Ausgangspunkt sind die Logoentwürfe.
+   Die Grafiken haben eigene Farben (src/analysis/charts/stil.py). */
+:root {
+  /* Marke */
+  --nacht: #0f2537;
+  --stahl: #2b4c65;
+  --schiefer: #334e68;
+  --smaragd: #1b9e77;
+  --smaragd-hell: #3cc79b; /* Migration auf Nachtblau */
+
+  /* Verwendung */
+  --text: #16232f;
+  --text-leise: #526679;
+  --ueberschrift: var(--nacht);
+  --grund: #ffffff;
+  --flaeche: #f3f6f7;
+  --linie: #dfe5ea;
+  --verweis: #127054; /* Smaragd, dunkel genug für Text auf Weiß */
+  --verweis-aktiv: var(--nacht);
+  --akzent: var(--smaragd);
+  --kopf-grund: var(--nacht);
+  --kopf-text: #ffffff;
+  --kopf-leise: #b9c8d5;
+  --hinweis-grund: #fff4d6;
+  --hinweis-text: #5c4300;
+}

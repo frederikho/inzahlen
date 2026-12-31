@@ -1,0 +1,123 @@
+---
+import { texte, type Sprache } from "../i18n";
+import { findeThema } from "../inhalte/themen";
+import { dateiAdresse, dateienVon, etikett, stichworte, type Grafik } from "../lib/grafiken";
+import { VORSCHAU } from "../lib/umgebung";
+import { adresse } from "../lib/routen";
+
+interface Props {
+  sprache: Sprache;
+  grafik: Grafik;
+  /** Überschriftenebene passend zur Umgebung */
+  ebene?: "h2" | "h3";
+  /** groß: mit Untertitel, für die Startseite */
+  gross?: boolean;
+}
+const { sprache, grafik, ebene: Ebene = "h3", gross = false } = Astro.props;
+const t = texte(sprache);
+const inhalt = grafik.texte[sprache]!;
+const { rubrik, bereich, thema } = findeThema(grafik.thema);
+const suchtext = [
+  inhalt.titel,
+  inhalt.untertitel,
+  thema.texte[sprache].titel,
+  bereich.texte[sprache].titel,
+  rubrik.texte[sprache].titel,
+  ...stichworte(grafik, sprache),
+].join(" ");
+---
+
+{/* Der Titel steht als Text über dem Bild; das Vorschaubild zeigt nur die Grafik ohne Titel und Fußzeilen */}
+<li class:list={["karte", { gross }]} data-thema={grafik.thema} data-suchtext={suchtext}>
+  <a href={adresse(sprache, { art: "grafik", slug: grafik.slug })}>
+    <span class="kopf">
+      <Ebene>{inhalt.titel}</Ebene>
+      {gross && <span class="unter">{inhalt.untertitel}</span>}
+    </span>
+    <span class="bild">
+      <img
+        src={dateiAdresse(grafik, dateienVon(grafik, sprache).vorschau)}
+        alt=""
+        width={grafik.vorschau.breite}
+        height={grafik.vorschau.hoehe}
+        loading="lazy"
+        decoding="async"
+      />
+    </span>
+    <span class="fuss">
+      <span class="thema">{thema.texte[sprache].titel}</span>
+      {(grafik.entwurf || VORSCHAU) && <span class={`etikett stand-${grafik.status}`}>{etikett(grafik, t)}</span>}
+    </span>
+  </a>
+</li>
+
+<style>
+  /* Kopf, Bild und Fuß liegen auf gemeinsamen Zeilen des Gitters: Die Bilder einer Reihe
+     beginnen auf gleicher Höhe, auch wenn die Titel verschieden lang sind */
+  .karte,
+  .karte a {
+    display: grid;
+    grid-row: span 3;
+    grid-template-rows: subgrid;
+    row-gap: 10px;
+    min-width: 0;
+  }
+  .karte a {
+    color: inherit;
+    text-decoration: none;
+  }
+  .bild {
+    display: block;
+    overflow: hidden;
+    padding: 4px;
+    border: 1px solid var(--linie);
+    border-radius: 10px;
+    background: #fff;
+    transition:
+      border-color 0.15s,
+      box-shadow 0.15s;
+  }
+  .bild img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  a:hover .bild {
+    border-color: var(--akzent);
+    box-shadow: 0 6px 22px rgb(15 37 55 / 0.1);
+  }
+  .karte :global(h2),
+  .karte :global(h3) {
+    margin: 0;
+    font-size: 1.12rem;
+    line-height: 1.32;
+    letter-spacing: -0.005em;
+  }
+  .gross :global(h3) {
+    font-size: 1.4rem;
+    line-height: 1.25;
+  }
+  @media (max-width: 640px) {
+    .gross :global(h3) {
+      font-size: 1.22rem;
+    }
+  }
+  .unter {
+    display: block;
+    margin-top: 6px;
+    color: var(--text-leise);
+    font-size: 0.95rem;
+    line-height: 1.45;
+  }
+  a:hover :global(h2),
+  a:hover :global(h3) {
+    text-decoration: underline;
+    text-decoration-color: var(--akzent);
+    text-underline-offset: 0.2em;
+  }
+  .thema {
+    margin-right: 8px;
+    color: var(--text-leise);
+    font-size: 0.83rem;
+  }
+</style>

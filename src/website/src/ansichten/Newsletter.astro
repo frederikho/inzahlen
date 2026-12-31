@@ -1,0 +1,59 @@
+---
+// Anmeldung und die beiden Seiten, auf die Brevo danach weiterleitet
+import Anmeldung from "../components/Anmeldung.astro";
+import Kreise from "../components/Kreise.astro";
+import { texte, type Sprache } from "../i18n";
+import Basis from "../layouts/Basis.astro";
+import { adresse, type Route } from "../lib/routen";
+
+interface Props {
+  sprache: Sprache;
+  schritt?: "danke" | "bestaetigt";
+}
+const { sprache, schritt } = Astro.props;
+const t = texte(sprache).newsletter;
+const seite = schritt ? t[schritt] : t;
+const route: Route = schritt ? { art: "newsletterSchritt", schritt } : { art: "newsletter" };
+---
+
+<Basis
+  sprache={sprache}
+  route={route}
+  titel={seite.titel}
+  beschreibung={seite.text}
+  nichtIndexieren={Boolean(schritt)}
+>
+  <div class="seitenkopf">
+    <Kreise lage={2} class="kopfschmuck" />
+    <div class="huelle">
+      <h1>{seite.titel}</h1>
+      <p>{seite.text}</p>
+    </div>
+  </div>
+  <div class="huelle abschnitt">
+    {
+      schritt ? (
+        <a class="knopf haupt" href={adresse(sprache, { art: "grafiken" })}>
+          {texte(sprache).start.alleAnsehen}
+        </a>
+      ) : (
+        <Anmeldung sprache={sprache} />
+      )
+    }
+  </div>
+</Basis>
+
+<style>
+  .seitenkopf :global(.kopfschmuck) {
+    position: absolute;
+    right: 6%;
+    top: -60px;
+    width: 190px;
+  }
+  @media (max-width: 760px) {
+    .seitenkopf :global(.kopfschmuck) {
+      right: -100px;
+      opacity: 0.6;
+    }
+  }
+</style>

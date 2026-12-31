@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 48" width="340" height="48" fill="none">
+  <defs>
+    <clipPath id="clip-banner-c">
+      <rect x="0" y="0" width="36" height="36" rx="7.5" />
+    </clipPath>
+  </defs>
+
+  
+  <g transform="translate(4, 6)" clip-path="url(#clip-banner-c)">
+    <rect x="0" y="0" width="36" height="36" fill="#0F2537" />
+    <path d="M0 16.5 Q 18 21.5 36 14 L 36 36 L 0 36 Z" fill="#2B4C65" />
+    <path d="M0 27 Q 18 20.5 36 28 L 36 36 L 0 36 Z" fill="#1B9E77" />
+  </g>
+
+  
+  <text x="54" y="31" font-family="&#39;IBM Plex Sans&#39;, &#39;Inter&#39;, -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="22" letter-spacing="-0.02em" fill="#0F2537">
+    <tspan font-weight="700">Migration</tspan>
+    <tspan font-weight="400" fill="#334E68" dx="4">in Zahlen</tspan>
+  </text>
+</svg>

@@ -1,0 +1,124 @@
+{
+  "slug": "anteil-deutsche-und-auslaender",
+  "name": "07_anteil_deutsche_nichtdeutsche",
+  "stand": "2026-12-31",
+  "veroeffentlicht": "2026-12-31",
+  "breite": 1700,
+  "hoehe": 1718,
+  "vorschau": {
+    "breite": 1100,
+    "hoehe": 824
+  },
+  "ausschnitt": [
+    0.1658,
+    0.9076
+  ],
+  "masse": {
+    "en": {
+      "breite": 1700,
+      "hoehe": 1720,
+      "vorschau": {
+        "breite": 1100,
+        "hoehe": 826
+      },
+      "ausschnitt": [
+        0.1657,
+        0.9077
+      ]
+    }
+  },
+  "texte": {
+    "de": {
+      "titel": "Ausländer sind unter Tatverdächtigen etwa doppelt so stark vertreten wie in der Bevölkerung",
+      "untertitel": "Anteil an den Tatverdächtigen mit Wohnsitz in Deutschland 2025, Personen ab 8 Jahren.",
+      "hinweise": [
+        "Gezählt werden nur Tatverdächtige mit Wohnsitz in Deutschland, damit der Vergleich mit der Bevölkerung passt. Touristen sowie Menschen ohne festen oder mit unbekanntem Wohnsitz sind also nicht enthalten.",
+        "In Medienberichten stehen oft höhere Anteile, weil dort alle Tatverdächtigen zählen. [So gerechnet](grafik:von-1000-tatverdaechtigen) wären 36 statt 31 Prozent der Tatverdächtigen Ausländer.",
+        "Ausländerrechtliche Verstöße, etwa unerlaubte Einreise, sind nicht enthalten, weil sie fast nur Ausländer begehen können.",
+        "Gezeigt sind häufige und besonders schwere Straftaten, nicht alle. Wer wegen mehrerer Straftaten verdächtigt wird, zählt bei jeder mit, insgesamt aber nur einmal.",
+        "„Sexualdelikte insgesamt“ umfasst alle Straftaten gegen die sexuelle Selbstbestimmung, auch die Verbreitung pornografischer Inhalte.",
+        "Ausländer sind im Schnitt [jünger und häufiger männlich](grafik:altersaufbau) als Deutsche. Das erklärt rechnerisch [einen Teil des Unterschieds](grafik:alters-und-geschlechtsbereinigte-raten). Auch Einkommen und andere Faktoren sind nicht berücksichtigt.",
+        "„Straftaten gegen das Leben“ umfasst Mord, Totschlag, Tötung auf Verlangen, fahrlässige Tötung (ohne Verkehrsunfälle) und strafbaren Schwangerschaftsabbruch. Die meisten Tatverdächtigen entfallen auf Mord und Totschlag.",
+        "Das Bundeskriminalamt veröffentlicht für Tatverdächtige mit Wohnsitz in Deutschland nur Raten je 100.000 Einwohner. Die Zahl der Tatverdächtigen haben wir daraus zurückgerechnet."
+      ],
+      "quelle": "PKS Bundeskriminalamt, Berichtsjahr 2025, V1.0, Tatverdächtigenbelastungszahlen T40/T50 und Bevölkerungstabellen (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0). Eigene Berechnungen."
+    },
+    "en": {
+      "titel": "Foreigners’ share of crime suspects in Germany is about twice their share of the population",
+      "untertitel": "Share of suspects resident in Germany, 2025, people aged 8 and over.",
+      "hinweise": [
+        "Only suspects resident in Germany are counted, so that the comparison with the population is valid. Tourists and people with no fixed or no known residence are therefore not included.",
+        "Media reports often give higher shares because they count all suspects. [Calculated that way](grafik:von-1000-tatverdaechtigen), 36 rather than 31 per cent of suspects would be foreigners.",
+        "Immigration offences, such as illegal entry, are excluded because almost only foreigners can commit them.",
+        "The chart shows common and particularly serious offences, not all. Someone suspected of several offences is counted under each of them, but only once in the total.",
+        "“All sexual offences” covers all offences against sexual self-determination, including the distribution of pornographic content.",
+        "Foreigners are [younger on average and more often male](grafik:altersaufbau) than Germans. Statistically this accounts for [part of the difference](grafik:alters-und-geschlechtsbereinigte-raten). Income and other factors are not taken into account either.",
+        "“Offences against life” covers murder, manslaughter, killing on request, negligent homicide (excluding traffic accidents) and illegal abortion. Most suspects fall under murder and manslaughter.",
+        "For suspects resident in Germany, the Federal Criminal Police Office only publishes rates per 100,000 inhabitants. We derived the number of suspects from these rates."
+      ],
+      "quelle": "PKS Bundeskriminalamt (police crime statistics), reporting year 2025, V1.0, suspect rates T40/T50 and population tables (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0). Own calculations.",
+      "adresse": "share-of-germans-and-foreigners",
+      "seitentitel": "Share of foreigners among crime suspects in Germany, 2025",
+      "beschreibung": "Germans and foreigners among suspects resident in Germany, compared with their share of the population, by type of offence.",
+      "stichworte": [
+        "All offences excluding immigration offences",
+        "All sexual offences",
+        "Assault",
+        "Drug offences",
+        "Foreigners",
+        "Fraud",
+        "Germans",
+        "Insult",
+        "Offences against life",
+        "Population",
+        "Property damage",
+        "Robbery",
+        "Theft"
+      ]
+    }
+  },
+  "quellen": [
+    {
+      "id": "bka_pks",
+      "anbieter": "Bundeskriminalamt",
+      "inhalt": "Polizeiliche Kriminalstatistik: Tabellen zu Tatverdächtigen, Opfern, Belastungszahlen und Bevölkerung",
+      "lizenz": "Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0)",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Änderungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
+      ],
+      "datenseite": "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
+    }
+  ],
+  "dateien": {
+    "de": {
+      "png": "anteil-deutsche-und-auslaender.png",
+      "svg": "anteil-deutsche-und-auslaender.svg",
+      "csv": "anteil-deutsche-und-auslaender.csv",
+      "vorschau": "anteil-deutsche-und-auslaender_vorschau.webp",
+      "teilen": "anteil-deutsche-und-auslaender_teilen.png"
+    },
+    "en": {
+      "png": "anteil-deutsche-und-auslaender_en.png",
+      "svg": "anteil-deutsche-und-auslaender_en.svg",
+      "csv": "anteil-deutsche-und-auslaender.csv",
+      "vorschau": "anteil-deutsche-und-auslaender_en_vorschau.webp",
+      "teilen": "anteil-deutsche-und-auslaender_en_teilen.png"
+    }
+  },
+  "pruefsummen": {
+    "anteil-deutsche-und-auslaender.csv": "754b52c9a0831f4723315f60ccc422772be720a219c0480bb1c61663c9774ada",
+    "anteil-deutsche-und-auslaender.png": "d3d0d6b902961c0d27df747ec09529be8ed3e329e1086ee6a3abd1a057d99882",
+    "anteil-deutsche-und-auslaender.svg": "08ebcec98f4f15445f1f1e74267f5015dfe604bdd6f5a10d49e860e17ab995f1",
+    "anteil-deutsche-und-auslaender_en.png": "0358151b194ce3a77987b8afe84350914abdf5b0f0f4851df119395cded5f9be",
+    "anteil-deutsche-und-auslaender_en.svg": "d6bad5b5d7fbd4a60319651085e000a463172baa88118b3d8382250466088310",
+    "anteil-deutsche-und-auslaender_en_teilen.png": "a59f1c3902ea3cb6862cf34f8aa33cd2b8ad36361ad5820b275871a632703fa0",
+    "anteil-deutsche-und-auslaender_en_vorschau.webp": "dd6309c8512e2af91227ecfab95f11cc8512ddfaccc40da4c3cb0cb444a9d134",
+    "anteil-deutsche-und-auslaender_teilen.png": "47e94f9667ed7008f613a28e1ba08d3fcdfec34f10a5971b89ee9097bdc5ca7b",
+    "anteil-deutsche-und-auslaender_vorschau.webp": "5b6326565a51e7fea9ff27016ba8ed068b09ed8e3c515ee7ba1c82a5230a3ee3"
+  }
+}

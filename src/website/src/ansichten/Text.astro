@@ -1,0 +1,64 @@
+---
+import Kreise from "../components/Kreise.astro";
+import type { Sprache } from "../i18n";
+import Basis from "../layouts/Basis.astro";
+import { textHtml, textseite, type Textseite } from "../lib/texte";
+
+interface Props {
+  sprache: Sprache;
+  seite: Textseite;
+}
+const { sprache, seite } = Astro.props;
+const inhalt = textseite(sprache, seite)!;
+const { frontmatter } = inhalt;
+const html = await textHtml(inhalt, sprache);
+---
+
+<Basis
+  sprache={sprache}
+  route={{ art: "text", seite }}
+  titel={frontmatter.titel}
+  beschreibung={frontmatter.beschreibung}
+  nichtIndexieren={frontmatter.platzhalter || seite === "impressum"}
+>
+  <div class="seitenkopf">
+    <Kreise lage={2} class="kopfschmuck" />
+    <div class="huelle">
+      <h1>{frontmatter.titel}</h1>
+    </div>
+  </div>
+  <div class="huelle abschnitt">
+    <div class="schmal fliesstext" set:html={html} />
+  </div>
+</Basis>
+
+<style>
+  .seitenkopf :global(.kopfschmuck) {
+    position: absolute;
+    right: 6%;
+    top: -60px;
+    width: 190px;
+  }
+  .fliesstext :global(h2) {
+    margin-top: 1.8em;
+  }
+  .fliesstext :global(h2:first-child) {
+    margin-top: 0;
+  }
+  .fliesstext :global(blockquote) {
+    margin: 0 0 1.5em;
+    padding: 0.75em 1em;
+    border-radius: 10px;
+    background: var(--hinweis-grund);
+    color: var(--hinweis-text);
+  }
+  .fliesstext :global(blockquote p) {
+    margin: 0;
+  }
+  @media (max-width: 760px) {
+    .seitenkopf :global(.kopfschmuck) {
+      right: -100px;
+      opacity: 0.6;
+    }
+  }
+</style>

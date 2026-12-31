@@ -1,0 +1,89 @@
+---
+import { texte, type Sprache } from "../i18n";
+import Basis from "../layouts/Basis.astro";
+import { einblickeIn } from "../lib/einblicke";
+import { datum } from "../lib/format";
+import { dateiAdresse, dateienVon } from "../lib/grafiken";
+import { adresse } from "../lib/routen";
+
+interface Props {
+  sprache: Sprache;
+}
+const { sprache } = Astro.props;
+const t = texte(sprache);
+---
+
+<Basis sprache={sprache} route={{ art: "einblicke" }} titel={t.einblicke.titel} beschreibung={t.einblicke.einleitung}>
+  <div class="seitenkopf">
+    <div class="huelle">
+      <h1>{t.einblicke.titel}</h1>
+      <p>{t.einblicke.einleitung}</p>
+    </div>
+  </div>
+  <ul class="huelle abschnitt liste">
+    {
+      einblickeIn(sprache).map((e) => (
+        <li>
+          <a href={adresse(sprache, { art: "einblick", id: e.id })}>
+            <img
+              src={dateiAdresse(e.grafik, dateienVon(e.grafik, sprache).vorschau)}
+              alt=""
+              width={e.grafik.vorschau.breite}
+              height={e.grafik.vorschau.hoehe}
+              loading="lazy"
+            />
+            <span>
+              <h2>{e.titel}</h2>
+              <span class="unter">{e.beschreibung}</span>
+              <span class="leise klein">
+                {datum(sprache, e.stand)} {e.entwurf && <span class="etikett">{t.vorschau.entwurf}</span>}
+              </span>
+            </span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</Basis>
+
+<style>
+  .liste {
+    display: grid;
+    gap: 40px;
+    list-style: none;
+  }
+  a {
+    display: grid;
+    gap: 16px 32px;
+    align-items: start;
+    color: var(--text);
+    text-decoration: none;
+  }
+  a > span,
+  .unter {
+    display: block;
+  }
+  .unter {
+    margin: 8px 0;
+  }
+  h2 {
+    margin: 0;
+    font-size: 1.35rem;
+  }
+  a:hover h2 {
+    text-decoration: underline;
+  }
+  img {
+    width: 100%;
+    height: auto;
+    padding: 8px;
+    border: 1px solid var(--linie);
+    border-radius: 12px;
+    background: #fff;
+  }
+  @media (min-width: 760px) {
+    a {
+      grid-template-columns: 2fr 3fr;
+    }
+  }
+</style>

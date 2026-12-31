@@ -1,0 +1,60 @@
+---
+import ArtikelGrafik from "../components/ArtikelGrafik.astro";
+import Betrachter from "../components/Betrachter.astro";
+import { texte, type Sprache } from "../i18n";
+import Basis from "../layouts/Basis.astro";
+import { findeEinblick } from "../lib/einblicke";
+import { datum } from "../lib/format";
+import { dateiAdresse, dateienVon } from "../lib/grafiken";
+import { adresse } from "../lib/routen";
+
+interface Props {
+  sprache: Sprache;
+  id: string;
+}
+const { sprache, id } = Astro.props;
+const t = texte(sprache);
+const einblick = findeEinblick(sprache, id);
+const { grafik } = einblick;
+const html = await einblick.html();
+---
+
+<Basis
+  sprache={sprache}
+  route={{ art: "einblick", id }}
+  titel={einblick.titel}
+  beschreibung={einblick.beschreibung}
+  bild={{ adresse: dateiAdresse(grafik, dateienVon(grafik, sprache).teilen), alt: grafik.texte[sprache]!.titel }}
+  nichtIndexieren={einblick.entwurf}
+>
+  <article class="huelle abschnitt">
+    <div class="schmal mitte">
+      <p class="klein"><a href={adresse(sprache, { art: "einblicke" })}>{t.einblicke.titel}</a></p>
+      <h1>{einblick.titel}</h1>
+      <p class="leise klein">{t.einblicke.stand}: {datum(sprache, einblick.stand)}</p>
+      {
+        einblick.entwurf && (
+          <p class="hinweiskasten">
+            <strong>{t.vorschau.entwurf}:</strong> {t.einblicke.entwurfHinweis}
+          </p>
+        )
+      }
+      <ArtikelGrafik sprache={sprache} slug={grafik.slug} />
+      <div class="text" set:html={html} />
+    </div>
+    <Betrachter sprache={sprache} />
+  </article>
+</Basis>
+
+<style>
+  .mitte {
+    margin-inline: auto;
+  }
+  h1 {
+    margin: 0.3em 0;
+    font-size: clamp(1.6rem, 4vw, 2.2rem);
+  }
+  .text {
+    font-size: 1.1rem;
+  }
+</style>

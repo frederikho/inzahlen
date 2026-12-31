@@ -1,0 +1,161 @@
+{
+  "slug": "gleiche-herkunft-deutschland-und-usa",
+  "name": "24_gleiche_herkunft_deutschland_usa",
+  "stand": "2026-12-31",
+  "veroeffentlicht": "2026-12-31",
+  "breite": 1700,
+  "hoehe": 2246,
+  "vorschau": {
+    "breite": 1100,
+    "hoehe": 1031
+  },
+  "ausschnitt": [
+    0.1491,
+    0.8588
+  ],
+  "masse": {
+    "en": {
+      "breite": 1700,
+      "hoehe": 2256,
+      "vorschau": {
+        "breite": 1100,
+        "hoehe": 1038
+      },
+      "ausschnitt": [
+        0.1485,
+        0.8594
+      ]
+    }
+  },
+  "texte": {
+    "de": {
+      "titel": "Kriminalität: In den USA fallen muslimische Länder nicht stärker auf als christliche",
+      "untertitel": "Kriminalität von Eingewanderten nach Herkunftsland, verglichen mit Einheimischen gleichen Alters und Geschlechts (1×)",
+      "hinweise": [
+        "Deutschland: Tatverdächtige je Einwohner, auch Personen ohne Wohnsitz in Deutschland. USA: Anteil der 18- bis 54-Jährigen, die in einer Anstalt untergebracht sind (überwiegend Gefängnisse, auch Abschiebehaft, Pflege- und psychiatrische Einrichtungen; alle Straftaten). Wer abgeschoben wurde, fehlt. Weil die Maße verschieden sind, ist der Abstand zwischen den Punkten kein genauer Unterschied.",
+        "Männer und Frauen, in beiden Staaten [nach Alter und Geschlecht bereinigt](grafik:alters-und-geschlechtsbereinigte-raten): verglichen wird mit Deutschen und mit in den USA Geborenen gleichen Alters und Geschlechts. In beiden Staaten sind mehrere Jahre zusammengefasst.",
+        "Religion: Mindestens zwei Drittel der Bevölkerung des Herkunftslands sind Muslime oder Christen (2020). Welche Religion die Eingewanderten haben, ist nicht erfasst. In die USA sind auch viele Angehörige religiöser Minderheiten ausgewandert.",
+        "Gezeigt werden je Religion die 8 größten Gruppen in Deutschland (2025) mit mindestens 10 Befragten in US-Anstalten. Syrien fehlt deshalb. Die US-Werte stammen aus einer Stichprobe und sind bei kleinen Gruppen ungenau.",
+        "Die Grafik zeigt nicht, warum sich die Werte unterscheiden. In beide Staaten wandern verschiedene Menschen aus verschiedenen Gründen ein."
+      ],
+      "quelle": "PKS Bundeskriminalamt, Berichtsjahre 2023–2025, V1.0, Tabellen T62, T40/T50 (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); Statistisches Bundesamt (Destatis), Ausländische Bevölkerung (Ausländerzentralregister), Berichtsjahre 2023–2025 und Bevölkerungsfortschreibung auf Basis Zensus 2022, Berichtsjahre 2023–2025; U.S. Census Bureau, American Community Survey 2020–2024 (Mikrodaten); Pew Research Center; eigene Berechnung."
+    },
+    "en": {
+      "titel": "Crime: in the USA, Muslim countries of origin do not stand out more than Christian ones",
+      "untertitel": "Crime among immigrants by country of origin, compared with natives of the same age and sex (1×)",
+      "hinweise": [
+        "Germany: suspects per resident, including people not resident in Germany. USA: share of people aged 18 to 54 held or housed in an institution (mostly prisons, but also immigration detention, nursing and psychiatric facilities; all offences). People who have been deported are missing. Because the measures differ, the distance between the dots is not an exact difference.",
+        "Men and women, [adjusted for age and sex](grafik:alters-und-geschlechtsbereinigte-raten) in both countries: the comparison is with Germans and with people born in the USA of the same age and sex. Several years are combined in both countries.",
+        "Religion: at least two thirds of the population of the country of origin are Muslims or Christians (2020). The religion of the immigrants themselves is not recorded. Many members of religious minorities have also emigrated to the USA.",
+        "For each religion, the chart shows the 8 largest groups in Germany (2025) with at least 10 respondents in US institutions. Syria is therefore missing. The US values come from a sample and are imprecise for small groups.",
+        "The chart does not show why the values differ. Different people immigrate to the two countries for different reasons."
+      ],
+      "quelle": "PKS Bundeskriminalamt (police crime statistics), reporting years 2023–2025, V1.0, tables T62 and T40/T50 (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); Federal Statistical Office of Germany (Destatis), Ausländische Bevölkerung (Central Register of Foreigners), reporting years 2023–2025 and Bevölkerungsfortschreibung (population estimates based on the 2022 census), reporting years 2023–2025; U.S. Census Bureau, American Community Survey 2020–2024 (microdata); Pew Research Center; own calculation.",
+      "adresse": "same-origin-germany-and-usa",
+      "seitentitel": "Crime by religion of the country of origin: Germany and USA",
+      "beschreibung": "Immigrants from mostly Muslim and mostly Christian countries in Germany and the USA, each compared with the native population.",
+      "stichworte": [
+        "Afghanistan",
+        "Albania",
+        "Brazil",
+        "Christian majority",
+        "Ghana",
+        "Hungary",
+        "Iran",
+        "Iraq",
+        "Italy",
+        "Morocco",
+        "Muslim majority",
+        "Pakistan",
+        "Poland",
+        "Romania",
+        "Russia",
+        "Somalia",
+        "Turkey",
+        "Ukraine",
+        "same as natives"
+      ]
+    }
+  },
+  "quellen": [
+    {
+      "id": "bka_pks",
+      "anbieter": "Bundeskriminalamt",
+      "inhalt": "Polizeiliche Kriminalstatistik: Tabellen zu Tatverdächtigen, Opfern, Belastungszahlen und Bevölkerung",
+      "lizenz": "Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0)",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Änderungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
+      ],
+      "datenseite": "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
+    },
+    {
+      "id": "destatis",
+      "anbieter": "Statistisches Bundesamt (Destatis)",
+      "inhalt": "Ausländerzentralregister und Bevölkerungsfortschreibung (statistische Berichte)",
+      "lizenz": "Weiterverbreitung mit Quellenangabe gestattet",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Änderungen, Kürzungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.destatis.de/DE/Service/Impressum/copyright-allgemein.html"
+      ],
+      "datenseite": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/_inhalt.html"
+    },
+    {
+      "id": "us_census",
+      "anbieter": "U.S. Census Bureau",
+      "inhalt": "American Community Survey, Mikrodaten 2020–2024; veröffentlicht wird nur eine verdichtete Tabelle",
+      "lizenz": "kein Lizenztext belegt",
+      "auszuege": "ja",
+      "bedingungen": [
+        "keine Personen oder Haushalte identifizieren",
+        "eigene Auswertung als solche kennzeichnen"
+      ],
+      "links": [
+        "https://www.census.gov/about/policies/citation.html"
+      ],
+      "datenseite": "https://www.census.gov/programs-surveys/acs/microdata.html"
+    },
+    {
+      "id": "pew_religion",
+      "anbieter": "Pew Research Center, über Our World in Data",
+      "inhalt": "Muslim- und Christenanteil je Staat",
+      "lizenz": "Nutzungsbedingungen von Pew",
+      "auszuege": "ungeklaert",
+      "bedingungen": [
+        "Haftungsausschluss beifügen (Feld pflichthinweis)"
+      ],
+      "links": [
+        "https://www.pewresearch.org/about/terms-and-conditions/"
+      ],
+      "datenseite": "https://www.pewresearch.org/dataset/dataset-of-global-religious-composition-estimates-for-2010-and-2020/",
+      "pflichthinweis": "Pew Research Center bears no responsibility for the analyses or interpretations of the data presented here. The opinions expressed herein, including any implications for policy, are those of the author and not of Pew Research Center."
+    }
+  ],
+  "dateien": {
+    "de": {
+      "png": "gleiche-herkunft-deutschland-und-usa.png",
+      "vorschau": "gleiche-herkunft-deutschland-und-usa_vorschau.webp",
+      "teilen": "gleiche-herkunft-deutschland-und-usa_teilen.png"
+    },
+    "en": {
+      "png": "gleiche-herkunft-deutschland-und-usa_en.png",
+      "vorschau": "gleiche-herkunft-deutschland-und-usa_en_vorschau.webp",
+      "teilen": "gleiche-herkunft-deutschland-und-usa_en_teilen.png"
+    }
+  },
+  "pruefsummen": {
+    "gleiche-herkunft-deutschland-und-usa.png": "bdf5d1e768bbec36fdc8228105aa957290e53271c5c585a4fabf889c2b0fae9a",
+    "gleiche-herkunft-deutschland-und-usa_en.png": "e7684bbceb210f0a258219ef561793a219f82ec10aeffdaad7bf3b44eddccda6",
+    "gleiche-herkunft-deutschland-und-usa_en_teilen.png": "95236e8f1c8fdee717491b2dc724e23e3e5dc42a54ad84e800e8d13d8c85d4c0",
+    "gleiche-herkunft-deutschland-und-usa_en_vorschau.webp": "77544a8b0706d709d128e33f358c8c198ffcda303945a913ead2dd3d75dc149a",
+    "gleiche-herkunft-deutschland-und-usa_teilen.png": "e7ffd35f844b564eeff95ad68b596a6d61e3fc8a360ea9da1a512fb08b86a05a",
+    "gleiche-herkunft-deutschland-und-usa_vorschau.webp": "483d6fc847acfcb04e2f7f0abda5b99ad3aa94d562291182cacea1d0ebe97a55"
+  }
+}

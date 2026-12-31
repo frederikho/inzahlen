@@ -1,0 +1,50 @@
+---
+// Feld für eine interne Notiz, nur in der Ansicht „alles“. Den Text lädt lib/notizen.ts.
+import { VORSCHAU } from "../lib/umgebung";
+
+interface Props {
+  /** wozu die Notiz gehört; die zulässigen Arten stehen in redaktion.mjs */
+  art: "grafik" | "einblick" | "artikel";
+  id: string;
+}
+const { art, id } = Astro.props;
+---
+
+{
+  VORSCHAU && (
+    <label class="notiz" data-art={art} data-notiz={id} hidden>
+      <span>Interne Notiz</span>
+      <textarea rows="1" placeholder="To-do, offene Frage, Grund …" autocomplete="off" />
+      <small role="status" />
+      <script>
+        import { starteNotizen } from "../lib/notizen";
+        starteNotizen(() => document.dispatchEvent(new Event("notizen")));
+      </script>
+    </label>
+  )
+}
+
+<style>
+  .notiz {
+    display: block;
+    margin-top: 10px;
+    color: var(--text-leise);
+    font-size: 0.8rem;
+  }
+  .notiz[hidden] {
+    display: none;
+  }
+  textarea {
+    display: block;
+    width: 100%;
+    margin-top: 3px;
+    padding: 0.45em 0.7em;
+    border: 1px dashed #b9a566;
+    border-radius: 8px;
+    background: #fffcf2;
+    color: var(--text);
+    font: 0.92rem/1.45 var(--schrift);
+    resize: vertical;
+    field-sizing: content;
+  }
+</style>

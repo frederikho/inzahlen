@@ -1,0 +1,702 @@
+# Englische Texte der Grafiken: Paare ["deutsch", "englisch"], gelesen von uebersetzung.py.
+# {a} steht für einen eingesetzten Wert. Der deutsche Text muss genau dem im Grafikmodul entsprechen;
+# ändert er sich, bricht `grafiken.py --sprache en` ab und nennt ihn.
+# Begriffe: Ausländer = foreigners, Tatverdächtige = suspects, Kriminalitätsrate = crime rate,
+# Körperverletzung = assault, gefährliche und schwere Körperverletzung = aggravated assault,
+# Staatsbürgerschaft = citizenship, Migrationshintergrund = migrant background
+
+[allgemein]
+texte = [
+  ["Ausländer", "Foreigners"],
+  ["Deutsche", "Germans"],
+  ["Insgesamt", "Total"],
+  ["Männer", "Men"],
+  ["Frauen", "Women"],
+  ["wie Deutsche", "same as Germans"],
+  ["Rate", "Rate"],
+  ["Bevölkerung", "Population"],
+  ["ausgewählte Staatsbürgerschaften", "selected citizenships"],
+  ["übrige", "others"],
+  ["Alle Ausländer", "All foreigners"],
+  ["Alle Straftaten", "All offences"],
+  ["Körperverletzung", "Assault"],
+  ["Raub", "Robbery"],
+  ["Diebstahl", "Theft"],
+  ["Betrug", "Fraud"],
+  ["Beleidigung", "Insult"],
+  ["Sachbeschädigung", "Property damage"],
+  ["Rauschgiftdelikte", "Drug offences"],
+  ["Straftaten gegen das Leben", "Offences against life"],
+  ["Gegen das Leben", "Offences against life"],
+  ["Sexualdelikte insgesamt", "All sexual offences"],
+  ["Mord und Totschlag", "Murder and manslaughter"],
+  ["Gefährliche und schwere Körperverletzung", "Aggravated assault"],
+  ["Gefährliche und schwere\nKörperverletzung", "Aggravated\nassault"],
+  ["Vergewaltigung, sexuelle\nÜbergriffe und Belästigung", "Rape, sexual assault\nand harassment"],
+  # Länder und Regionen
+  ["Afghanistan", "Afghanistan"], ["Albanien", "Albania"], ["Algerien", "Algeria"], ["Australien", "Australia"],
+  ["Ägypten", "Egypt"], ["Bangladesch", "Bangladesh"], ["Belgien", "Belgium"], ["Brasilien", "Brazil"],
+  ["Bulgarien", "Bulgaria"], ["China", "China"], ["Dänemark", "Denmark"], ["Deutschland", "Germany"],
+  ["Finnland", "Finland"], ["Frankreich", "France"], ["Gambia", "The Gambia"], ["Georgien", "Georgia"],
+  ["Ghana", "Ghana"], ["Griechenland", "Greece"], ["Großbritannien", "United Kingdom"], ["Indien", "India"],
+  ["Indonesien", "Indonesia"], ["Irak", "Iraq"], ["Iran", "Iran"], ["Irland", "Ireland"], ["Israel", "Israel"],
+  ["Italien", "Italy"], ["Japan", "Japan"], ["Kanada", "Canada"], ["Kosovo", "Kosovo"], ["Kroatien", "Croatia"],
+  ["Libanon", "Lebanon"], ["Libyen", "Libya"], ["Luxemburg", "Luxembourg"], ["Marokko", "Morocco"],
+  ["Mexiko", "Mexico"], ["Niederlande", "Netherlands"], ["Nigeria", "Nigeria"], ["Österreich", "Austria"],
+  ["Pakistan", "Pakistan"], ["Polen", "Poland"], ["Portugal", "Portugal"], ["Rumänien", "Romania"],
+  ["Russische Föderation", "Russia"], ["Russland", "Russia"], ["Schweden", "Sweden"], ["Schweiz", "Switzerland"],
+  ["Serbien", "Serbia"], ["Somalia", "Somalia"], ["Spanien", "Spain"], ["Syrien", "Syria"], ["Thailand", "Thailand"],
+  ["Tunesien", "Tunisia"], ["Türkei", "Turkey"], ["Ukraine", "Ukraine"], ["Ungarn", "Hungary"], ["USA", "USA"],
+  ["Vietnam", "Vietnam"],
+  # nur in den Daten, für die Suche
+  ["Argentinien", "Argentina"], ["Armenien", "Armenia"], ["Aserbaidschan", "Azerbaijan"], ["Äthiopien", "Ethiopia"],
+  ["Belarus", "Belarus"], ["Bosnien und Herzegowina", "Bosnia and Herzegovina"], ["Chile", "Chile"],
+  ["Cote d'Ivoire", "Côte d'Ivoire"], ["Eritrea", "Eritrea"], ["Großbritannien/Nordirland", "United Kingdom"],
+  ["Guinea", "Guinea"], ["Jemen", "Yemen"], ["Jordanien", "Jordan"], ["Kamerun", "Cameroon"],
+  ["Kasachstan", "Kazakhstan"], ["Kenia", "Kenya"], ["Kirgisistan", "Kyrgyzstan"], ["Kolumbien", "Colombia"],
+  ["Kongo, Demokratische Republik", "Democratic Republic of the Congo"], ["Korea, Republik", "South Korea"],
+  ["Lettland", "Latvia"], ["Litauen", "Lithuania"], ["Moldau", "Moldova"], ["Montenegro", "Montenegro"],
+  ["Nepal", "Nepal"], ["Nordmazedonien", "North Macedonia"], ["Peru", "Peru"], ["Philippinen", "Philippines"],
+  ["Slowakei", "Slovakia"], ["Slowenien", "Slovenia"], ["Sri Lanka", "Sri Lanka"], ["Sudan", "Sudan"],
+  ["Tadschikistan", "Tajikistan"], ["Taiwan", "Taiwan"], ["Togo", "Togo"],
+  ["Tschechische Republik", "Czech Republic"], ["Usbekistan", "Uzbekistan"], ["Venezuela", "Venezuela"],
+  # Hinweise, die auf mehreren Grafiken stehen
+  ["„Straftaten gegen das Leben“ umfasst Mord, Totschlag, Tötung auf Verlangen, fahrlässige Tötung (ohne Verkehrsunfälle) und strafbaren Schwangerschaftsabbruch. Die meisten Tatverdächtigen entfallen auf Mord und Totschlag.",
+   "“Offences against life” covers murder, manslaughter, killing on request, negligent homicide (excluding traffic accidents) and illegal abortion. Most suspects fall under murder and manslaughter."],
+  ["Die Einwohnerzahlen stammen aus dem Ausländerzentralregister. Mit der amtlichen Bevölkerungsstatistik wären die Raten der Ausländer etwa ein Siebtel höher.",
+   "Population figures come from the Central Register of Foreigners. Using the official population statistics, the rates for foreigners would be about one seventh higher."],
+  ["Gezählt werden nur Tatverdächtige mit Wohnsitz in Deutschland. Nicht enthalten sind Menschen mit Wohnsitz im Ausland, etwa Touristen, sowie Menschen ohne festen oder mit unbekanntem Wohnsitz.",
+   "Only suspects resident in Germany are counted. People living abroad, such as tourists, and people with no fixed or no known residence are not included."],
+  ["Ausländerrechtliche Verstöße sind nicht enthalten, weil sie fast nur Ausländer begehen können.",
+   "Immigration offences are excluded because almost only foreigners can commit them."],
+  ["Wer mehrmals Opfer wird, zählt mehrmals. Enthalten sind auch Menschen ohne Wohnsitz in Deutschland, aber nur Taten, von denen die Polizei weiß.",
+   "Anyone who becomes a victim several times is counted several times. People not resident in Germany are included, but only offences known to the police."],
+  ["Jugendliche: Neuntklässler. Die Studien sind verschieden angelegt; sie zeigen keine Entwicklung über die Jahre.",
+   "Young people: ninth-grade pupils. The studies differ in design; they do not show a trend over the years."],
+]
+# Ersetzungen in der Quellenzeile, der Reihe nach. Amtliche Titel bleiben deutsch
+quelle = [
+  ["Tatverdächtigenbelastungszahlen Deutsche", "suspect rates for Germans"],
+  ["Statistik des Deutschen Reichs, Band 451", "Statistik des Deutschen Reichs, vol. 451"],
+  ["Statistische Jahrbücher für das Deutsche Reich 1914 und 1939/40", "Statistische Jahrbücher für das Deutsche Reich (statistical yearbooks) 1914 and 1939/40"],
+  ["Todesursachenstatistik; Oberwittler in: Rahlf (Hg.)", "Todesursachenstatistik (cause-of-death statistics); Oberwittler in: Rahlf (ed.)"],
+  ["Statistische Jahrbücher für das Deutsche Reich 1934", "Statistische Jahrbücher für das Deutsche Reich (statistical yearbooks) 1934"],
+  ["Bände 61 und 74", "vols. 61 and 74"],
+  ["T40/T50, Tatverdächtigenbelastungszahlen und Bevölkerungstabellen", "T40/T50, suspect rates and population tables"],
+  ["Tatverdächtigenbelastungszahlen T40/T50 und Bevölkerungstabellen", "suspect rates T40/T50 and population tables"],
+  ["Bevölkerungstabellen", "population tables"],
+  ["Statistische Jahrbücher für das Deutsche Reich 1903, 1908, 1914 und 1939/40", "Statistische Jahrbücher für das Deutsche Reich (statistical yearbooks) 1903, 1908, 1914 and 1939/40"],
+  ["Statistisches Bundesamt (Destatis), Strafverfolgung", "Federal Statistical Office of Germany (Destatis), Strafverfolgung (convictions)"],
+  ["Statistische Berichte) und Bevölkerungsfortschreibung;", "Statistische Berichte) and Bevölkerungsfortschreibung (population estimates);"],
+  ["Tabellen T62 und T40/T50", "tables T62 and T40/T50"],
+  ["Tabellen T62 und T40", "tables T62 and T40"],
+  ["Tabellen T62, T40/T50", "tables T62 and T40/T50"],
+  ["Tabellen T62 und T911", "tables T62 and T911"],
+  ["Tabellen ", "tables "],
+  ["Tabelle ", "table "],
+  ["Zeitreihen T40 und T50", "T40/T50"],
+  ["Ausländische Bevölkerung (Ausländerzentralregister)", "Ausländische Bevölkerung (Central Register of Foreigners)"],
+  ["Bevölkerungsfortschreibung auf Basis Zensus 2022", "Bevölkerungsfortschreibung (population estimates based on the 2022 census)"],
+  ["Statistik der Bundesagentur für Arbeit, Entgelte Dezember", "Federal Employment Agency (Statistik der Bundesagentur für Arbeit), pay, December"],
+  ["Statistik der Bundesagentur für Arbeit, Dezember", "Federal Employment Agency (Statistik der Bundesagentur für Arbeit), December"],
+  ["Lagebild „Geschlechtsspezifisch gegen Frauen gerichtete Straftaten 2025“, S. 23, 32 und 60", "report “Geschlechtsspezifisch gegen Frauen gerichtete Straftaten 2025”, pp. 23, 32 and 60"],
+  ["(Mikrodaten)", "(microdata)"],
+  ["KFN-Forschungsberichte 107, 144 und 171", "KFN research reports 107, 144 and 171"],
+  ["Schwind u. a. 2001", "Schwind et al. 2001"],
+  ["eigene Standardisierung", "own calculation"],
+  ["eigene Berechnung", "own calculation"],
+  ["Eigene Berechnungen", "Own calculations"],
+]
+
+[grafik.07_anteil_deutsche_nichtdeutsche]
+adresse = "share-of-germans-and-foreigners"
+seitentitel = "Share of foreigners among crime suspects in Germany, 2025"
+beschreibung = "Germans and foreigners among suspects resident in Germany, compared with their share of the population, by type of offence."
+texte = [
+  ["Ausländer sind unter Tatverdächtigen etwa doppelt so stark vertreten wie in der Bevölkerung", "Foreigners’ share of crime suspects in Germany is about twice their share of the population"],
+  ["Anteil an den Tatverdächtigen mit Wohnsitz in Deutschland 2025, Personen ab 8 Jahren.", "Share of suspects resident in Germany, 2025, people aged 8 and over."],
+  ["Nicht bereinigt nach Alter, Geschlecht, Einkommen oder anderen Faktoren.", "Not adjusted for age, sex, income or other factors."],
+  ["Gezählt werden nur Tatverdächtige mit Wohnsitz in Deutschland, damit der Vergleich mit der Bevölkerung passt. Touristen sowie Menschen ohne festen oder mit unbekanntem Wohnsitz sind also nicht enthalten.",
+   "Only suspects resident in Germany are counted, so that the comparison with the population is valid. Tourists and people with no fixed or no known residence are therefore not included."],
+  ["In Medienberichten stehen oft höhere Anteile, weil dort alle Tatverdächtigen zählen. [So gerechnet](grafik:von-1000-tatverdaechtigen) wären {a} statt {b} Prozent der Tatverdächtigen Ausländer.",
+   "Media reports often give higher shares because they count all suspects. [Calculated that way](grafik:von-1000-tatverdaechtigen), {a} rather than {b} per cent of suspects would be foreigners."],
+  ["Ausländerrechtliche Verstöße, etwa unerlaubte Einreise, sind nicht enthalten, weil sie fast nur Ausländer begehen können.",
+   "Immigration offences, such as illegal entry, are excluded because almost only foreigners can commit them."],
+  ["Gezeigt sind häufige und besonders schwere Straftaten, nicht alle. Wer wegen mehrerer Straftaten verdächtigt wird, zählt bei jeder mit, insgesamt aber nur einmal.",
+   "The chart shows common and particularly serious offences, not all. Someone suspected of several offences is counted under each of them, but only once in the total."],
+  ["„Sexualdelikte insgesamt“ umfasst alle Straftaten gegen die sexuelle Selbstbestimmung, auch die Verbreitung pornografischer Inhalte.",
+   "“All sexual offences” covers all offences against sexual self-determination, including the distribution of pornographic content."],
+  ["Ausländer sind im Schnitt [jünger und häufiger männlich](grafik:altersaufbau) als Deutsche. Das erklärt rechnerisch [einen Teil des Unterschieds](grafik:alters-und-geschlechtsbereinigte-raten). Auch Einkommen und andere Faktoren sind nicht berücksichtigt.",
+   "Foreigners are [younger on average and more often male](grafik:altersaufbau) than Germans. Statistically this accounts for [part of the difference](grafik:alters-und-geschlechtsbereinigte-raten). Income and other factors are not taken into account either."],
+  ["Das Bundeskriminalamt veröffentlicht für Tatverdächtige mit Wohnsitz in Deutschland nur Raten je 100.000 Einwohner. Die Zahl der Tatverdächtigen haben wir daraus zurückgerechnet.",
+   "For suspects resident in Germany, the Federal Criminal Police Office only publishes rates per 100,000 inhabitants. We derived the number of suspects from these rates."],
+  ["Alle Straftaten\nohne ausländerrechtliche Verstöße", "All offences\nexcluding immigration offences"],
+]
+
+[grafik.09_von_1000_tatverdaechtigen]
+adresse = "out-of-1000-suspects"
+seitentitel = "Who are the crime suspects in Germany? Out of 1,000 people"
+beschreibung = "All suspects in 2025 scaled down to 1,000: Germans and foreigners from Europe, the Middle East and other regions of the world."
+texte = [
+  ["Von 1.000 Tatverdächtigen sind {a} Deutsche und {b} Ausländer", "Out of 1,000 crime suspects in Germany, {a} are Germans and {b} are foreigners"],
+  ["Alle Straftaten in Deutschland {jahr}. Zum Vergleich: Von 1.000 Einwohnern sind {a} Ausländer.", "All offences in Germany, {jahr}. For comparison: out of 1,000 residents, {a} are foreigners."],
+  ["Ohne ausländerrechtliche Verstöße. Gezählt sind auch Tatverdächtige ohne Wohnsitz in Deutschland, etwa Touristen. Ohne sie wären es {a} Ausländer. Nicht nach Alter und Geschlecht bereinigt. Die Türkei zählt hier zum Nahen Osten.",
+   "Excludes immigration offences. Includes suspects not resident in Germany, such as tourists; without them, the figure would be {a} foreigners. Not adjusted for age and sex. Turkey is counted as part of the Middle East here."],
+  ["Ein Kästchen steht für einen von 1.000 Tatverdächtigen. Insgesamt waren es {a}.",
+   "Each square stands for one in 1,000 suspects. There were {a} in total."],
+  ["Die Grafik zeigt, wie groß die Gruppen unter den Tatverdächtigen sind. Wie oft jemand aus einer Gruppe verdächtigt wird, zeigt sie nicht: Europa steht auch deshalb weit oben, weil viele Europäer in Deutschland leben. [Eine hohe Rate bedeutet nicht automatisch einen großen Anteil](grafik:rate-und-anteil).",
+   "The chart shows how large the groups are among suspects. It does not show how often someone from a group is suspected: Europe ranks high partly because many Europeans live in Germany. [A high rate does not automatically mean a large share](grafik:rate-und-anteil)."],
+  ["Von den {a} Tatverdächtigen aus Europa kommen {b} aus der EU und {c} aus anderen Staaten, etwa der Ukraine, Serbien oder dem Kosovo.",
+   "Of the {a} suspects from Europe, {b} are from the EU and {c} from other countries, such as Ukraine, Serbia or Kosovo."],
+  ["Zum Nahen Osten zählt hier auch die Türkei, zu Europa auch Russland und zum übrigen Asien auch Afghanistan. „Übrige“ sind Amerika, Australien und Ozeanien sowie Menschen ohne oder mit ungeklärter Staatsbürgerschaft.",
+   "Here the Middle East includes Turkey, Europe includes Russia, and the rest of Asia includes Afghanistan. “Other” covers the Americas, Australia and Oceania, as well as people who are stateless or whose citizenship is unclear."],
+  ["Gezählt sind auch Tatverdächtige ohne Wohnsitz in Deutschland. Nur [mit Wohnsitz in Deutschland](grafik:anteil-deutsche-und-auslaender) sind es {a} Ausländer von 1.000.",
+   "Suspects not resident in Germany are also counted. Among those [resident in Germany](grafik:anteil-deutsche-und-auslaender) only, {a} in 1,000 are foreigners."],
+  ["Europa", "Europe"], ["Naher Osten", "Middle East"], ["und Nordafrika", "and North Africa"], ["Übriges Asien", "Rest of Asia"],
+  ["Afrika südlich", "Sub-Saharan"], ["der Sahara", "Africa"], ["Übrige", "Other"],
+]
+
+[grafik.10_haeufigkeit_gegen_anteil]
+adresse = "crime-rate-and-share"
+seitentitel = "Crime rate and share of suspects by citizenship in Germany"
+beschreibung = "Aggravated assault in 2025: crime rate of each citizenship group in Germany and its share of all suspects."
+texte = [
+  ["Hohe Rate heißt nicht automatisch großer Anteil", "A high crime rate does not automatically mean a large share of suspects"],
+  ["Kriminalitätsrate und Anteil an den Tatverdächtigen nach Staatsbürgerschaft, gefährliche und schwere Körperverletzung {jahr}.", "Crime rate and share of suspects in Germany by citizenship, aggravated assault, {jahr}."],
+  ["Nicht eingezeichnet: Deutsche, {a} der Tatverdächtigen. Staaten mit mindestens 20 Tatverdächtigen. Nicht nach Alter und Geschlecht bereinigt.", "Not shown: Germans, {a} of suspects. Countries with at least 20 suspects. Not adjusted for age and sex."],
+  ["Lesebeispiel: Algerier haben die {a}-fache Rate der Deutschen, machen aber nur {b} der Tatverdächtigen aus, weil vergleichsweise wenige Algerier in Deutschland leben.",
+   "Example: Algerians have {a} times the rate of Germans but make up only {b} of suspects, because comparatively few Algerians live in Germany."],
+  ["Wie sich alle Tatverdächtigen auf Deutsche und Ausländer aus verschiedenen Weltregionen verteilen, zeigt [eine andere Grafik](grafik:von-1000-tatverdaechtigen).",
+   "[Another chart](grafik:von-1000-tatverdaechtigen) shows how all suspects are divided between Germans and foreigners from different regions of the world."],
+  ["Gezählt sind auch Tatverdächtige ohne Wohnsitz in Deutschland. Alter und Geschlecht sind nicht berücksichtigt; für alle Ausländer zusammen gibt es [bereinigte Raten](grafik:alters-und-geschlechtsbereinigte-raten).",
+   "Suspects not resident in Germany are also counted. Age and sex are not taken into account; [adjusted rates](grafik:alters-und-geschlechtsbereinigte-raten) are available for all foreigners combined."],
+  ["{land}: {a}-fache Rate,\n{b} der Tatverdächtigen", "{land}: {a} times the rate,\n{b} of suspects"],
+  ["Rate im Vergleich zu Deutschen (1× = gleich)", "Rate compared with Germans (1× = the same)"],
+  ["Anteil an allen Tatverdächtigen", "Share of all suspects"],
+]
+
+[grafik.11_altersaufbau]
+adresse = "age-structure"
+seitentitel = "Age structure of Germans and foreigners in Germany"
+beschreibung = "Share of each age group by sex at the end of 2025: Germans compared with foreigners and three selected citizenships."
+texte = [
+  ["Ausländer in Deutschland sind häufiger jung und männlich als Deutsche", "Foreigners in Germany are more often young and male than Germans"],
+  ["Altersaufbau nach Staatsbürgerschaft, Ende 2025. Es gibt Ausnahmen wie Thailand. Junge Männer werden bei Deutschen wie Ausländern weit häufiger verdächtigt als Ältere und Frauen.",
+   "Age structure by citizenship, end of 2025. There are exceptions such as Thailand. Among Germans and foreigners alike, young men are suspected of crimes far more often than older people and women."],
+  ["Anteil jeder Altersgruppe an allen Personen der jeweiligen Staatsbürgerschaft.", "Share of each age group among all people with that citizenship."],
+  ["Die drei Länder sind ausgewählte Beispiele. Unter den Staatsbürgerschaften mit mindestens {a} Personen in Deutschland hat Afghanistan den höchsten Anteil von Männern zwischen 15 und 34 Jahren ({b}) und Thailand den niedrigsten ({c}). Bei Deutschen sind es {d}.",
+   "The three countries are selected examples. Among citizenships with at least {a} people in Germany, Afghanistan has the highest share of men aged 15 to 34 ({b}) and Thailand the lowest ({c}). Among Germans it is {d}."],
+  ["Der Überschuss zeigt, um wie viel ein Geschlecht das andere in derselben Altersgruppe übersteigt. Insgesamt sind {a} der Ausländer und {b} der Deutschen Männer oder Jungen.",
+   "The surplus shows by how much one sex outnumbers the other within the same age group. Overall, {a} of foreigners and {b} of Germans are men or boys."],
+  ["{a} der Menschen mit thailändischer Staatsbürgerschaft in Deutschland [sind Frauen](grafik:maenner-und-frauen-nach-staatsangehoerigkeit).", "{a} of people with Thai citizenship in Germany [are women](grafik:maenner-und-frauen-nach-staatsangehoerigkeit)."],
+  ["Der Altersaufbau ist wichtig, um [Kriminalitätsraten zu vergleichen](grafik:alters-und-geschlechtsbereinigte-raten): [Junge Männer](grafik:deutsche-nach-alter-und-geschlecht) werden bei Deutschen wie bei Ausländern weit häufiger verdächtigt als Ältere und Frauen.",
+   "Age structure matters when [comparing crime rates](grafik:alters-und-geschlechtsbereinigte-raten): among Germans and foreigners alike, [young men](grafik:deutsche-nach-alter-und-geschlecht) are suspected far more often than older people and women."],
+  ["Gezählt wird nach Staatsbürgerschaft, nicht nach Migrationshintergrund: Auch in Deutschland geborene Menschen ohne deutsche Staatsbürgerschaft zählen als Ausländer. Wer eingebürgert ist oder neben einer anderen die deutsche Staatsbürgerschaft hat, zählt als deutsch.",
+   "People are counted by citizenship, not by migrant background: people born in Germany without German citizenship count as foreigners. Anyone who has been naturalised, or who holds German citizenship alongside another, counts as German."],
+  ["Die Zahlen für Ausländer stammen aus dem Ausländerzentralregister, die für Deutsche aus der Bevölkerungsfortschreibung.",
+   "The figures for foreigners come from the Central Register of Foreigners; those for Germans come from the official population estimates."],
+  ["ab 85", "85+"],
+  ["davon Überschuss eines Geschlechts", "of which surplus of one sex"],
+  ["Männer 15–34: {a}", "Men 15–34: {a}"],
+]
+
+[grafik.05_ansaessige_alters_geschlechtsbereinigt]
+adresse = "crime-rates-adjusted-for-age-and-sex"
+seitentitel = "Crime rates of foreigners in Germany, adjusted for age and sex"
+beschreibung = "Suspects resident in Germany per 100,000 inhabitants, 2009–2025: foreigners and Germans, with and without adjustment for age and sex."
+texte = [
+  ["Ausländer haben höhere Kriminalitätsraten als Deutsche", "Foreigners in Germany have higher crime rates than Germans"],
+  ["Alter und Geschlecht erklären rund ein Drittel des Unterschieds, auch bereinigt bleibt er bestehen. Tatverdächtige mit Wohnsitz in Deutschland je 100.000 Einwohner ab 8 Jahren, 2009–2025.",
+   "Age and sex explain about a third of the difference; it remains even after adjustment. Suspects resident in Germany per 100,000 inhabitants aged 8 and over, 2009–2025."],
+  ["Bereinigt: als wären beide Gruppen nach Alter und Geschlecht gleich zusammengesetzt. Verschiedene Skalen.", "Adjusted: as if both groups had the same composition by age and sex. Scales differ."],
+  ["Ausländer sind im Durchschnitt [jünger und häufiger männlich](grafik:altersaufbau) als Deutsche, und [junge Männer](grafik:deutsche-nach-alter-und-geschlecht) werden in allen Gruppen häufiger verdächtigt. Bereinigt zeigt die Grafik, wie hoch die Raten wären, wenn beide Gruppen die Alters- und Geschlechtsstruktur der Gesamtbevölkerung von 2025 hätten. Gerechnet wird mit 13 Altersgruppen und Geschlecht; ab 60 Jahren gibt es nur eine gemeinsame Gruppe.",
+   "Foreigners are [younger on average and more often male](grafik:altersaufbau) than Germans, and [young men](grafik:deutsche-nach-alter-und-geschlecht) are suspected more often in every group. The adjusted lines show what the rates would be if both groups had the age and sex structure of the total population in 2025. The calculation uses 13 age groups and sex; everyone aged 60 and over is in a single group."],
+  ["„Rund ein Drittel“ bezieht sich auf den Abstand der Raten im Jahr 2025. Bereinigt ist er bei Straftaten gegen das Leben um {a} Prozent kleiner, bei Raub um {b} und bei Körperverletzung um {c}. „Erklären“ ist rechnerisch gemeint; woher der übrige Unterschied kommt, zeigt die Grafik nicht.",
+   "“About a third” refers to the gap between the rates in 2025. After adjustment it is {a} per cent smaller for offences against life, {b} per cent for robbery and {c} per cent for assault. “Explain” is meant in a statistical sense; the chart does not show where the remaining difference comes from."],
+  ["Die Rate der Ausländer betrug 2025 [gegenüber der Rate der Deutschen](grafik:ueberrepraesentation-schrittweise) bei Straftaten gegen das Leben das {a}-Fache, bereinigt das {b}-Fache, bei Raub das {c}-Fache, bereinigt das {d}-Fache, bei Körperverletzung das {e}-Fache, bereinigt das {f}-Fache.",
+   "In 2025 the rate for foreigners was {a} times [that of Germans](grafik:ueberrepraesentation-schrittweise) for offences against life ({b} times after adjustment), {c} times for robbery ({d} times after adjustment) and {e} times for assault ({f} times after adjustment)."],
+  ["Andere Unterschiede, etwa [Einkommen](grafik:einkommen-und-verdachtsrate), Wohnort, [Anzeigeverhalten](grafik:dunkelfeld-anzeigen) oder Kontrollen, sind nicht berücksichtigt.",
+   "Other differences, such as [income](grafik:einkommen-und-verdachtsrate), place of residence, [reporting behaviour](grafik:dunkelfeld-anzeigen) or police checks, are not taken into account."],
+  ["Bis 2012 beruht die Bevölkerungszahl auf Fortschreibungen vor dem Zensus 2011, von 2013 bis 2023 auf dem Zensus 2011 und ab 2024 auf dem Zensus 2022. Beide Umstellungen senkten die Zahl der Ausländer und erhöhten damit ihre Rate. Ihr Anstieg 2013 und 2024 ist deshalb zum Teil rechnerisch.",
+   "Up to 2012 the population figure is based on estimates from before the 2011 census, from 2013 to 2023 on the 2011 census, and from 2024 on the 2022 census. Both changes lowered the number of foreigners and thus raised their rate. The increases in 2013 and 2024 are therefore partly a statistical artefact."],
+  ["Die Reihe beginnt 2009, weil das Bundeskriminalamt die Raten der Ansässigen erst seit der Umstellung der Zählweise in diesem Jahr veröffentlicht.",
+   "The series starts in 2009 because the Federal Criminal Police Office has published rates for residents only since it changed its counting method that year."],
+  ["bereinigt", "adjusted"],
+  ["unbereinigt", "unadjusted"],
+]
+
+[grafik.06_ueberrepraesentation_schrittweise]
+adresse = "overrepresentation-step-by-step"
+seitentitel = "Do foreigners in Germany commit more crime? Rates compared"
+beschreibung = "How strongly foreigners are overrepresented among crime suspects in Germany depends on the calculation. Comparison for 2025."
+texte = [
+  ["Wie stark sind Ausländer überrepräsentiert? Das hängt davon ab, wie man rechnet", "How overrepresented are foreigners among crime suspects? It depends on how you calculate"],
+  ["Kriminalitätsraten von Ausländern in Deutschland {jahr} im Vergleich zu Deutschen (1×), schrittweise bereinigt um Wohnsitz, Alter und Geschlecht.",
+   "Crime rates of foreigners in Germany in {jahr} compared with Germans (1×), adjusted step by step for residence, age and sex."],
+  ["Nicht berücksichtigt: soziale Lage, Wohnort, Anzeigeverhalten und Kontrolldichte.", "Not taken into account: social circumstances, place of residence, reporting behaviour and intensity of policing."],
+  ["Kriminalitätsrate heißt hier: Tatverdächtige laut Polizeilicher Kriminalstatistik je Einwohner, Personen ab 8 Jahren. 3× bedeutet: dreimal so viele Tatverdächtige je Einwohner wie bei Deutschen.",
+   "Crime rate here means suspects recorded in the police crime statistics per resident, people aged 8 and over. 3× means three times as many suspects per resident as among Germans."],
+  ["„Nur mit Wohnsitz in Deutschland“ lässt zum Beispiel Touristen weg, weil sie nicht zu den Einwohnern zählen. „Alters- und geschlechtsbereinigt“ berücksichtigt, dass Ausländer im Schnitt [jünger und häufiger männlich](grafik:altersaufbau) sind.",
+   "“Residents of Germany only” leaves out tourists, for example, because they do not count as residents. “Adjusted for age and sex” takes into account that foreigners are [younger on average and more often male](grafik:altersaufbau)."],
+  ["Bei „Vergewaltigung, sexuelle Übergriffe und Belästigung“ sind sexueller Missbrauch von Kindern und pornografische Inhalte nicht enthalten. Für alle Sexualdelikte zusammen ist der Abstand kleiner: {a} nur mit Wohnsitz in Deutschland, {b} zusätzlich alters- und geschlechtsbereinigt.",
+   "“Rape, sexual assault and harassment” does not include child sexual abuse or pornographic content. For all sexual offences together the gap is smaller: {a} for residents of Germany only, {b} when also adjusted for age and sex."],
+  ["Auch der bereinigte Wert berücksichtigt weder [soziale Lage](grafik:einkommen-und-verdachtsrate) noch Wohnort, [Anzeigeverhalten](grafik:dunkelfeld-anzeigen) oder Kontrolldichte. Warum danach noch ein Unterschied bleibt, zeigt die Grafik nicht. Aus ihr folgt auch nicht, dass die Staatsbürgerschaft die Ursache ist.",
+   "Even the adjusted figure does not take into account [social circumstances](grafik:einkommen-und-verdachtsrate), place of residence, [reporting behaviour](grafik:dunkelfeld-anzeigen) or intensity of policing. The chart does not show why a difference remains after adjustment. Nor does it follow that citizenship is the cause."],
+  ["Alle Straftaten\nohne Ausländerrecht", "All offences excluding\nimmigration offences"],
+  ["Alle Tatverdächtigen", "All suspects"],
+  ["nur mit Wohnsitz in Deutschland", "residents of Germany only"],
+  ["zusätzlich alters- und geschlechtsbereinigt", "also adjusted for age and sex"],
+]
+
+[grafik.48_maenner_und_frauen_nach_land]
+adresse = "men-and-women-by-citizenship"
+seitentitel = "Men and women among foreigners in Germany by citizenship"
+beschreibung = "How many men, how many women? Shares for 14 citizenships and for Germans living in Germany at the end of 2025."
+texte = [
+  ["Unter Gambiern in Deutschland überwiegen Männer, unter Thailändern Frauen", "Most Gambians in Germany are men, most Thais are women"],
+  ["Männer und Frauen in Deutschland nach Staatsbürgerschaft, Ende 2025. Ausgewählte Länder.", "Men and women in Germany by citizenship, end of 2025. Selected countries."],
+  ["Jede Figur steht für 5 Prozent, gerundet; rechts der genauere Anteil. Jeden Alters, auch Kinder. Wer auch die deutsche Staatsbürgerschaft hat, zählt zu den Deutschen.",
+   "Each figure stands for 5 per cent, rounded; the more precise share is on the right. All ages, including children. Anyone who also holds German citizenship counts as German."],
+  ["Männer und Frauen jeden Alters, auch Kinder. Jede Figur steht für 5 Prozent, gerundet; rechts steht der genauere Anteil der Männer.",
+   "Men and women of all ages, including children. Each figure stands for 5 per cent, rounded; the more precise share of men is on the right."],
+  ["Gezählt wird nach Staatsbürgerschaft: Eingebürgerte und Menschen, die auch die deutsche haben, zählen als Deutsche; in Deutschland Geborene ohne deutsche Staatsbürgerschaft zählen als Ausländer.",
+   "People are counted by citizenship: naturalised citizens and people who also hold German citizenship count as Germans; people born in Germany without German citizenship count as foreigners."],
+  ["Die Länder sind ausgewählt: große Gruppen und Beispiele, die auch in anderen Grafiken auffallen. Die Gruppen sind sehr verschieden groß, von rund {a} Menschen aus Gambia bis rund {b} Millionen aus der Türkei.",
+   "The countries are a selection: large groups, and examples that also stand out in other charts. The groups differ greatly in size, from around {a} people from The Gambia to around {b} million from Turkey."],
+]
+
+[grafik.26_einkommen_zusammenhang]
+adresse = "pay-and-crime-rate"
+seitentitel = "Pay and crime rates of foreigners in Germany by citizenship"
+beschreibung = "Crime rate for assault in 2025 and median pay for each citizenship group in Germany: how closely are they related?"
+texte = [
+  ["Ausländergruppen mit niedrigerem Lohn haben höhere Kriminalitätsraten", "Groups of foreigners with lower pay have higher crime rates"],
+  ["Jeder Punkt steht für die Menschen einer Staatsbürgerschaft, die in Deutschland leben. Rate: von der Polizei ermittelte Tatverdächtige je Einwohner, Körperverletzung {jahr}, im Vergleich zu Deutschen (1×).",
+   "Each dot stands for the people of one citizenship living in Germany. Rate: suspects identified by the police per resident, assault, {jahr}, compared with Germans (1×)."],
+  ["Ein Zusammenhang belegt keine Ursache. Nicht bereinigt nach Alter, Geschlecht und Arbeitslosigkeit. Lohn: nur Vollzeitbeschäftigte.",
+   "Correlation does not prove causation. Not adjusted for age, sex and unemployment. Pay: full-time employees only."],
+  ["Auf der senkrechten Achse bedeutet jeder Schritt nach oben eine Verdopplung der Rate.",
+   "On the vertical axis, each step up means the rate doubles."],
+  ["Lohn: mittleres Bruttomonatsentgelt (Median) der sozialversicherungspflichtig Vollzeitbeschäftigten der Staatsbürgerschaft. Wer nicht oder in Teilzeit arbeitet, fehlt darin.",
+   "Pay: median gross monthly pay of full-time employees subject to social insurance contributions with that citizenship. People who do not work or who work part-time are not included."],
+  ["Die schwarze Linie zeigt den Zusammenhang über {a} Staatsbürgerschaften, ohne Deutsche. Der Lohn erklärt rechnerisch rund ein Drittel der Unterschiede. Auch bei gleichem Lohn unterscheiden sich die Raten stark.",
+   "The black line shows the relationship across {a} citizenships, excluding Germans. Statistically, pay accounts for about a third of the differences. Even at the same pay, rates differ widely."],
+  ["Ein Zusammenhang belegt keine Ursache. Gruppen mit niedrigem Lohn unterscheiden sich auch in [Alter und Geschlecht](grafik:altersaufbau), Aufenthaltsstatus und Beschäftigung. Ob Menschen mit niedrigem Lohn innerhalb einer Gruppe häufiger Straftaten begehen, zeigt die Grafik nicht.",
+   "Correlation does not prove causation. Groups with low pay also differ in [age and sex](grafik:altersaufbau), residence status and employment. The chart does not show whether, within a group, people with low pay commit offences more often."],
+  ["Gezählt sind auch Tatverdächtige ohne Wohnsitz in Deutschland. In der Einwohnerzahl fehlen sie, die Raten sind deshalb etwas zu hoch.",
+   "Suspects not resident in Germany are also counted. They are missing from the population figure, so the rates are somewhat too high."],
+  ["Bei kleinen Gruppen beruhen die Werte auf wenigen Fällen, bei Japan auf {a} Tatverdächtigen.", "For small groups the values are based on few cases, for Japan on {a} suspects."],
+  ["Alle Ausländer zusammen:\n{a}-mal so hohe Rate wie Deutsche,\n{b} € statt {c} € Lohn", "All foreigners combined:\n{a} times the rate of Germans,\npay of €{b} rather than €{c}"],
+  ["{a} €", "€{a}"],
+  ["Kriminalitätsrate im Vergleich zu Deutschen", "Crime rate compared with Germans"],
+  ["So viel verdienen Menschen dieser Staatsbürgerschaft in Deutschland im Mittel (brutto im Monat)", "Median pay of people with this citizenship in Germany (gross, per month)"],
+]
+
+[grafik.51_algerier_und_aegypter]
+adresse = "algerians-and-egyptians"
+seitentitel = "Algerians and Egyptians in Germany: crime, pay, education"
+beschreibung = "Two groups from North Africa compared with Germans: crime rate, share of young men, unemployed, pay and university degrees."
+texte = [
+  ["Algerier haben eine viel höhere Kriminalitätsrate als Ägypter", "Algerians in Germany have a much higher crime rate than Egyptians"],
+  ["Dabei sind unter den Ägyptern in Deutschland mehr junge Männer. Sie verdienen aber auch mehr und haben häufiger einen Studienabschluss.",
+   "Yet there are more young men among the Egyptians in Germany. They also earn more, however, and more often have a university degree."],
+  ["Kriminalitätsrate: Tatverdächtige je Einwohner 2023–2025, ohne ausländerrechtliche Verstöße. Die Rate der Algerier ist vermutlich überhöht, weil Tatverdächtige ohne Wohnsitz in Deutschland mitzählen. Übrige Angaben nach Staatsbürgerschaft, Ende 2025.",
+   "Crime rate: suspects per resident 2023–2025, excluding immigration offences. The rate for Algerians is probably overstated because suspects not resident in Germany are included. Other figures by citizenship, end of 2025."],
+  ["Der Vergleich zeigt zwei Länder derselben Region mit vielen jungen Männern, aber sehr verschiedenen Raten. Ob Lohn, Bildung oder etwas anderes den Unterschied verursacht, lässt sich daraus nicht ableiten.",
+   "The comparison shows two countries from the same region with many young men but very different rates. It does not tell us whether pay, education or something else causes the difference."],
+  ["Die beiden Länder sind ausgewählte Beispiele: Von den nordafrikanischen Ländern hat Ägypten die niedrigste und Algerien die höchste Rate. Dazwischen liegen Marokko ({a}), Tunesien ({b}) und Libyen ({c}).",
+   "The two countries are selected examples: among the North African countries, Egypt has the lowest rate and Algeria the highest. In between are Morocco ({a}), Tunisia ({b}) and Libya ({c})."],
+  ["In Deutschland sind rund {a} Algerier und {b} Ägypter gemeldet. Tatverdächtige ohne Wohnsitz in Deutschland zählen bei der Rate mit, bei den Einwohnern aber nicht. Wie viele es je Staatsbürgerschaft sind, veröffentlicht das Bundeskriminalamt nicht.",
+   "Around {a} Algerians and {b} Egyptians are registered in Germany. Suspects not resident in Germany are included among the suspects but not in the population. The Federal Criminal Police Office does not publish how many there are for each citizenship."],
+  ["Als Studienabschluss zählt ein abgeschlossenes Studium (akademischer Berufsabschluss). Wer noch studiert, ist damit nicht gemeint.", "University degree means a completed degree. People who are still studying are not included."],
+  ["Lohn und Abschluss sind nur für Vollzeitbeschäftigte bekannt: rund {a} Algerier und {b} Ägypter. Bei {c} der Algerier, {d} der Ägypter und {e} der Deutschen fehlt die Angabe zum Abschluss.",
+   "Pay and degrees are known only for full-time employees: around {a} Algerians and {b} Egyptians. Information on degrees is missing for {c} of Algerians, {d} of Egyptians and {e} of Germans."],
+  ["Der Anteil der Arbeitslosen ist nicht die amtliche Arbeitslosenquote; diese bezieht sich nur auf Erwerbspersonen.", "The share of unemployed people is not the official unemployment rate, which refers only to the labour force."],
+  ["Wer eingebürgert ist, zählt als deutsch.", "Anyone who has been naturalised counts as German."],
+  ["Algerier", "Algerians"], ["Ägypter", "Egyptians"],
+  ["Kriminalitätsrate", "Crime rate"],
+  ["bereinigt nach Alter und Geschlecht", "adjusted for age and sex"],
+  ["{a}-mal so hoch wie bei Deutschen", "{a} times as high as for Germans"],
+  ["Junge Männer", "Young men"],
+  ["15 bis 34 Jahre, an allen", "aged 15 to 34, of all"],
+  ["Arbeitslose", "Unemployed"],
+  ["an den 15- bis 64-Jährigen", "of people aged 15 to 64"],
+  ["Mittlerer Lohn", "Median pay"],
+  ["brutto im Monat, Vollzeit", "gross per month, full-time"],
+  ["Studienabschluss", "University degree"],
+  ["an den Vollzeitbeschäftigten", "of full-time employees"],
+  ["{a} €", "€{a}"],
+]
+
+[grafik.12_westliche_laender]
+adresse = "western-foreigners"
+seitentitel = "Crime rates of Western foreigners in Germany, 2023–2025"
+beschreibung = "Crime rates in Germany: people from Western Europe, the USA, Canada and Australia compared with Germans."
+texte = [
+  ["Auch westliche Ausländer haben meist höhere Kriminalitätsraten als Deutsche", "Western foreigners in Germany also tend to have higher crime rates than Germans"],
+  ["Alle Straftaten in Deutschland 2023–2025 laut Polizeilicher Kriminalstatistik: Tatverdächtige je hier lebende Person der jeweiligen Staatsbürgerschaft, im Vergleich zu Deutschen (1×).",
+   "All offences in Germany 2023–2025 according to police crime statistics: suspects per person of each citizenship living in Germany, compared with Germans (1×)."],
+  ["Alle Ausländer zusammen: {a}. Gezählt sind auch Tatverdächtige ohne Wohnsitz in Deutschland (bei allen Ausländern {b}\u00A0%), etwa Touristen. Ohne ausländerrechtliche Verstöße. Nicht nach Alter und Geschlecht bereinigt.",
+   "All foreigners combined: {a}. Includes suspects not resident in Germany ({b}% among all foreigners), such as tourists. Excludes immigration offences. Not adjusted for age and sex."],
+  ["Gezeigt sind Westeuropa (die EU-Staaten vor der Erweiterung 2004 ohne Deutschland, dazu die Schweiz und Großbritannien) sowie die USA, Kanada und Australien. Für Staaten mit weniger als 10.000 Menschen in Deutschland, etwa Norwegen oder Neuseeland, berechnen wir keine Raten.",
+   "The chart shows Western Europe (the EU countries before the 2004 enlargement, without Germany, plus Switzerland and the United Kingdom) as well as the USA, Canada and Australia. We do not calculate rates for countries with fewer than 10,000 people in Germany, such as Norway or New Zealand."],
+  ["{a} der {b} Staaten liegen über dem Wert der Deutschen. Zusammen haben sie das {c}-Fache der Rate Deutscher, alle Ausländer das {d}-Fache. Eine weitere Grafik zeigt [nur Sachbeschädigung](grafik:westliche-auslaender-sachbeschaedigung).",
+   "{a} of the {b} countries are above the value for Germans. Together they have {c} times the rate of Germans; all foreigners have {d} times. Another chart shows [property damage only](grafik:westliche-auslaender-sachbeschaedigung)."],
+  ["Gezählt werden alle Tatverdächtigen, auch Touristen, Pendler, Durchreisende und stationierte Soldaten. Sie fehlen in der Bevölkerungszahl, das erhöht die Raten. Wie viele es je Staat sind, veröffentlicht das BKA für diese Staaten nicht. Von allen ausländischen Tatverdächtigen hatten 2023–2025 rund {a} keinen bekannten Wohnsitz in Deutschland. Wäre der Anteil überall gleich hoch, lägen ohne diese Personen noch {b} von {c} Staaten über dem Wert der Deutschen.",
+   "All suspects are counted, including tourists, commuters, people passing through and stationed soldiers. They are missing from the population figures, which raises the rates. The Federal Criminal Police Office (BKA) does not publish how many there are for each of these countries. Of all foreign suspects, around {a} had no known residence in Germany in 2023–2025. If the share were the same everywhere, {b} of {c} countries would still be above the value for Germans without these people."],
+  ["Raten sind nicht nach Alter, Geschlecht, Einkommen oder Wohnort bereinigt. Für alle Ausländer zusammen gibt es [nach Alter und Geschlecht bereinigte Raten](grafik:alters-und-geschlechtsbereinigte-raten).",
+   "Rates are not adjusted for age, sex, income or place of residence. For all foreigners combined, there are [rates adjusted for age and sex](grafik:alters-und-geschlechtsbereinigte-raten)."],
+]
+
+[grafik.49_westliche_laender_sachbeschaedigung]
+adresse = "western-foreigners-property-damage"
+seitentitel = "Property damage: Western foreigners in Germany, 2023–2025"
+beschreibung = "Suspects of property damage in Germany: people from Western Europe, the USA, Canada and Australia compared with Germans."
+texte = [
+  ["Sachbeschädigung: Westliche Ausländer haben meist höhere Raten als Deutsche", "Property damage: Western foreigners in Germany tend to have higher rates than Germans"],
+  ["Sachbeschädigung in Deutschland 2023–2025 laut Polizeilicher Kriminalstatistik: Tatverdächtige je hier lebende Person der jeweiligen Staatsbürgerschaft, im Vergleich zu Deutschen (1×).",
+   "Property damage in Germany 2023–2025 according to police crime statistics: suspects per person of each citizenship living in Germany, compared with Germans (1×)."],
+  ["Alle Ausländer zusammen: {a}. Gezählt sind auch Tatverdächtige ohne Wohnsitz in Deutschland (bei allen Ausländern {b}\u00A0%), etwa Touristen. Statistisch nicht gesichert ist der Unterschied zu Deutschen bei {c}. Nicht nach Alter und Geschlecht bereinigt.",
+   "All foreigners combined: {a}. Includes suspects not resident in Germany ({b}% among all foreigners), such as tourists. The difference from Germans is not statistically significant for {c}. Not adjusted for age and sex."],
+  ["Gezeigt sind Westeuropa (die EU-Staaten vor der Erweiterung 2004 ohne Deutschland, dazu die Schweiz und Großbritannien) sowie die USA, Kanada und Australien. Für Staaten mit weniger als 10.000 Menschen in Deutschland, etwa Norwegen oder Neuseeland, berechnen wir keine Raten.",
+   "The chart shows Western Europe (the EU countries before the 2004 enlargement, without Germany, plus Switzerland and the United Kingdom) as well as the USA, Canada and Australia. We do not calculate rates for countries with fewer than 10,000 people in Germany, such as Norway or New Zealand."],
+  ["{a} der {b} Staaten liegen über dem Wert der Deutschen. Zusammen haben sie das {c}-Fache der Rate Deutscher, alle Ausländer das {d}-Fache. Eine weitere Grafik zeigt [alle Straftaten zusammen](grafik:westliche-auslaender).",
+   "{a} of the {b} countries are above the value for Germans. Together they have {c} times the rate of Germans; all foreigners have {d} times. Another chart shows [all offences combined](grafik:westliche-auslaender)."],
+  ["Gezählt werden alle Tatverdächtigen, auch Touristen, Pendler, Durchreisende und stationierte Soldaten. Sie fehlen in der Bevölkerungszahl, das erhöht die Raten. Wie viele es je Staat sind, veröffentlicht das BKA für diese Staaten nicht. Von allen ausländischen Tatverdächtigen hatten 2023–2025 rund {a} keinen bekannten Wohnsitz in Deutschland. Wäre der Anteil überall gleich hoch, lägen ohne diese Personen noch {b} von {c} Staaten über dem Wert der Deutschen.",
+   "All suspects are counted, including tourists, commuters, people passing through and stationed soldiers. They are missing from the population figures, which raises the rates. The Federal Criminal Police Office (BKA) does not publish how many there are for each of these countries. Of all foreign suspects, around {a} had no known residence in Germany in 2023–2025. If the share were the same everywhere, {b} of {c} countries would still be above the value for Germans without these people."],
+  ["Raten sind nicht nach Alter, Geschlecht, Einkommen oder Wohnort bereinigt. Für alle Ausländer zusammen gibt es [nach Alter und Geschlecht bereinigte Raten](grafik:alters-und-geschlechtsbereinigte-raten).",
+   "Rates are not adjusted for age, sex, income or place of residence. For all foreigners combined, there are [rates adjusted for age and sex](grafik:alters-und-geschlechtsbereinigte-raten)."],
+  ["Statistisch nicht gesichert heißt: Der Unterschied zu Deutschen könnte Zufall sein, weil aus diesen Staaten wenige Tatverdächtige kommen oder der Unterschied klein ist (95-%-Bereich). Das gilt für {a}.",
+   "Not statistically significant means that the difference from Germans could be due to chance, because there are few suspects from these countries or the difference is small (95% interval). This applies to {a}."],
+  ["Drei Jahre sind zusammengezählt, weil aus einigen Staaten nur wenige Tatverdächtige kommen. In einzelnen Jahren schwankt das Ergebnis deutlich.",
+   "Three years are combined because there are only few suspects from some countries. Results for individual years fluctuate considerably."],
+]
+
+[grafik.45_verurteilte_nach_straftat]
+adresse = "convicted-and-suspected-by-offence"
+seitentitel = "Foreigners among convicted people and suspects in Germany"
+beschreibung = "Share of foreigners among crime suspects and people convicted by a court compared, overall and for six types of offence."
+texte = [
+  ["Unter Verurteilten ist der Ausländeranteil mal höher, mal niedriger als unter Verdächtigen", "Foreigners’ share of convictions is sometimes higher, sometimes lower than their share of suspects"],
+  ["Anteil der Ausländer an Tatverdächtigen und rechtskräftig Verurteilten, 2023–2025 zusammen.", "Share of foreigners among crime suspects and people with a final conviction in Germany, 2023–2025 combined."],
+  ["Ohne Verkehrsdelikte und Ausländerrecht. Nicht dieselben Fälle: Verurteilt wird oft erst in einem späteren Jahr.", "Excludes traffic and immigration offences. Not the same cases: convictions often come later."],
+  ["Nicht dieselben Fälle: Verurteilt wird oft erst in einem späteren Jahr. Die Polizeiliche Kriminalstatistik zählt eine Person je Straftat und Jahr einmal, die Verurteiltenstatistik in jedem Verfahren neu und nur mit der schwersten Tat.",
+   "These are not the same cases: convictions often follow only in a later year. The police crime statistics count a person once per offence and year; the conviction statistics count them anew in every trial, and only under the most serious offence."],
+  ["Aus dem Abstand folgt weder, wie oft ein Verdacht berechtigt war, noch ob Gerichte ungleich urteilen. Nicht nach Alter, Geschlecht, Vorstrafen oder Schwere der Tat bereinigt.",
+   "The gap shows neither how often a suspicion was justified nor whether courts treat people unequally. Not adjusted for age, sex, previous convictions or severity of the offence."],
+  ["Die Jahre 2023–2025 sind zusammengezählt, damit der Zufall weniger ausmacht. Wer in mehreren Jahren verdächtigt oder verurteilt wurde, zählt mehrfach.",
+   "The years 2023–2025 are combined to reduce the influence of chance. Anyone suspected or convicted in several years is counted more than once."],
+  ["Gezeigt sind Straftaten, die beide Statistiken ähnlich abgrenzen und bei denen der Ausländeranteil unter Verurteilten in allen drei Jahren höher oder in allen drei Jahren niedriger war. Weitere Straftaten stehen in der Datentabelle.",
+   "The chart shows offences that both statistics define similarly and for which foreigners’ share of convicted people was higher in all three years or lower in all three years. Further offences are in the data table."],
+  ["„Alle Straftaten“ enthält auch Taten, die hier nicht einzeln stehen, etwa Betrug und Rauschgiftdelikte.",
+   "“All offences” also includes offences not listed separately here, such as fraud and drug offences."],
+  ["Insgesamt gab es 2023–2025 {a} Verurteilte. Von den gezeigten Straftaten hat „Vergewaltigung und sexuelle Übergriffe“ die wenigsten ({b}).",
+   "In total {a} people were convicted in 2023–2025. Of the offences shown, “rape and sexual assault” has the fewest ({b})."],
+  ["„Fahren ohne Fahrschein u. Ä.“ heißt amtlich „Erschleichen von Leistungen“.",
+   "“Fare evasion and similar” is officially called “obtaining services by deception” (Erschleichen von Leistungen)."],
+  ["Tatverdächtige ab 14 Jahren, auch ohne Wohnsitz in Deutschland. Zählt man nur Tatverdächtige [mit Wohnsitz in Deutschland](grafik:anteil-deutsche-und-auslaender), ist der Ausländeranteil niedriger.",
+   "Suspects aged 14 and over, including those not resident in Germany. Counting only suspects [resident in Germany](grafik:anteil-deutsche-und-auslaender), foreigners’ share is lower."],
+  ["unter Tatverdächtigen", "among suspects"],
+  ["unter Verurteilten", "among convicted people"],
+  ["Unter Verurteilten höher", "Higher among convicted people"],
+  ["Unter Verurteilten niedriger", "Lower among convicted people"],
+  ["Vergewaltigung und\nsexuelle Übergriffe", "Rape and\nsexual assault"],
+  ["Einfache Körperverletzung", "Simple assault"],
+  ["Einfache\nKörperverletzung", "Simple assault"],
+  ["Fahren ohne Fahrschein u. Ä.", "Fare evasion and similar"],
+  ["Fahren ohne\nFahrschein u. Ä.", "Fare evasion\nand similar"],
+]
+
+[grafik.31_opfer_frauen]
+adresse = "female-victims"
+seitentitel = "Violence against foreign women in Germany, 2025"
+beschreibung = "Female victims per woman in the population: foreign women compared with German women, for example for domestic violence."
+texte = [
+  ["Ausländische Frauen werden häufiger Opfer häuslicher Gewalt als deutsche", "Foreign women in Germany are victims of domestic violence more often than German women"],
+  ["Weibliche Opfer je Einwohnerin in Deutschland 2025: Ausländerinnen im Vergleich zu deutschen Frauen (1×).", "Female victims per woman living in Germany, 2025: foreign women compared with German women (1×)."],
+  ["Nur polizeilich bekannte Taten. Nicht nach Alter bereinigt. Eine Bereinigung dürfte die Abstände verkleinern.", "Only offences known to the police. Not adjusted for age. Adjustment would probably narrow the gaps."],
+  ["Ausländische Frauen sind im Schnitt [jünger](grafik:altersaufbau) als deutsche, und Ältere werden seltener Opfer. Das erklärt einen Teil des Abstands. Vergleicht man die Zahl der Opfer nur mit den Frauen von 18 bis 59 Jahren, sinkt der Wert bei häuslicher Gewalt von {a} auf {b} und bei Sexualstraftaten von {c} auf {d}. Das ist nur eine grobe Rechnung.",
+   "Foreign women are [younger](grafik:altersaufbau) on average than German women, and older women become victims less often. This explains part of the gap. Comparing the number of victims only with women aged 18 to 59, the value falls from {a} to {b} for domestic violence and from {c} to {d} for sexual offences. This is only a rough calculation."],
+  ["Bei Vergewaltigung und schweren sexuellen Übergriffen ist der Abstand größer, wenn der Täter Partner, Ex-Partner oder Familienangehöriger ist ({a}), als bei anderen Tätern ({b}).",
+   "For rape and serious sexual assault, the gap is larger when the perpetrator is a partner, former partner or family member ({a}) than for other perpetrators ({b})."],
+  ["Zahl der Opfer: häusliche Gewalt {a}, Sexualstraftaten {b}, Tötungsdelikte {c} (einschließlich Versuchen). Mädchen zählen mit.",
+   "Number of victims: domestic violence {a}, sexual offences {b}, homicides {c} (including attempts). Girls are included."],
+  ["Über die Staatsbürgerschaft der Täter sagt die Grafik nichts aus.", "The chart says nothing about the citizenship of the perpetrators."],
+  ["Häusliche Gewalt", "Domestic violence"],
+  ["davon durch Partner\noder Ex-Partner", "of which by partner\nor former partner"],
+  ["davon durch\nFamilienangehörige", "of which by\nfamily members"],
+  ["Ausländerinnen", "Foreign women"],
+  ["Tötungsdelikte", "Homicides"],
+  ["Sexualstraftaten", "Sexual offences"],
+  ["wie deutsche Frauen", "same as German women"],
+]
+
+[grafik.32_opfer_nach_straftat]
+adresse = "victims-of-crime"
+seitentitel = "Foreigners as victims of crime in Germany, 2023–2025"
+beschreibung = "How often foreigners become victims of murder, assault, robbery and sexual offences compared with Germans."
+texte = [
+  ["Ausländer werden häufiger Opfer von Straftaten als Deutsche", "Foreigners in Germany become victims of crime more often than Germans"],
+  ["Opfer je Einwohner in Deutschland 2023–2025: Ausländer im Vergleich zu Deutschen (1×).", "Victims per resident of Germany, 2023–2025: foreigners compared with Germans (1×)."],
+  ["Nur polizeilich bekannte Taten. Nicht nach Alter, Geschlecht oder Wohnort bereinigt.", "Only offences known to the police. Not adjusted for age, sex or place of residence."],
+  ["Opfer erfasst die Polizei nur bei bestimmten Straftaten, vor allem bei Gewalt- und Sexualdelikten. Diebstahl und Betrug fehlen deshalb.",
+   "The police record victims only for certain offences, mainly violent and sexual offences. Theft and fraud are therefore missing."],
+  ["„Mord und Totschlag“ enthält auch Versuche und Tötung auf Verlangen. Bei „Vergewaltigung, sexuelle Übergriffe und Belästigung“ ist sexueller Missbrauch von Kindern nicht enthalten.",
+   "“Murder and manslaughter” also includes attempts and killing on request. “Rape, sexual assault and harassment” does not include child sexual abuse."],
+  ["Über die Täter sagt die Grafik nichts aus. Eine andere Grafik zeigt, dass [Ausländergruppen mit höherer Kriminalitätsrate auch häufiger Opfer werden](grafik:opfer-und-verdacht-nach-staatsangehoerigkeit).",
+   "The chart says nothing about the perpetrators. Another chart shows that [groups of foreigners with higher crime rates also become victims more often](grafik:opfer-und-verdacht-nach-staatsangehoerigkeit)."],
+  ["Die Jahre 2023 bis 2025 sind zusammengezählt, weil die Zahlen bei seltenen Taten wie Mord und Totschlag von Jahr zu Jahr schwanken.",
+   "The years 2023 to 2025 are combined because the figures for rare offences such as murder and manslaughter fluctuate from year to year."],
+  ["Alter, Geschlecht und Wohnort sind nicht berücksichtigt. Ausländer sind im Schnitt [jünger und häufiger männlich](grafik:altersaufbau). Auch das kann beeinflussen, wie oft jemand Opfer wird.",
+   "Age, sex and place of residence are not taken into account. Foreigners are [younger on average and more often male](grafik:altersaufbau). This can also influence how often someone becomes a victim."],
+  ["Alle Straftaten\nmit erfassten Opfern", "All offences with\nrecorded victims"],
+]
+
+[grafik.33_opfer_gegen_verdacht]
+adresse = "victims-and-suspects-by-citizenship"
+seitentitel = "Victims of assault in Germany by citizenship"
+beschreibung = "Victim rates and crime rates for assault in Germany in 2025 by citizenship, each compared with the rates for Germans."
+texte = [
+  ["Ausländergruppen mit höherer Kriminalitätsrate werden auch häufiger Opfer", "Groups of foreigners with higher crime rates also become victims more often"],
+  ["Opfer und Tatverdächtige bei Körperverletzung {jahr} je Einwohner, im Vergleich zu Deutschen.", "Victims and suspects of assault in Germany per resident, {jahr}, compared with Germans."],
+  ["Zeigt nicht, wer wem etwas antut. Nicht nach Alter, Geschlecht oder Wohnort bereinigt.", "Does not show who harms whom. Not adjusted for age, sex or place of residence."],
+  ["Die Grafik zeigt nicht, wer wem etwas antut. Wer bei einer Schlägerei zuschlägt und selbst verletzt wird, kann als Opfer und als Tatverdächtiger zählen. Auch [Alter und Geschlecht](grafik:altersaufbau) oder der Wohnort können beide Raten erhöhen.",
+   "The chart does not show who harms whom. Someone who hits others in a brawl and is injured too can count as both victim and suspect. [Age and sex](grafik:altersaufbau) or place of residence can also raise both rates."],
+  ["Gezeigt sind {a} Staatsbürgerschaften mit mindestens 20 Opfern und 20 Tatverdächtigen. {b} davon haben mehr Opfer je Einwohner als Deutsche.",
+   "The chart shows {a} citizenships with at least 20 victims and 20 suspects. {b} of them have more victims per resident than Germans."],
+  ["Bei Gruppen unter der grauen Linie ist der Wert für Tatverdächtige höher als der für Opfer, darüber ist es umgekehrt. Kleine Abstände zur Linie sagen wenig aus: Bei Opfern zählt jede Tat, bei Tatverdächtigen jede Person nur einmal.",
+   "For groups below the grey line, the value for suspects is higher than the one for victims; above it, the reverse is true. Small distances from the line mean little: for victims every offence counts, while each suspect is counted only once."],
+  ["beide Werte gleich", "both values equal"],
+  ["Alle Ausländer zusammen:\n{a}-mal so viele Tatverdächtige\nund {b}-mal so viele Opfer\nje Einwohner wie Deutsche", "All foreigners combined:\n{a} times as many suspects\nand {b} times as many victims\nper resident as Germans"],
+  ["Opfer je Einwohner (im Vergleich zu Deutschen)", "Victims per resident (compared with Germans)"],
+  ["Tatverdächtige je Einwohner (im Vergleich zu Deutschen)", "Suspects per resident (compared with Germans)"],
+]
+
+[grafik.24_gleiche_herkunft_deutschland_usa]
+adresse = "same-origin-germany-and-usa"
+seitentitel = "Crime by religion of the country of origin: Germany and USA"
+beschreibung = "Immigrants from mostly Muslim and mostly Christian countries in Germany and the USA, each compared with the native population."
+texte = [
+  ["Kriminalität: In den USA fallen muslimische Länder nicht stärker auf als christliche", "Crime: in the USA, Muslim countries of origin do not stand out more than Christian ones"],
+  ["Kriminalität von Eingewanderten nach Herkunftsland, verglichen mit Einheimischen gleichen Alters und Geschlechts (1×)",
+   "Crime among immigrants by country of origin, compared with natives of the same age and sex (1×)"],
+  ["Religion: Mehrheit im Herkunftsland, nicht bei den Eingewanderten. Der Abstand der Punkte ist kein genauer Unterschied, weil die Maße verschieden sind.",
+   "Religion: majority in the country of origin, not among the immigrants. The distance between the dots is not an exact difference because the measures differ."],
+  ["Deutschland: Tatverdächtige je Einwohner, auch Personen ohne Wohnsitz in Deutschland. USA: Anteil der 18- bis 54-Jährigen, die in einer Anstalt untergebracht sind (überwiegend Gefängnisse, auch Abschiebehaft, Pflege- und psychiatrische Einrichtungen; alle Straftaten). Wer abgeschoben wurde, fehlt. Weil die Maße verschieden sind, ist der Abstand zwischen den Punkten kein genauer Unterschied.",
+   "Germany: suspects per resident, including people not resident in Germany. USA: share of people aged 18 to 54 held or housed in an institution (mostly prisons, but also immigration detention, nursing and psychiatric facilities; all offences). People who have been deported are missing. Because the measures differ, the distance between the dots is not an exact difference."],
+  ["Männer und Frauen, in beiden Staaten [nach Alter und Geschlecht bereinigt](grafik:alters-und-geschlechtsbereinigte-raten): verglichen wird mit Deutschen und mit in den USA Geborenen gleichen Alters und Geschlechts. In beiden Staaten sind mehrere Jahre zusammengefasst.",
+   "Men and women, [adjusted for age and sex](grafik:alters-und-geschlechtsbereinigte-raten) in both countries: the comparison is with Germans and with people born in the USA of the same age and sex. Several years are combined in both countries."],
+  ["Religion: Mindestens zwei Drittel der Bevölkerung des Herkunftslands sind Muslime oder Christen (2020). Welche Religion die Eingewanderten haben, ist nicht erfasst. In die USA sind auch viele Angehörige religiöser Minderheiten ausgewandert.",
+   "Religion: at least two thirds of the population of the country of origin are Muslims or Christians (2020). The religion of the immigrants themselves is not recorded. Many members of religious minorities have also emigrated to the USA."],
+  ["Gezeigt werden je Religion die 8 größten Gruppen in Deutschland (2025) mit mindestens 10 Befragten in US-Anstalten. Syrien fehlt deshalb. Die US-Werte stammen aus einer Stichprobe und sind bei kleinen Gruppen ungenau.",
+   "For each religion, the chart shows the 8 largest groups in Germany (2025) with at least 10 respondents in US institutions. Syria is therefore missing. The US values come from a sample and are imprecise for small groups."],
+  ["Die Grafik zeigt nicht, warum sich die Werte unterscheiden. In beide Staaten wandern verschiedene Menschen aus verschiedenen Gründen ein.",
+   "The chart does not show why the values differ. Different people immigrate to the two countries for different reasons."],
+  ["Deutschland 2023–2025: Verdacht auf Körperverletzung", "Germany 2023–2025: suspected of assault"],
+  ["USA 2020–2024: in Gefängnissen und Anstalten", "USA 2020–2024: in prisons and institutions"],
+  ["Muslimische Mehrheit", "Muslim majority"],
+  ["Christliche Mehrheit", "Christian majority"],
+  ["wie Einheimische", "same as natives"],
+]
+
+[grafik.38_dunkelfeld_anzeigen]
+adresse = "reporting-of-crimes"
+seitentitel = "Reporting crimes in Germany: foreign and German offenders"
+beschreibung = "Percentage of offences reported by victims and witnesses, by origin of the offender. Results from surveys in Germany."
+texte = [
+  ["Wie oft deutsche und ausländische Täter angezeigt werden", "How often German and foreign offenders are reported to the police"],
+  ["So viel Prozent der erlebten Taten wurden angezeigt, laut Befragungen in Deutschland. „Ausländisch“ heißt: Die Befragten hielten den Täter für ausländisch oder gaben an, dass er einen Migrationshintergrund hat.",
+   "Percentage of offences experienced that were reported, according to surveys in Germany. “Foreign” means that respondents believed the offender to be foreign or said that they had a migrant background."],
+  ["Jugendliche: Das Kriminologische Forschungsinstitut Niedersachsen ließ Neuntklässler im Unterricht anonyme Fragebögen ausfüllen. 2007/08 waren es 44.610 in ganz Deutschland, in den späteren Studien jeweils rund 9.000 bis 11.000 in Niedersachsen. Wer Gewalt erlebt hatte, gab an, ob die letzte Tat angezeigt wurde. Die Studien sind verschieden angelegt; sie zeigen keine Entwicklung über die Jahre.",
+   "Young people: the Criminological Research Institute of Lower Saxony had ninth-grade pupils fill in anonymous questionnaires in class. In 2007/08 there were 44,610 throughout Germany, in each of the later studies around 9,000 to 11,000 in Lower Saxony. Those who had experienced violence stated whether the most recent offence was reported. The studies differ in design; they do not show a trend over the years."],
+  ["Erwachsene: In Bochum wurden 1.661 zufällig ausgewählte Einwohner ab 14 Jahren persönlich oder am Telefon befragt. Für die Studie 2003 wurden 2.081 Menschen ab 18 Jahren in ganz Deutschland persönlich befragt. 2003 ist das Jahr der Veröffentlichung; wann die Befragung stattfand, steht dort nicht.",
+   "Adults: in Bochum, 1,661 randomly selected residents aged 14 and over were interviewed in person or by telephone. For the 2003 study, 2,081 people aged 18 and over throughout Germany were interviewed in person. 2003 is the year of publication; the study does not say when the survey took place."],
+  ["„Unterschied unsicher“: In Bochum kann er Zufall sein, es gab nur 102 Fälle. Für ganz Deutschland lässt er sich nicht mehr sicher nachweisen, wenn man Art und Folgen der Tat berücksichtigt.",
+   "“Difference uncertain”: in Bochum it may be due to chance, as there were only 102 cases. For Germany as a whole it is no longer significant once the type and consequences of the offence are taken into account."],
+  ["Eingerechnet sind Opfer mit und ohne Migrationshintergrund, bei Jugendlichen so verteilt wie in der Studie 2007/08.", "Includes victims with and without a migrant background, distributed as in the 2007/08 study for young people."],
+  ["Eingerechnet sind Opfer mit und ohne Migrationshintergrund, bei Jugendlichen so verteilt wie in der Studie 2007/08. Die Prozentwerte für Jugendliche haben wir daraus berechnet. Eine weitere Grafik zeigt, [wie viel häufiger ausländische Täter angezeigt werden](grafik:dunkelfeld-faktor).",
+   "Includes victims with and without a migrant background, distributed as in the 2007/08 study for young people. We calculated the percentages for young people on this basis. Another chart shows [how much more often foreign offenders are reported](grafik:dunkelfeld-faktor)."],
+  ["Bei schwerer Körperverletzung zeigten Opfer ohne Migrationshintergrund ausländische Täter etwas häufiger an als deutsche ({a} gegen {b} Prozent), Opfer mit Migrationshintergrund seltener ({c} gegen {d} Prozent). Zusammen gleicht sich das fast aus.",
+   "For serious assault, victims without a migrant background reported foreign offenders slightly more often than German ones ({a} versus {b} per cent); victims with a migrant background did so less often ({c} versus {d} per cent). Together this almost cancels out."],
+  ["Dass die Unterschiede zwischen den Gruppen, also nach Herkunft von Tätern und Opfern, nur Zufall sind, ist laut den Studien 2017 und 2024 sehr unwahrscheinlich. Für die Studien 2007/08 und 2015 haben wir dazu keine Angabe gefunden.",
+   "According to the 2017 and 2024 studies, it is very unlikely that the differences between the groups, by origin of offenders and victims, are due to chance alone. We found no information on this for the 2007/08 and 2015 studies."],
+  ["Der Bericht zur Studie 2007/08 sagt nicht, ob die Anzeigequoten für ganz Deutschland oder nur für Westdeutschland gelten.",
+   "The report on the 2007/08 study does not say whether the reporting rates apply to all of Germany or only to western Germany."],
+  ["Auch die Bekanntschaft spielt eine Rolle: In der Studie 2015 wurden unbekannte Täter in 29,5 Prozent der Fälle angezeigt, Bekannte in 12,7 Prozent. Nach Herkunft getrennt haben wir diese Zahlen in den Berichten nicht gefunden.",
+   "Whether victims know the offender also plays a role: in the 2015 study, unknown offenders were reported in 29.5 per cent of cases, acquaintances in 12.7 per cent. We did not find these figures broken down by origin in the reports."],
+  ["Erwachsene: In Bochum gab es nur 102 Fälle, der Unterschied kann Zufall sein. Für ganz Deutschland lässt er sich nicht mehr sicher nachweisen, wenn man die Art der Tat und ihre Folgen berücksichtigt. Geprüft wurde das nur für Befragte ohne Migrationshintergrund.",
+   "Adults: in Bochum there were only 102 cases, so the difference may be due to chance. For Germany as a whole it is no longer significant once the type of offence and its consequences are taken into account. This was tested only for respondents without a migrant background."],
+  ["In Bochum zählen laut Studie nur deutsche Opfer; die Fallzahlen (67 Taten deutscher, 35 ausländischer Täter) entsprechen aber allen Opfern, die den Täter gesehen haben. In der Befragung für ganz Deutschland berichten auch Zeugen und Angehörige.",
+   "According to the study, only German victims are counted in Bochum; however, the numbers of cases (67 offences by German, 35 by foreign offenders) match all victims who saw the offender. In the survey for Germany as a whole, witnesses and relatives also report."],
+  ["Täter deutsch", "German offender"],
+  ["Täter ausländisch", "foreign offender"],
+  ["deutsch / ausländisch", "German / foreign"],
+  ["Jugendliche: alle Gewalttaten", "Young people: all violent offences"],
+  ["bundesweit", "nationwide"],
+  ["Niedersachsen", "Lower Saxony"],
+  ["Jugendliche, Studie 2007/08: je Straftat", "Young people, 2007/08 study: by offence"],
+  ["Schwere Körperverletzung", "Serious assault"],
+  ["Leichte Körperverletzung", "Minor assault"],
+  ["Erwachsene: verschiedene Straftaten", "Adults: various offences"],
+  ["Bochum, Unterschied unsicher", "Bochum, difference uncertain"],
+  ["bundesweit, Unterschied unsicher", "nationwide, difference uncertain"],
+  ["Studie 2007/08", "2007/08 study"],
+  ["Studie 2015", "2015 study"],
+  ["Studie 2017", "2017 study"],
+  ["Studie 2024", "2024 study"],
+  ["Studie 1998", "1998 study"],
+  ["Studie 2003", "2003 study"],
+]
+
+[grafik.41_dunkelfeld_faktor]
+adresse = "reporting-of-crimes-ratio"
+seitentitel = "Reporting crimes in Germany: does the offender’s origin matter?"
+beschreibung = "Surveys: how much more often victims and witnesses report an offence when they believe the offender to be foreign."
+texte = [
+  ["Wie viel häufiger ausländische Täter angezeigt werden als deutsche", "How much more often foreign offenders are reported to the police than German ones"],
+  ["Wie oft Taten ausländischer Täter angezeigt wurden, verglichen mit Taten deutscher Täter (1×), laut Befragungen in Deutschland. „Ausländisch“ heißt: Die Befragten hielten den Täter für ausländisch oder gaben an, dass er einen Migrationshintergrund hat.",
+   "How often offences by foreign offenders were reported compared with offences by German offenders (1×), according to surveys in Germany. “Foreign” means that respondents believed the offender to be foreign or said that they had a migrant background."],
+  ["Jugendliche: Das Kriminologische Forschungsinstitut Niedersachsen ließ Neuntklässler im Unterricht anonyme Fragebögen ausfüllen. 2007/08 waren es 44.610 in ganz Deutschland, in den späteren Studien jeweils rund 9.000 bis 11.000 in Niedersachsen. Wer Gewalt erlebt hatte, gab an, ob die letzte Tat angezeigt wurde. Die Studien sind verschieden angelegt; sie zeigen keine Entwicklung über die Jahre.",
+   "Young people: the Criminological Research Institute of Lower Saxony had ninth-grade pupils fill in anonymous questionnaires in class. In 2007/08 there were 44,610 throughout Germany, in each of the later studies around 9,000 to 11,000 in Lower Saxony. Those who had experienced violence stated whether the most recent offence was reported. The studies differ in design; they do not show a trend over the years."],
+  ["Erwachsene: In Bochum wurden 1.661 zufällig ausgewählte Einwohner ab 14 Jahren persönlich oder am Telefon befragt. Für die Studie 2003 wurden 2.081 Menschen ab 18 Jahren in ganz Deutschland persönlich befragt. 2003 ist das Jahr der Veröffentlichung; wann die Befragung stattfand, steht dort nicht.",
+   "Adults: in Bochum, 1,661 randomly selected residents aged 14 and over were interviewed in person or by telephone. For the 2003 study, 2,081 people aged 18 and over throughout Germany were interviewed in person. 2003 is the year of publication; the study does not say when the survey took place."],
+  ["„Unterschied unsicher“: In Bochum kann er Zufall sein, es gab nur 102 Fälle. Für ganz Deutschland lässt er sich nicht mehr sicher nachweisen, wenn man Art und Folgen der Tat berücksichtigt.",
+   "“Difference uncertain”: in Bochum it may be due to chance, as there were only 102 cases. For Germany as a whole it is no longer significant once the type and consequences of the offence are taken into account."],
+  ["Eingerechnet sind Opfer mit und ohne Migrationshintergrund, bei Jugendlichen so verteilt wie in der Studie 2007/08. Träfen die Taten andere Opfer, könnten die Werte für 2015, Raub und schwere Körperverletzung auch unter 1× liegen.",
+   "Includes victims with and without a migrant background, distributed as in the 2007/08 study for young people. If the offences affected different victims, the values for 2015, robbery and serious assault could also be below 1×."],
+  ["Eingerechnet sind Opfer mit und ohne Migrationshintergrund, bei Jugendlichen so verteilt wie in der Studie 2007/08. Träfen die Taten andere Opfer, könnten die Werte für 2015, Raub und schwere Körperverletzung auch unter 1× liegen. Die Prozentwerte dahinter zeigt eine [eigene Grafik](grafik:dunkelfeld-anzeigen).",
+   "Includes victims with and without a migrant background, distributed as in the 2007/08 study for young people. If the offences affected different victims, the values for 2015, robbery and serious assault could also be below 1×. The underlying percentages are shown in a [separate chart](grafik:dunkelfeld-anzeigen)."],
+  ["Bei schwerer Körperverletzung zeigten Opfer ohne Migrationshintergrund ausländische Täter etwas häufiger an als deutsche ({a} gegen {b} Prozent), Opfer mit Migrationshintergrund seltener ({c} gegen {d} Prozent). Zusammen gleicht sich das fast aus.",
+   "For serious assault, victims without a migrant background reported foreign offenders slightly more often than German ones ({a} versus {b} per cent); victims with a migrant background did so less often ({c} versus {d} per cent). Together this almost cancels out."],
+  ["Dass die Unterschiede zwischen den Gruppen, also nach Herkunft von Tätern und Opfern, nur Zufall sind, ist laut den Studien 2017 und 2024 sehr unwahrscheinlich. Für die Studien 2007/08 und 2015 haben wir dazu keine Angabe gefunden. Für die hier berechneten Werte wurde das nicht geprüft.",
+   "According to the 2017 and 2024 studies, it is very unlikely that the differences between the groups, by origin of offenders and victims, are due to chance alone. We found no information on this for the 2007/08 and 2015 studies. This was not tested for the values calculated here."],
+  ["Erwachsene: In Bochum gab es nur 102 Fälle, der Unterschied kann Zufall sein. Für ganz Deutschland lässt er sich nicht mehr sicher nachweisen, wenn man die Art der Tat und ihre Folgen berücksichtigt. Geprüft wurde das nur für Befragte ohne Migrationshintergrund.",
+   "Adults: in Bochum there were only 102 cases, so the difference may be due to chance. For Germany as a whole it is no longer significant once the type of offence and its consequences are taken into account. This was tested only for respondents without a migrant background."],
+  ["In Bochum zählen laut Studie nur deutsche Opfer; die Fallzahlen (67 Taten deutscher, 35 ausländischer Täter) entsprechen aber allen Opfern, die den Täter gesehen haben. In der Befragung für ganz Deutschland berichten auch Zeugen und Angehörige.",
+   "According to the study, only German victims are counted in Bochum; however, the numbers of cases (67 offences by German, 35 by foreign offenders) match all victims who saw the offender. In the survey for Germany as a whole, witnesses and relatives also report."],
+  ["Täter deutsch", "German offender"],
+  ["Täter ausländisch", "foreign offender"],
+  ["ausländisch zu deutsch", "foreign vs German"],
+  ["Jugendliche: alle Gewalttaten", "Young people: all violent offences"],
+  ["bundesweit", "nationwide"],
+  ["Niedersachsen", "Lower Saxony"],
+  ["Jugendliche, Studie 2007/08: je Straftat", "Young people, 2007/08 study: by offence"],
+  ["Schwere Körperverletzung", "Serious assault"],
+  ["Leichte Körperverletzung", "Minor assault"],
+  ["Erwachsene: verschiedene Straftaten", "Adults: various offences"],
+  ["Bochum, Unterschied unsicher", "Bochum, difference uncertain"],
+  ["bundesweit, Unterschied unsicher", "nationwide, difference uncertain"],
+  ["Studie 2007/08", "2007/08 study"],
+  ["Studie 2015", "2015 study"],
+  ["Studie 2017", "2017 study"],
+  ["Studie 2024", "2024 study"],
+  ["Studie 1998", "1998 study"],
+  ["Studie 2003", "2003 study"],
+]
+
+# Adresse, Suchtitel und Beschreibung verraten den Zeitraum mit Absicht nicht
+[grafik.57_straftaten_im_kaiserreich]
+adresse = "more-fraud-more-brawls"
+seitentitel = "Fraud, property damage and assault in Germany"
+beschreibung = "People convicted per 100,000 civilians of criminally responsible age, by four offences. The axes show which period is meant."
+texte = [
+  ["Mehr Betrug, mehr Sachbeschädigung, mehr Schlägereien", "More fraud, more property damage, more brawls"],
+  ["Verurteilte je 100.000 strafmündige Zivilpersonen.", "People convicted per 100,000 civilians of criminally responsible age."],
+  ["Deutsches Reich, 1882 bis 1912.", "German Empire, 1882 to 1912."],
+  ["Die Grafik zeigt das Deutsche Reich von 1882 bis 1912, nicht die Gegenwart. Strafmündig war man damals ab 12 Jahren.",
+   "The chart shows the German Empire from 1882 to 1912, not the present day. At that time the age of criminal responsibility was 12."],
+  ["Der Titel vergleicht 1882 mit 1912. Bei gefährlicher Körperverletzung lag der Höchststand 1901 ({a} je 100.000), bei Sachbeschädigung {b} ({c}); danach gingen die Zahlen zurück.",
+   "The title compares 1882 with 1912. Aggravated assault peaked in 1901 ({a} per 100,000) and property damage in {b} ({c}); after that the figures fell."],
+  ["Verurteilungen hängen auch davon ab, was angezeigt und verfolgt wird.", "Convictions also depend on what is reported and prosecuted."],
+  ["Gefährliche Körperverletzung", "Aggravated assault"],
+  ["Urkundenfälschung", "Forgery of documents"],
+]
+
+[grafik.58_straftaten_seit_2007]
+adresse = "convictions-by-offence-since-2007"
+seitentitel = "Convictions in Germany since 2007: fraud, assault, forgery"
+beschreibung = "People convicted per 100,000 residents of criminally responsible age in Germany since 2007, by four offences. Official figures."
+texte = [
+  ["Weniger Betrug, weniger Sachbeschädigung, weniger Schlägereien", "Less fraud, less property damage, fewer brawls"],
+  ["Verurteilte je 100.000 strafmündige Einwohner, Deutschland {a} bis {b}.", "People convicted per 100,000 residents of criminally responsible age, Germany, {a} to {b}."],
+  ["Weniger Verurteilte heißt nicht ebenso viel weniger Taten. Verurteilungen hängen auch davon ab, was angezeigt, aufgeklärt und angeklagt wird. Bei gefährlicher und schwerer Körperverletzung ging die Zahl der Tatverdächtigen bei der Polizei seit 2009 viel weniger zurück als die der Verurteilten.",
+   "Fewer convictions do not mean an equally large drop in offences. Convictions also depend on what is reported, solved and brought to trial. For aggravated assault, the number of suspects recorded by the police has fallen much less since 2009 than the number of people convicted."],
+  ["Bei gefährlicher Körperverletzung lag der niedrigste Wert {a} ({b} je 100.000); seither stieg er auf {c}. Urkundenfälschung schwankt stark: {d} je 100.000 im Jahr 2022.",
+   "The lowest value for aggravated assault was in {a} ({b} per 100,000); since then it has risen to {c}. Forgery of documents fluctuates strongly: {d} per 100,000 in 2022."],
+  ["Die Reihe beginnt {a}, weil die Statistik seitdem alle Bundesländer umfasst. Strafmündig ist man ab 14 Jahren. Betrug: § 263 StGB, ohne Untreue und Erschleichen von Leistungen. Urkundenfälschung: §§ 267 bis 281 StGB. Sachbeschädigung: §§ 303 bis 305a StGB.",
+   "The series starts in {a} because the statistics have covered all federal states since then. The age of criminal responsibility is 14. Fraud: section 263 of the Criminal Code (StGB), excluding breach of trust and obtaining services by deception. Forgery of documents: sections 267 to 281. Property damage: sections 303 to 305a."],
+  ["Gefährliche Körperverletzung", "Aggravated assault"],
+  ["Urkundenfälschung", "Forgery of documents"],
+]
+
+[grafik.54_auslaender_im_kaiserreich]
+adresse = "foreigners-in-the-german-empire"
+seitentitel = "Foreigners and crime in Germany under the German Empire"
+beschreibung = "People convicted per 1,000 inhabitants of the German Empire, 1885 to 1910: foreigners compared with Germans."
+texte = [
+  ["Schon im Kaiserreich wurden Ausländer häufiger verurteilt", "Foreigners were already convicted more often in the German Empire"],
+  ["Verurteilte je 1.000 Einwohner im Deutschen Reich, {a} bis {b}.", "People convicted per 1,000 inhabitants of the German Empire, {a} to {b}."],
+  ["Nicht nach Alter und Geschlecht bereinigt.", "Not adjusted for age and sex."],
+  ["Auf 1.000 Ausländer kamen je nach Jahr {a} bis {b} % mehr Verurteilte als auf 1.000 Deutsche. Gezählt sind rechtskräftige Verurteilungen, nicht alle begangenen Taten.",
+   "Depending on the year, there were {a} to {b}% more convicted people per 1,000 foreigners than per 1,000 Germans. The figures count final convictions, not all offences committed."],
+  ["Alter und Geschlecht sind nicht berücksichtigt. 1910 waren rund {a} der Ausländer männlich. Wie stark Alter und Geschlecht den Abstand beeinflussen, lässt sich aus diesen Quellen nicht berechnen.",
+   "Age and sex are not taken into account. In 1910, around {a} of foreigners were male. How strongly age and sex affect the gap cannot be calculated from these sources."],
+  ["Die Bevölkerung wurde im Dezember gezählt. Fehlten dabei Saisonarbeiter, ist die Rate der Ausländer überschätzt.",
+   "The population was counted in December. If seasonal workers were missing at that time, the rate for foreigners is overstated."],
+  ["Gezeigt sind die sechs Jahre mit Volkszählung. Verglichen wird mit der ganzen Bevölkerung einschließlich der Kinder. Bei den Volkszählungen im Dezember waren {a} % ({b}) bis {c} % ({d}) der Einwohner Ausländer.",
+   "The chart shows the six years with a census. Rates are based on the whole population, including children. In the December censuses, {a}% ({b}) to {c}% ({d}) of inhabitants were foreigners."],
+  ["Ausländer: {a}", "Foreigners: {a}"],
+  ["Deutsche: {a}", "Germans: {a}"],
+  ["{a}-mal so häufig", "{a} times as often"],
+]
+
+[grafik.56_deutsche_nach_alter_und_geschlecht]
+adresse = "germans-by-age-and-sex"
+seitentitel = "Crime in Germany: Germans by age and sex"
+beschreibung = "How many out of 1,000 German boys, girls, men and women the police identify as crime suspects, by age group."
+texte = [
+  ["Jungen und junge Männer sind am kriminellsten", "Boys and young men have the highest crime rates"],
+  ["So viele von 1.000 Deutschen gleichen Alters und Geschlechts hat die Polizei {jahr} als Tatverdächtige ermittelt.", "Number of crime suspects identified by the police in {jahr} per 1,000 Germans of the same age and sex."],
+  ["Nur Deutsche mit Wohnsitz in Deutschland, ab 8 Jahren, ohne Verkehrsdelikte. Unter 14-Jährige sind nicht strafmündig, werden aber mitgezählt.",
+   "Only Germans resident in Germany, aged 8 and over, excluding traffic offences. Children under 14 are below the age of criminal responsibility but are counted."],
+  ["Lesebeispiel: Im Jahr {jahr} ermittelte die Polizei {a} von 1.000 deutschen Jungen zwischen 14 und 17 Jahren als Tatverdächtige. Wer in einem Jahr mehrmals auffällt, zählt einmal.",
+   "How to read the chart: out of 1,000 German boys aged 14 to 17, the police identified {a} as suspects in {jahr}. Anyone suspected several times in a year is counted once."],
+  ["Nur Deutsche mit Wohnsitz in Deutschland, ab 8 Jahren. Kinder unter 14 Jahren sind nicht strafmündig, die Polizei erfasst sie trotzdem.",
+   "Only Germans resident in Germany, aged 8 and over. Children under 14 are below the age of criminal responsibility, but the police record them nonetheless."],
+  ["Von allen gezählten Deutschen waren {a} % männlich.", "Of all Germans counted, {a}% were male."],
+  ["Wo der Gipfel liegt, schwankt: Bis 2021 war die Rate bei Männern zwischen 18 und 24 Jahren am höchsten, seit 2022 bei Jungen zwischen 14 und 17.",
+   "The peak shifts: until 2021 the rate was highest among men aged 18 to 24, since 2022 among boys aged 14 to 17."],
+  ["Die Altersgruppen umfassen verschieden viele Jahre: 14 bis 17 sind vier Jahrgänge, 40 bis 59 sind zwanzig. So sieht man genauer, wie sich die Rate in jungen Jahren ändert. Vergleichen lassen sich die Gruppen trotzdem, weil die Zahlen immer für 1.000 Menschen der jeweiligen Gruppe gelten.",
+   "The age groups span different numbers of years: 14 to 17 covers four, 40 to 59 covers twenty. This shows more precisely how the rate changes at young ages. The groups can still be compared because the figures always refer to 1,000 people in the group concerned."],
+  ["Männlich", "Male"],
+  ["Weiblich", "Female"],
+  ["Alter", "Age"],
+  ["ab 60", "60+"],
+  ["Männer in jedem Alter mehr als", "At every age, males are suspected"],
+  ["doppelt so häufig wie Frauen", "more than twice as often as females"],
+]
+
+[grafik.59_deutsche_nach_straftat_und_alter]
+adresse = "offences-by-age-and-sex"
+seitentitel = "Types of crime in Germany: Germans by age and sex"
+beschreibung = "Theft, assault, fraud and drugs: crime suspects per 1,000 Germans by age and sex."
+texte = [
+  ["Jugendliche stehlen, junge Erwachsene betrügen", "Teenagers steal, young adults commit fraud"],
+  ["So viele von 1.000 Deutschen gleichen Alters und Geschlechts hat die Polizei {jahr} als Tatverdächtige ermittelt.", "Number of crime suspects identified by the police in {jahr} per 1,000 Germans of the same age and sex."],
+  ["Nur Deutsche mit Wohnsitz in Deutschland, ab 8 Jahren. Jedes Feld hat einen eigenen Maßstab, beschriftet ist der höchste Wert. Bei Sexualdelikten Jugendlicher geht es meist um pornografische Inhalte.",
+   "Only Germans resident in Germany, aged 8 and over. Each panel has its own scale; the highest value is labelled. Sexual offences by teenagers mostly involve pornographic content."],
+  ["Nur Deutsche mit Wohnsitz in Deutschland, ab 8 Jahren. Kinder unter 14 Jahren sind nicht strafmündig, die Polizei erfasst sie trotzdem. Wer bei derselben Straftat in einem Jahr mehrmals auffällt, zählt einmal.",
+   "Only Germans resident in Germany, aged 8 and over. Children under 14 are below the age of criminal responsibility, but the police record them nonetheless. Anyone suspected of the same type of offence several times in a year is counted once."],
+  ["Sexualdelikte: Von 1.000 Jungen zwischen 14 und 17 Jahren wurden {a} verdächtigt, davon {b} wegen pornografischer Inhalte. Dazu zählen auch verbotene Bilder und Videos von Minderjährigen, die man verbreitet, herstellt oder besitzt.",
+   "Sexual offences: out of 1,000 boys aged 14 to 17, {a} were suspected, {b} of them in connection with pornographic content. This includes distributing, producing or possessing illegal images and videos of minors."],
+  ["Jedes Feld hat einen eigenen Maßstab, damit man überall gut erkennt, in welchem Alter die Rate am höchsten ist. Der längste Balken steht bei Diebstahl für {a} von 1.000, bei Sexualdelikten für {b}. Wer Straftaten miteinander vergleichen möchte, sollte deshalb auf die Zahlen achten, nicht auf die Länge der Balken.",
+   "Each panel has its own scale so that the age with the highest rate is easy to see everywhere. The longest bar stands for {a} out of 1,000 for theft and {b} for sexual offences. To compare offences with each other, look at the numbers rather than the length of the bars."],
+  ["Drogendelikte: Seit April 2024 ist Cannabis für Erwachsene teilweise legal. Frühere Jahre sind deshalb nicht direkt vergleichbar.",
+   "Drug offences: cannabis has been partly legal for adults since April 2024. Earlier years are therefore not directly comparable."],
+  ["Die sechs Straftaten sind ausgewählt. Andere, etwa Beleidigung oder Raub, fehlen.", "The six offences are a selection. Others, such as insult or robbery, are not shown."],
+  ["Männlich", "Male"],
+  ["Weiblich", "Female"],
+  ["ab 60", "60+"],
+  ["Sexualdelikte", "Sexual offences"],
+  ["Drogendelikte", "Drug offences"],
+]

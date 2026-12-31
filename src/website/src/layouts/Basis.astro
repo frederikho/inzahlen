@@ -1,0 +1,110 @@
+---
+import "@fontsource/ibm-plex-sans/400.css";
+import "@fontsource/ibm-plex-sans/600.css";
+import "@fontsource/ibm-plex-sans/700.css";
+import "../styles/farben.css";
+import "../styles/basis.css";
+
+import Fuss from "../components/Fuss.astro";
+import Kopf from "../components/Kopf.astro";
+import { GOATCOUNTER, SUCHHILFE } from "../einstellungen.mjs";
+import { hauptsprache, standardSprache, texte, type Sprache } from "../i18n";
+import { uebersetzungen, adresse, type Route } from "../lib/routen";
+import { jsonLd } from "../lib/seo";
+import { VORGEMERKT, VORSCHAU } from "../lib/umgebung";
+
+interface Props {
+  sprache: Sprache;
+  route?: Route;
+  titel?: string;
+  beschreibung?: string;
+  /** Vorschaubild beim Teilen, 1200 × 630 */
+  bild?: { adresse: string; alt: string };
+  nichtIndexieren?: boolean;
+  /** Titel ohne angehängten Seitennamen */
+  titelAllein?: boolean;
+  /** strukturierte Daten nach schema.org */
+  daten?: object;
+}
+const { sprache, route, titel, beschreibung, bild, nichtIndexieren = false, titelAllein = false, daten } =
+  Astro.props;
+const t = texte(sprache);
+const seitentitel = titel ? (titelAllein ? titel : `${titel} – ${t.seite.name}`) : t.seite.name;
+const text = beschreibung ?? t.seite.beschreibung;
+const absolut = (pfad: string) => new URL(pfad, Astro.site).href;
+const kanonisch = route ? absolut(adresse(sprache, route)) : undefined;
+const sprachfassungen = route ? uebersetzungen(route) : [];
+const vorschaubild = absolut(bild?.adresse ?? (sprache === "de" ? "/teilen.png" : `/teilen_${sprache}.png`));
+---
+
+<!doctype html>
+<html lang={sprache}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{seitentitel}</title>
+    <meta name="description" content={text} />
+    <meta name="theme-color" content="#0f2537" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="robots" content={VORSCHAU || nichtIndexieren ? "noindex" : "max-image-preview:large"} />
+    {kanonisch && <link rel="canonical" href={kanonisch} />}
+    {
+      sprachfassungen.length > 1 &&
+        sprachfassungen.map((u) => <link rel="alternate" hreflang={u.sprache} href={absolut(u.adresse)} />)
+    }
+    {
+      sprachfassungen.length > 1 &&
+        sprachfassungen
+          .filter((u) => u.sprache === hauptsprache)
+          .map((u) => <link rel="alternate" hreflang="x-default" href={absolut(u.adresse)} />)
+    }
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={t.seite.name} />
+    <meta property="og:locale" content={t.sprache.ogLocale} />
+    <meta property="og:title" content={titel ?? t.seite.name} />
+    <meta property="og:description" content={text} />
+    {kanonisch && <meta property="og:url" content={kanonisch} />}
+    <meta property="og:image" content={vorschaubild} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={bild?.alt ?? t.seite.name} />
+    <meta name="twitter:card" content="summary_large_image" />
+    {daten && <script is:inline type="application/ld+json" set:html={jsonLd(daten)} />}
+  </head>
+  <body>
+    <a class="sprung" href="#inhalt">{t.nav.zumInhalt}</a>
+    {VORSCHAU && <div class="vorschau">{t.vorschau.banner}</div>}
+    <Kopf sprache={sprache} route={route} />
+    <main id="inhalt">
+      <slot />
+    </main>
+    <Fuss sprache={sprache} />
+    {SUCHHILFE && <script is:inline src="/chatbot.js" defer data-api={SUCHHILFE} />}
+    {/* Beide Domains zählen zusammen; die englische steht mit ihrem Namen vor dem Pfad */}
+    {standardSprache !== hauptsprache && <script is:inline set:html={`window.goatcounter={path:(p)=>location.host+p}`} />}
+    {GOATCOUNTER && !VORSCHAU && !VORGEMERKT && <script is:inline src="/count.js" async data-goatcounter={GOATCOUNTER} />}
+  </body>
+</html>
+
+<style>
+  .sprung {
+    position: absolute;
+    left: 8px;
+    top: -60px;
+    z-index: 10;
+    padding: 8px 14px;
+    background: #fff;
+    border-radius: 6px;
+  }
+  .sprung:focus {
+    top: 8px;
+  }
+  .vorschau {
+    padding: 4px var(--rand);
+    background: var(--hinweis-grund);
+    color: var(--hinweis-text);
+    font-size: 0.82rem;
+    text-align: center;
+  }
+</style>
