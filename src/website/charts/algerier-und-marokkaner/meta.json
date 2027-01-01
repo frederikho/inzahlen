@@ -1,0 +1,181 @@
+{
+  "slug": "algerier-und-marokkaner",
+  "name": "51_algerier_und_marokkaner",
+  "stand": "2027-01-01",
+  "veroeffentlicht": "2026-12-31",
+  "breite": 1700,
+  "hoehe": 1718,
+  "vorschau": {
+    "breite": 1100,
+    "hoehe": 690
+  },
+  "ausschnitt": [
+    0.1949,
+    0.8154
+  ],
+  "masse": {
+    "en": {
+      "breite": 1700,
+      "hoehe": 1722,
+      "vorschau": {
+        "breite": 1100,
+        "hoehe": 666
+      },
+      "ausschnitt": [
+        0.1945,
+        0.7928
+      ]
+    }
+  },
+  "texte": {
+    "de": {
+      "titel": "Algerier haben eine viel höhere Kriminalitätsrate als Marokkaner",
+      "untertitel": "Dabei verdienen beide Gruppen in Deutschland ähnlich viel, und der Anteil junger Männer ist fast gleich. Algerier sind häufiger nur geduldet.",
+      "hinweise": [
+        "Algerier und Marokkaner in Deutschland ähneln sich bei Alter, Arbeitslosigkeit und Lohn, haben aber sehr verschiedene Kriminalitätsraten. Woran das liegt, zeigt die Grafik nicht.",
+        "Straßenkriminalität fasst Taten zusammen, die meist im öffentlichen Raum geschehen: Raub, gefährliche Körperverletzung und Sachbeschädigung auf Straßen, Wegen und Plätzen, Diebstahl von Fahrrädern und Autos, Diebstahl aus Autos und Automaten, Taschendiebstahl, sexuelle Belästigung, Exhibitionismus und Landfriedensbruch.",
+        "Nur geduldet ist, wer Deutschland eigentlich verlassen müsste, aber vorerst nicht abgeschoben wird, zum Beispiel weil Papiere fehlen. Die meisten übrigen Algerier und Marokkaner haben ein Aufenthaltsrecht oder warten auf die Entscheidung über ihren Asylantrag. Wie viele der Tatverdächtigen geduldet sind, geht aus den Daten nicht hervor. Für Deutsche gibt es keine Duldung, deshalb fehlt dort ihr Punkt.",
+        "In Deutschland sind rund 27.000 Algerier und 109.000 Marokkaner gemeldet. Weil die Zahl der Algerier klein ist und sich schnell ändert, ist ihre Rate weniger genau als die größerer Gruppen.",
+        "Als Studienabschluss zählt ein abgeschlossenes Studium (akademischer Berufsabschluss). Wer noch studiert, ist damit nicht gemeint.",
+        "Lohn und Abschluss sind nur für Vollzeitbeschäftigte bekannt: rund 6.200 Algerier und 26.800 Marokkaner. Bei 14 % der Algerier, 16 % der Marokkaner und 4 % der Deutschen fehlt die Angabe zum Abschluss.",
+        "Der Anteil der Arbeitslosen ist nicht die amtliche Arbeitslosenquote; diese bezieht sich nur auf Erwerbspersonen.",
+        "Wer eingebürgert ist, zählt als deutsch."
+      ],
+      "quelle": "PKS Bundeskriminalamt, Berichtsjahr 2025, V1.0, Belastungszahlen (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); Raten: Bundesregierung, Bundestagsdrucksache 21/6365; Statistisches Bundesamt (Destatis), Ausländische Bevölkerung (Ausländerzentralregister), Berichtsjahre 2024–2025 und Bevölkerungsfortschreibung auf Basis Zensus 2022, Berichtsjahre 2024–2025; Statistik der Bundesagentur für Arbeit, Dezember 2025 (statistik.arbeitsagentur.de). Eigene Berechnungen."
+    },
+    "en": {
+      "titel": "Algerians in Germany have a much higher crime rate than Moroccans",
+      "untertitel": "Yet both groups earn similar amounts in Germany, and the share of young men is almost the same. Algerians are more often required to leave but not deported for now.",
+      "hinweise": [
+        "Algerians and Moroccans in Germany are similar in age, unemployment and pay but have very different crime rates. The chart does not show why.",
+        "Street crime is a category of the German police statistics for offences that mostly happen in public: robbery, aggravated assault and property damage on streets, paths and squares, theft of bicycles and cars, theft from cars and vending machines, pickpocketing, sexual harassment, indecent exposure and rioting.",
+        "“Only tolerated” (German: geduldet) refers to people who are required to leave Germany but are not being deported for now, for example because documents are missing. Most other Algerians and Moroccans have a right of residence or are waiting for a decision on their asylum application. The data do not show how many of the suspects have this status. It does not apply to Germans, so they have no dot in this row.",
+        "Around 27,000 Algerians and 109,000 Moroccans are registered in Germany. Because the number of Algerians is small and changes quickly, their rate is less precise than that of larger groups.",
+        "University degree means a completed degree. People who are still studying are not included.",
+        "Pay and degrees are known only for full-time employees: around 6,200 Algerians and 26,800 Moroccans. Information on degrees is missing for 14% of Algerians, 16% of Moroccans and 4% of Germans.",
+        "The share of unemployed people is not the official unemployment rate, which refers only to the labour force.",
+        "Anyone who has been naturalised counts as German."
+      ],
+      "quelle": "PKS Bundeskriminalamt (police crime statistics), reporting year 2025, V1.0, Belastungszahlen (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); Rates: German Federal Government, Bundestag printed paper (Bundestagsdrucksache) 21/6365; Federal Statistical Office of Germany (Destatis), Ausländische Bevölkerung (Central Register of Foreigners), reporting years 2024–2025 and Bevölkerungsfortschreibung (population estimates based on the 2022 census), reporting years 2024–2025; Federal Employment Agency (Statistik der Bundesagentur für Arbeit), December 2025 (statistik.arbeitsagentur.de). Own calculations.",
+      "adresse": "algerians-and-moroccans",
+      "seitentitel": "Algerians and Moroccans in Germany: crime, pay, education",
+      "beschreibung": "Two groups from North Africa compared with Germans: crime rate, share of young men, unemployed, pay, degrees and residence status.",
+      "stichworte": [
+        "Algeria",
+        "Algerians",
+        "Crime rate",
+        "Germans",
+        "Germany",
+        "Median pay",
+        "Moroccans",
+        "Morocco",
+        "Only tolerated",
+        "Unemployed",
+        "University degree",
+        "Young men",
+        "adjusted for age and sex",
+        "gross per month, full-time",
+        "of full-time employees",
+        "required to leave, not deported"
+      ]
+    }
+  },
+  "quellen": [
+    {
+      "id": "bka_pks",
+      "anbieter": "Bundeskriminalamt",
+      "inhalt": "Polizeiliche Kriminalstatistik: Tabellen zu Tatverdächtigen, Opfern, Belastungszahlen und Bevölkerung",
+      "lizenz": "Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0)",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Änderungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.govdata.de/dl-de/by-2-0",
+        "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
+      ],
+      "datenseite": "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
+    },
+    {
+      "id": "bundestag_drucksachen",
+      "anbieter": "Deutscher Bundestag",
+      "inhalt": "Antworten der Bundesregierung auf Kleine Anfragen, Drucksachen 21/5881 und 21/6365: Belastungszahlen 2025 je Staatsbürgerschaft, nur Tatverdächtige mit Wohnsitz in Deutschland",
+      "lizenz": "amtliches Werk, kein Urheberrechtsschutz (§ 5 UrhG); Quellenangabe nötig",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Quelle angeben",
+        "Änderungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.bundestag.de/impressum"
+      ],
+      "datenseite": "https://dserver.bundestag.de/btd/21/063/2106365.pdf"
+    },
+    {
+      "id": "destatis",
+      "anbieter": "Statistisches Bundesamt (Destatis)",
+      "inhalt": "Ausländerzentralregister und Bevölkerungsfortschreibung (statistische Berichte), Wanderungsstatistik (Tabelle der Website)",
+      "lizenz": "Weiterverbreitung mit Quellenangabe gestattet",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Änderungen, Kürzungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.destatis.de/DE/Service/Impressum/copyright-allgemein.html"
+      ],
+      "datenseite": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/_inhalt.html"
+    },
+    {
+      "id": "arbeitsagentur",
+      "anbieter": "Statistik der Bundesagentur für Arbeit",
+      "inhalt": "Beschäftigte, Entgelte und Arbeitslose nach Staatsangehörigkeit",
+      "lizenz": "Eigene Nutzungsbedingungen im Impressumsblatt jeder Datei; zwei Fassungen",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Inhalte nicht verändern oder verfälschen; eigene Berechnungen kennzeichnen",
+        "ältere Fassung: gewerbliche Nutzung bedarf der Genehmigung (ausgenommen Presse, Rundfunk, Fernsehen, wissenschaftliche Publikationen); eine eigene Lizenz darf diese Daten nicht dafür freigeben"
+      ],
+      "links": [
+        "https://statistik.arbeitsagentur.de"
+      ],
+      "datenseite": "https://statistik.arbeitsagentur.de"
+    }
+  ],
+  "dateien": {
+    "de": {
+      "png": "algerier-und-marokkaner.png",
+      "svg": "algerier-und-marokkaner.svg",
+      "csv": "algerier-und-marokkaner.csv",
+      "vorschau": "algerier-und-marokkaner_vorschau.webp",
+      "teilen": "algerier-und-marokkaner_teilen.png"
+    },
+    "en": {
+      "png": "algerier-und-marokkaner_en.png",
+      "svg": "algerier-und-marokkaner_en.svg",
+      "csv": "algerier-und-marokkaner.csv",
+      "vorschau": "algerier-und-marokkaner_en_vorschau.webp",
+      "teilen": "algerier-und-marokkaner_en_teilen.png"
+    }
+  },
+  "pruefsummen": {
+    "algerier-und-marokkaner.csv": "cf136e2f4ae9484688463a37cf25895364fe34f3b6e7e0e984874295ed93bbcf",
+    "algerier-und-marokkaner.png": "ac9f9e7ed8c498edcc93a6b115f4d21707c5df54565e1e93c13d5a199bbe8a53",
+    "algerier-und-marokkaner.svg": "57158896084b9be8a5e024821a86273334769dd756c3b8fcb4124a584881f742",
+    "algerier-und-marokkaner_en.png": "a851e85a8b5aaffd78ff08cf07feb8ada5814e262ca36b8c975b0b9141a14625",
+    "algerier-und-marokkaner_en.svg": "d7f5be02bca7ab1b354eb8f56ab64c000023d76e725bb22e597a857b022ec891",
+    "algerier-und-marokkaner_en_teilen.png": "2317042188de1a2d11090bedb332d57456cc37ceb7735126432e77ad0426bec6",
+    "algerier-und-marokkaner_en_vorschau.webp": "bad7559d8fa7108a4f138eea80c497e6525d722008dfc8d3ca8916a6c31a8d07",
+    "algerier-und-marokkaner_teilen.png": "f2c76eeef2fc279dab34fd2b71dab8338d2da2f34d7a590d2c539cc2cca15806",
+    "algerier-und-marokkaner_vorschau.webp": "2f0685dbeb55446dc07767a1001bff623f4999dd9ddc5812fcfba92409322013"
+  },
+  "geaendert": "2027-01-01",
+  "korrekturen": [
+    {
+      "datum": "2027-01-01",
+      "grund": {
+        "de": "Die Grafik vergleicht Algerier jetzt mit Marokkanern statt mit Ägyptern. Die bisherigen Raten zählten auch Tatverdächtige ohne Wohnsitz in Deutschland. Amtliche Raten ohne diese Personen haben wir für Algerier und Marokkaner gefunden, für Ägypter nicht. Die Rate gilt jetzt für Straßenkriminalität statt für alle Straftaten; neu ist der Anteil der Geduldeten.",
+        "en": "The chart now compares Algerians with Moroccans instead of Egyptians. The previous rates also counted suspects not resident in Germany. We found official rates without these people for Algerians and Moroccans, but not for Egyptians. The rate now refers to street crime instead of all offences, and the share of people with tolerated status has been added."
+      }
+    }
+  ]
+}

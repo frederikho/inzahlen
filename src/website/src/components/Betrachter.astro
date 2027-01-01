@@ -1,6 +1,7 @@
 ---
-// Vollbildansicht der Grafik: erst in lesbarer Größe zum Verschieben, auf Wunsch
-// als Ganzes. Ohne JavaScript führen die Links direkt zum Bild.
+// Vollbildansicht der Grafik: als Ganzes in den Bildschirm eingepasst, auf dem
+// Handy mit zwei Fingern zu vergrößern. Ohne JavaScript führen die Links direkt
+// zum Bild.
 import { texte, type Sprache } from "../i18n";
 
 interface Props {
@@ -11,9 +12,6 @@ const g = texte(Astro.props.sprache).grafik;
 
 <dialog class="betrachter" aria-label={g.ansichtTitel}>
   <div class="leiste">
-    <button type="button" class="knopf" data-groesse data-ganz={g.ganzeGrafik} data-lesen={g.lesegroesse}>
-      {g.ganzeGrafik}
-    </button>
     <button type="button" class="knopf haupt" data-schliessen>{g.schliessen}</button>
   </div>
   <div class="flaeche" tabindex="0">
@@ -27,14 +25,6 @@ const g = texte(Astro.props.sprache).grafik;
   if (dialog && erstes && "showModal" in dialog) {
     const bild = dialog.querySelector("img")!;
     const flaeche = dialog.querySelector<HTMLElement>(".flaeche")!;
-    const groesse = dialog.querySelector<HTMLButtonElement>("[data-groesse]")!;
-    let lesbar = 0; // Breite, in der die Schrift der Grafik gut lesbar ist
-
-    const setze = (ganz: boolean) => {
-      dialog.classList.toggle("ganz", ganz);
-      bild.style.width = ganz ? "" : `${lesbar}px`;
-      groesse.textContent = ganz ? groesse.dataset.lesen! : groesse.dataset.ganz!;
-    };
     for (const link of document.querySelectorAll<HTMLAnchorElement>("[data-vergroessern]")) {
       link.addEventListener("click", (e) => {
         if (e.ctrlKey || e.metaKey || e.shiftKey) return; // etwa „in neuem Tab öffnen“
@@ -44,17 +34,11 @@ const g = texte(Astro.props.sprache).grafik;
         // die gerade angezeigte Fassung (auf Handys gegebenenfalls das Hochformat)
         bild.src = original.currentSrc || original.src;
         bild.alt = original.alt;
-        const quelle = original.parentElement!.querySelector("source");
-        const schmal = quelle && window.matchMedia(quelle.media).matches;
-        // Hochformat in voller Größe, Querformat leicht verkleinert
-        lesbar = Number((schmal ? quelle : original).getAttribute("width")) * (schmal ? 1 : 0.85);
-        setze(false);
         document.body.style.overflow = "hidden";
         dialog.showModal();
         flaeche.scrollTo(0, 0);
       });
     }
-    groesse.addEventListener("click", () => setze(!dialog.classList.contains("ganz")));
     dialog.querySelector("[data-schliessen]")!.addEventListener("click", () => dialog.close());
     dialog.addEventListener("close", () => (document.body.style.overflow = ""));
   }
@@ -62,8 +46,9 @@ const g = texte(Astro.props.sprache).grafik;
 
 <style>
   .betrachter {
-    width: 100vw;
-    max-width: 100vw;
+    /* nicht 100vw: das kann breiter sein als der sichtbare Bereich */
+    width: 100%;
+    max-width: 100%;
     height: 100vh;
     height: 100dvh;
     max-height: 100dvh;
@@ -78,7 +63,7 @@ const g = texte(Astro.props.sprache).grafik;
   }
   .leiste {
     display: flex;
-    justify-content: space-between;
+    justify-content: flex-end;
     gap: 8px;
     padding: 8px max(12px, env(safe-area-inset-right)) 8px max(12px, env(safe-area-inset-left));
     border-bottom: 1px solid var(--linie);
@@ -91,18 +76,20 @@ const g = texte(Astro.props.sprache).grafik;
   }
   img {
     display: block;
-    max-width: none;
-    height: auto;
-    margin-inline: auto;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
   }
-  .ganz .flaeche {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-  .ganz img {
-    max-width: 100%;
-    max-height: 100%;
-    width: auto;
+  /* Handy quer: Die Höhe ist knapp, neben der Grafik ist Platz. Statt einer
+     Leiste liegt der Knopf in der Ecke. */
+  @media (orientation: landscape) and (max-height: 500px) {
+    .leiste {
+      position: absolute;
+      top: 0;
+      right: 0;
+      z-index: 1;
+      border: 0;
+      background: none;
+    }
   }
 </style>

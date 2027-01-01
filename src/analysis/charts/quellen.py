@@ -20,6 +20,12 @@ def pks(jahre, tabellen: str, ohne_lizenz=False) -> str:
     return angabe if ohne_lizenz else f"{angabe} ({LIZENZ_PKS})"
 
 
+def bundestag(nummer: str) -> str:
+    """Belastungszahlen je Staatsbürgerschaft aus einer Antwort der Bundesregierung (nur Wohnsitz in Deutschland)"""
+    return t(f"Raten: Bundesregierung, Bundestagsdrucksache {nummer}",
+             f"Rates: German Federal Government, Bundestag printed paper (Bundestagsdrucksache) {nummer}")
+
+
 def destatis(*berichte: str) -> str:
     return t("Statistisches Bundesamt (Destatis), ",
              "Federal Statistical Office of Germany (Destatis), ") + t(" und ", " and ").join(berichte)

@@ -1,29 +1,29 @@
 {
   "slug": "gleiche-herkunft-deutschland-und-usa",
   "name": "24_gleiche_herkunft_deutschland_usa",
-  "stand": "2026-12-31",
+  "stand": "2027-01-01",
   "veroeffentlicht": "2026-12-31",
   "breite": 1700,
-  "hoehe": 2246,
+  "hoehe": 1942,
   "vorschau": {
     "breite": 1100,
-    "hoehe": 1031
+    "hoehe": 835
   },
   "ausschnitt": [
-    0.1491,
-    0.8588
+    0.1725,
+    0.8367
   ],
   "masse": {
     "en": {
       "breite": 1700,
-      "hoehe": 2256,
+      "hoehe": 1952,
       "vorschau": {
         "breite": 1100,
-        "hoehe": 1038
+        "hoehe": 841
       },
       "ausschnitt": [
-        0.1485,
-        0.8594
+        0.1716,
+        0.8375
       ]
     }
   },
@@ -32,48 +32,47 @@
       "titel": "Kriminalität: In den USA fallen muslimische Länder nicht stärker auf als christliche",
       "untertitel": "Kriminalität von Eingewanderten nach Herkunftsland, verglichen mit Einheimischen gleichen Alters und Geschlechts (1×)",
       "hinweise": [
-        "Deutschland: Tatverdächtige je Einwohner, auch Personen ohne Wohnsitz in Deutschland. USA: Anteil der 18- bis 54-Jährigen, die in einer Anstalt untergebracht sind (überwiegend Gefängnisse, auch Abschiebehaft, Pflege- und psychiatrische Einrichtungen; alle Straftaten). Wer abgeschoben wurde, fehlt. Weil die Maße verschieden sind, ist der Abstand zwischen den Punkten kein genauer Unterschied.",
-        "Männer und Frauen, in beiden Staaten [nach Alter und Geschlecht bereinigt](grafik:alters-und-geschlechtsbereinigte-raten): verglichen wird mit Deutschen und mit in den USA Geborenen gleichen Alters und Geschlechts. In beiden Staaten sind mehrere Jahre zusammengefasst.",
+        "Deutschland: Tatverdächtige bei Straßenkriminalität je Einwohner ab 8 Jahren, nur Menschen mit Wohnsitz in Deutschland. USA: Anteil der 18- bis 54-Jährigen, die in einer Anstalt untergebracht sind (überwiegend Gefängnisse, auch Abschiebehaft, Pflege- und psychiatrische Einrichtungen; alle Straftaten). Wer abgeschoben wurde, fehlt.",
+        "Straßenkriminalität fasst Taten zusammen, die meist im öffentlichen Raum geschehen: Raub, gefährliche Körperverletzung und Sachbeschädigung auf Straßen, Wegen und Plätzen, Diebstahl von Fahrrädern und Autos, Diebstahl aus Autos und Automaten, Taschendiebstahl, sexuelle Belästigung, Exhibitionismus und Landfriedensbruch.",
+        "Die Punkte messen Verschiedenes: in Deutschland den Verdacht bei bestimmten Straftaten, in den USA die Unterbringung in einer Anstalt. Vergleichen lassen sich deshalb die Länder innerhalb Deutschlands oder innerhalb der USA. Der Wert 6,4 für Marokko in Deutschland und 0,10 in den USA heißt zum Beispiel nicht, dass Marokkaner hier 64-mal so kriminell sind wie dort.",
+        "Männer und Frauen, in beiden Staaten [nach Alter und Geschlecht bereinigt](grafik:alters-und-geschlechtsbereinigte-raten): Verglichen wird mit Deutschen und mit in den USA Geborenen gleichen Alters und Geschlechts.",
         "Religion: Mindestens zwei Drittel der Bevölkerung des Herkunftslands sind Muslime oder Christen (2020). Welche Religion die Eingewanderten haben, ist nicht erfasst. In die USA sind auch viele Angehörige religiöser Minderheiten ausgewandert.",
-        "Gezeigt werden je Religion die 8 größten Gruppen in Deutschland (2025) mit mindestens 10 Befragten in US-Anstalten. Syrien fehlt deshalb. Die US-Werte stammen aus einer Stichprobe und sind bei kleinen Gruppen ungenau.",
+        "Ausgewählt sind Länder aus den 15 Ausländergruppen mit den meisten Tatverdächtigen bei Straßenkriminalität in Deutschland, für die es mindestens 10 Befragte in US-Anstalten gibt. Syrien und Algerien fehlen deshalb. Die US-Werte stammen aus einer Stichprobe und sind bei kleinen Gruppen ungenau.",
         "Die Grafik zeigt nicht, warum sich die Werte unterscheiden. In beide Staaten wandern verschiedene Menschen aus verschiedenen Gründen ein."
       ],
-      "quelle": "PKS Bundeskriminalamt, Berichtsjahre 2023–2025, V1.0, Tabellen T62, T40/T50 (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); Statistisches Bundesamt (Destatis), Ausländische Bevölkerung (Ausländerzentralregister), Berichtsjahre 2023–2025 und Bevölkerungsfortschreibung auf Basis Zensus 2022, Berichtsjahre 2023–2025; U.S. Census Bureau, American Community Survey 2020–2024 (Mikrodaten); Pew Research Center; eigene Berechnung."
+      "quelle": "PKS Bundeskriminalamt, Berichtsjahr 2025, V1.0, Belastungszahlen (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); Raten: Bundesregierung, Bundestagsdrucksache 21/6365; Statistisches Bundesamt (Destatis), Ausländische Bevölkerung (Ausländerzentralregister), Berichtsjahr 2024 und Bevölkerungsfortschreibung auf Basis Zensus 2022, Berichtsjahr 2024; U.S. Census Bureau, American Community Survey 2020–2024 (Mikrodaten); Pew Research Center; eigene Berechnung."
     },
     "en": {
       "titel": "Crime: in the USA, Muslim countries of origin do not stand out more than Christian ones",
       "untertitel": "Crime among immigrants by country of origin, compared with natives of the same age and sex (1×)",
       "hinweise": [
-        "Germany: suspects per resident, including people not resident in Germany. USA: share of people aged 18 to 54 held or housed in an institution (mostly prisons, but also immigration detention, nursing and psychiatric facilities; all offences). People who have been deported are missing. Because the measures differ, the distance between the dots is not an exact difference.",
-        "Men and women, [adjusted for age and sex](grafik:alters-und-geschlechtsbereinigte-raten) in both countries: the comparison is with Germans and with people born in the USA of the same age and sex. Several years are combined in both countries.",
+        "Germany: street crime suspects per resident aged 8 and over, only people resident in Germany. USA: share of people aged 18 to 54 held or housed in an institution (mostly prisons, but also immigration detention, nursing and psychiatric facilities; all offences). People who have been deported are missing.",
+        "Street crime is a category of the German police statistics for offences that mostly happen in public: robbery, aggravated assault and property damage on streets, paths and squares, theft of bicycles and cars, theft from cars and vending machines, pickpocketing, sexual harassment, indecent exposure and rioting.",
+        "The dots measure different things: in Germany being suspected of certain offences, in the USA being held or housed in an institution. Countries of origin can therefore be compared within Germany or within the USA. For example, the values of 6.4 for Morocco in Germany and 0.10 in the USA do not mean that Moroccans are 64 times as criminal in Germany as in the USA.",
+        "Men and women, [adjusted for age and sex](grafik:alters-und-geschlechtsbereinigte-raten) in both countries: the comparison is with Germans and with people born in the USA of the same age and sex.",
         "Religion: at least two thirds of the population of the country of origin are Muslims or Christians (2020). The religion of the immigrants themselves is not recorded. Many members of religious minorities have also emigrated to the USA.",
-        "For each religion, the chart shows the 8 largest groups in Germany (2025) with at least 10 respondents in US institutions. Syria is therefore missing. The US values come from a sample and are imprecise for small groups.",
+        "The countries are taken from the 15 foreign groups with the most street crime suspects in Germany, provided there are at least 10 respondents in US institutions. Syria and Algeria are therefore missing. The US values come from a sample and are imprecise for small groups.",
         "The chart does not show why the values differ. Different people immigrate to the two countries for different reasons."
       ],
-      "quelle": "PKS Bundeskriminalamt (police crime statistics), reporting years 2023–2025, V1.0, tables T62 and T40/T50 (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); Federal Statistical Office of Germany (Destatis), Ausländische Bevölkerung (Central Register of Foreigners), reporting years 2023–2025 and Bevölkerungsfortschreibung (population estimates based on the 2022 census), reporting years 2023–2025; U.S. Census Bureau, American Community Survey 2020–2024 (microdata); Pew Research Center; own calculation.",
+      "quelle": "PKS Bundeskriminalamt (police crime statistics), reporting year 2025, V1.0, Belastungszahlen (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); Rates: German Federal Government, Bundestag printed paper (Bundestagsdrucksache) 21/6365; Federal Statistical Office of Germany (Destatis), Ausländische Bevölkerung (Central Register of Foreigners), reporting year 2024 and Bevölkerungsfortschreibung (population estimates based on the 2022 census), reporting year 2024; U.S. Census Bureau, American Community Survey 2020–2024 (microdata); Pew Research Center; own calculation.",
       "adresse": "same-origin-germany-and-usa",
       "seitentitel": "Crime by religion of the country of origin: Germany and USA",
       "beschreibung": "Immigrants from mostly Muslim and mostly Christian countries in Germany and the USA, each compared with the native population.",
       "stichworte": [
         "Afghanistan",
-        "Albania",
-        "Brazil",
         "Christian majority",
-        "Ghana",
-        "Hungary",
-        "Iran",
         "Iraq",
         "Italy",
         "Morocco",
         "Muslim majority",
-        "Pakistan",
         "Poland",
         "Romania",
         "Russia",
-        "Somalia",
         "Turkey",
         "Ukraine",
-        "same as natives"
+        "more criminal than natives →",
+        "same as natives",
+        "← less criminal than natives"
       ]
     }
   },
@@ -94,9 +93,24 @@
       "datenseite": "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
     },
     {
+      "id": "bundestag_drucksachen",
+      "anbieter": "Deutscher Bundestag",
+      "inhalt": "Antworten der Bundesregierung auf Kleine Anfragen, Drucksachen 21/5881 und 21/6365: Belastungszahlen 2025 je Staatsbürgerschaft, nur Tatverdächtige mit Wohnsitz in Deutschland",
+      "lizenz": "amtliches Werk, kein Urheberrechtsschutz (§ 5 UrhG); Quellenangabe nötig",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Quelle angeben",
+        "Änderungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.bundestag.de/impressum"
+      ],
+      "datenseite": "https://dserver.bundestag.de/btd/21/063/2106365.pdf"
+    },
+    {
       "id": "destatis",
       "anbieter": "Statistisches Bundesamt (Destatis)",
-      "inhalt": "Ausländerzentralregister und Bevölkerungsfortschreibung (statistische Berichte)",
+      "inhalt": "Ausländerzentralregister und Bevölkerungsfortschreibung (statistische Berichte), Wanderungsstatistik (Tabelle der Website)",
       "lizenz": "Weiterverbreitung mit Quellenangabe gestattet",
       "auszuege": "ja",
       "bedingungen": [
@@ -151,11 +165,21 @@
     }
   },
   "pruefsummen": {
-    "gleiche-herkunft-deutschland-und-usa.png": "bdf5d1e768bbec36fdc8228105aa957290e53271c5c585a4fabf889c2b0fae9a",
-    "gleiche-herkunft-deutschland-und-usa_en.png": "e7684bbceb210f0a258219ef561793a219f82ec10aeffdaad7bf3b44eddccda6",
-    "gleiche-herkunft-deutschland-und-usa_en_teilen.png": "95236e8f1c8fdee717491b2dc724e23e3e5dc42a54ad84e800e8d13d8c85d4c0",
-    "gleiche-herkunft-deutschland-und-usa_en_vorschau.webp": "77544a8b0706d709d128e33f358c8c198ffcda303945a913ead2dd3d75dc149a",
-    "gleiche-herkunft-deutschland-und-usa_teilen.png": "e7ffd35f844b564eeff95ad68b596a6d61e3fc8a360ea9da1a512fb08b86a05a",
-    "gleiche-herkunft-deutschland-und-usa_vorschau.webp": "483d6fc847acfcb04e2f7f0abda5b99ad3aa94d562291182cacea1d0ebe97a55"
-  }
+    "gleiche-herkunft-deutschland-und-usa.png": "61095adbb58be87f3831d4f23294a2334928e5aa50a83ae1209520cde56b2e8b",
+    "gleiche-herkunft-deutschland-und-usa_en.png": "8f8ea44bedaf72914919b2c9edfc8349937a8b46e9835f2dcebc85030c72cf12",
+    "gleiche-herkunft-deutschland-und-usa_en_teilen.png": "05cd758c520062420019afbde2f916464f4f6d11e223f6fa1f799729bb2a14ae",
+    "gleiche-herkunft-deutschland-und-usa_en_vorschau.webp": "57cde4f4e611db09db9779d93a79a8ba4bd4b2f4853dc6c1e763276fe97fb20c",
+    "gleiche-herkunft-deutschland-und-usa_teilen.png": "b1ec5daa4bf685d8133c36949bce82a9f3e266fc8265d79aaa592e5ca92dd2c3",
+    "gleiche-herkunft-deutschland-und-usa_vorschau.webp": "a265bac2bb41c9fc2925fc6d8678d2b1e1f6a679d83245e16d5cd12ee77be7c2"
+  },
+  "geaendert": "2027-01-01",
+  "korrekturen": [
+    {
+      "datum": "2027-01-01",
+      "grund": {
+        "de": "Die bisherigen Werte für Deutschland waren je nach Land zu hoch oder zu niedrig: Sie zählten auch Tatverdächtige ohne Wohnsitz in Deutschland und nutzten andere Einwohnerzahlen als die amtlichen Raten. Jetzt zeigt die Grafik amtliche Raten, für Straßenkriminalität statt Körperverletzung und für neun statt 16 Länder.",
+        "en": "The previous values for Germany were too high or too low, depending on the country: they also counted suspects not resident in Germany and used different population figures from the official rates. The chart now shows official rates, for street crime instead of assault and for nine instead of 16 countries."
+      }
+    }
+  ]
 }

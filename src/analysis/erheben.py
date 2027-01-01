@@ -21,6 +21,7 @@ SKRIPTE = {
     "quellen_destatis": ["bevoelkerung_alter.csv", "bevoelkerung_merkmale.csv", "bevoelkerung_zeitreihe.csv"],
     "quellen_bka": ["pks_zeitreihe.csv", "tvbz.csv", "tvbz_bevoelkerung.csv", "tatverdaechtige_nationalitaet.csv",
                     "tatverdaechtige_straftaten.csv", "opfer_nationalitaet.csv"],
+    "quellen_bundestag": ["tvbz_staaten.csv"],
     "quellen_strafverfolgung": ["verurteilte.csv", "verurteilte_zeitreihe.csv"],
     "quellen_lagebild": ["opfer_lagebild.csv"],
     "quellen_eurostat": ["europa_staatsangehoerigkeit.csv"],
@@ -31,6 +32,7 @@ SKRIPTE = {
     "quellen_russlanddeutsche": ["aussiedler_zuzug.csv", "ansichten_russland.csv"],
     "quellen_geschichte": ["kaiserreich_auslaender.csv", "kaiserreich_straftaten.csv", "toetungsrate_seit_1873.csv",
                            "straftaten_seit_2007.csv"],
+    "quellen_schweiz": ["schweiz_verurteilte.csv"],
     "quellen_usa": ["usa_acs_zellen.csv", "usa_acs_geschlecht.csv"],
 }
 

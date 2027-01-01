@@ -1,29 +1,29 @@
 {
   "slug": "einkommen-und-verdachtsrate",
   "name": "26_einkommen_zusammenhang",
-  "stand": "2026-12-31",
+  "stand": "2027-01-01",
   "veroeffentlicht": "2026-12-31",
   "breite": 1700,
-  "hoehe": 1748,
+  "hoehe": 1812,
   "vorschau": {
     "breite": 1100,
-    "hoehe": 702
+    "hoehe": 718
   },
   "ausschnitt": [
-    0.2202,
-    0.8412
+    0.2124,
+    0.8249
   ],
   "masse": {
     "en": {
       "breite": 1700,
-      "hoehe": 1662,
+      "hoehe": 1762,
       "vorschau": {
         "breite": 1100,
-        "hoehe": 679
+        "hoehe": 718
       },
       "ausschnitt": [
-        0.2015,
-        0.833
+        0.1901,
+        0.82
       ]
     }
   },
@@ -36,7 +36,7 @@
         "Lohn: mittleres Bruttomonatsentgelt (Median) der sozialversicherungspflichtig Vollzeitbeschäftigten der Staatsbürgerschaft. Wer nicht oder in Teilzeit arbeitet, fehlt darin.",
         "Die schwarze Linie zeigt den Zusammenhang über 90 Staatsbürgerschaften, ohne Deutsche. Der Lohn erklärt rechnerisch rund ein Drittel der Unterschiede. Auch bei gleichem Lohn unterscheiden sich die Raten stark.",
         "Ein Zusammenhang belegt keine Ursache. Gruppen mit niedrigem Lohn unterscheiden sich auch in [Alter und Geschlecht](grafik:altersaufbau), Aufenthaltsstatus und Beschäftigung. Ob Menschen mit niedrigem Lohn innerhalb einer Gruppe häufiger Straftaten begehen, zeigt die Grafik nicht.",
-        "Gezählt sind auch Tatverdächtige ohne Wohnsitz in Deutschland. In der Einwohnerzahl fehlen sie, die Raten sind deshalb etwas zu hoch.",
+        "In den Einwohnerzahlen fehlen Menschen ohne Wohnsitz in Deutschland. Bei Körperverletzung sind das rund 9 % der ausländischen Tatverdächtigen. Für zehn Ausländergruppen gibt es bei gefährlicher Körperverletzung amtliche Raten ohne sie. Unsere Werte weichen davon höchstens um etwa ein Viertel ab. Am gezeigten Zusammenhang ändert das wenig.",
         "Bei kleinen Gruppen beruhen die Werte auf wenigen Fällen, bei Japan auf 25 Tatverdächtigen.",
         "Die Einwohnerzahlen stammen aus dem Ausländerzentralregister. Mit der amtlichen Bevölkerungsstatistik wären die Raten der Ausländer etwa ein Siebtel höher."
       ],
@@ -50,7 +50,7 @@
         "Pay: median gross monthly pay of full-time employees subject to social insurance contributions with that citizenship. People who do not work or who work part-time are not included.",
         "The black line shows the relationship across 90 citizenships, excluding Germans. Statistically, pay accounts for about a third of the differences. Even at the same pay, rates differ widely.",
         "Correlation does not prove causation. Groups with low pay also differ in [age and sex](grafik:altersaufbau), residence status and employment. The chart does not show whether, within a group, people with low pay commit offences more often.",
-        "Suspects not resident in Germany are also counted. They are missing from the population figure, so the rates are somewhat too high.",
+        "The population figures do not include people who are not resident in Germany. They make up around 9% of foreign assault suspects. For ten groups of foreigners there are official rates for dangerous bodily harm that exclude them. Our values differ from these by about a quarter at most. This changes little about the pattern shown.",
         "For small groups the values are based on few cases, for Japan on 25 suspects.",
         "Population figures come from the Central Register of Foreigners. Using the official population statistics, the rates for foreigners would be about one seventh higher."
       ],
@@ -173,9 +173,24 @@
       "datenseite": "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
     },
     {
+      "id": "bundestag_drucksachen",
+      "anbieter": "Deutscher Bundestag",
+      "inhalt": "Antworten der Bundesregierung auf Kleine Anfragen, Drucksachen 21/5881 und 21/6365: Belastungszahlen 2025 je Staatsbürgerschaft, nur Tatverdächtige mit Wohnsitz in Deutschland",
+      "lizenz": "amtliches Werk, kein Urheberrechtsschutz (§ 5 UrhG); Quellenangabe nötig",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Quelle angeben",
+        "Änderungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.bundestag.de/impressum"
+      ],
+      "datenseite": "https://dserver.bundestag.de/btd/21/063/2106365.pdf"
+    },
+    {
       "id": "destatis",
       "anbieter": "Statistisches Bundesamt (Destatis)",
-      "inhalt": "Ausländerzentralregister und Bevölkerungsfortschreibung (statistische Berichte)",
+      "inhalt": "Ausländerzentralregister und Bevölkerungsfortschreibung (statistische Berichte), Wanderungsstatistik (Tabelle der Website)",
       "lizenz": "Weiterverbreitung mit Quellenangabe gestattet",
       "auszuege": "ja",
       "bedingungen": [
@@ -220,13 +235,23 @@
   },
   "pruefsummen": {
     "einkommen-und-verdachtsrate.csv": "91499f0c659911669119fbd5cb6ffaf823f343311f8cb2756ef4c1e578519a8e",
-    "einkommen-und-verdachtsrate.png": "c53668678fe2f1e5be8e47759d4e566a3d2320aa786c7099bbd4c5389fddd97d",
-    "einkommen-und-verdachtsrate.svg": "4b2d6954e521d392e9126d6a9cae9e7771c6b88d93548e85e3cd4100ce3e7d78",
-    "einkommen-und-verdachtsrate_en.png": "d19c0c5b3db6963b8b85edebac91e9fa218d22ba6e7917b1914d9856e18722d4",
-    "einkommen-und-verdachtsrate_en.svg": "00debcf12112e09f73e692d898eff9a77ebbadb114084d73cd8d38e5ed6f01ee",
-    "einkommen-und-verdachtsrate_en_teilen.png": "2329e22939a8e0e773edc4990bb5ed2195d0f96e5d9c676382331c57ce01ce3d",
-    "einkommen-und-verdachtsrate_en_vorschau.webp": "763e1ec4b9c93efea71094ddb5e9a1756655a28df421bf24d98c4f644539bd23",
-    "einkommen-und-verdachtsrate_teilen.png": "37ede0f2d9a1d3c768c30b351ee067895d75ebd033e5aacdc05b7e2ffd8faa21",
-    "einkommen-und-verdachtsrate_vorschau.webp": "415ca0fae0235eb6c2cc35b5d52d10806b2542168091175847179ce809d871d1"
-  }
+    "einkommen-und-verdachtsrate.png": "17b4cc53b467537d0c43e295bba13abe3d18cec5b778cbb3bd39436e3a437370",
+    "einkommen-und-verdachtsrate.svg": "c1e149cff21aa6ab1edd91ae61861e78fe35e4049cc6fae6cf7de968589cc502",
+    "einkommen-und-verdachtsrate_en.png": "63cbb06a91989123f269dbec914567eafa40e5a771533c724f91d2124f3bfdb9",
+    "einkommen-und-verdachtsrate_en.svg": "340326180a5237f222dbbbb2b5e991d15701a32465e05a72cc26bd53204c21a9",
+    "einkommen-und-verdachtsrate_en_teilen.png": "cc1b23b6b505311ce79550e898703c7ca1e9bc7ea76529835b738ddf4ca0092e",
+    "einkommen-und-verdachtsrate_en_vorschau.webp": "979cd3293adb081b4593869eb58d169c50d724f4fcb8e53c629fc2bed9538ded",
+    "einkommen-und-verdachtsrate_teilen.png": "f4096d2ff2a51f3bc3f06c56f05961ede69be126ac71d0146f818e8b5e9a91b1",
+    "einkommen-und-verdachtsrate_vorschau.webp": "1fa68ea3af528994fe93c2e9e1e8f5e627d89eb8543422225eb58f0de440085f"
+  },
+  "geaendert": "2027-01-01",
+  "korrekturen": [
+    {
+      "datum": "2027-01-01",
+      "grund": {
+        "de": "Hinweis unter der Grafik ergänzt: Auch Tatverdächtige ohne Wohnsitz in Deutschland sind gezählt, einzelne Werte sind deshalb ungenau. In den Hinweisen hieß es bisher, die Raten seien dadurch etwas zu hoch. Das gilt nicht für alle Gruppen; jetzt steht dort, wie groß die Abweichung ist. Die Zahlen sind unverändert.",
+        "en": "Note added below the chart: suspects not resident in Germany are also counted, so individual values are imprecise. The notes previously said this made the rates somewhat too high. That is not true for all groups; they now explain how large the difference is. The figures are unchanged."
+      }
+    }
+  ]
 }

@@ -3,6 +3,7 @@
 // etwas übertragen.
 import { texte, type Sprache } from "../i18n";
 import { datumApa } from "../lib/format";
+import { symbole } from "../lib/symbole";
 
 interface Props {
   sprache: Sprache;
@@ -21,11 +22,7 @@ const g = t.grafik;
 const [u, ti, beides] = [seite, titel, `${titel} ${seite}`].map(encodeURIComponent);
 
 const dienste = [
-  ["Bluesky", `https://bsky.app/intent/compose?text=${beides}`],
   ["X", `https://x.com/intent/post?text=${ti}&url=${u}`],
-  ["Facebook", `https://www.facebook.com/sharer/sharer.php?u=${u}`],
-  ["LinkedIn", `https://www.linkedin.com/sharing/share-offsite/?url=${u}`],
-  ["Reddit", `https://www.reddit.com/submit?url=${u}&title=${ti}`],
   ["WhatsApp", `https://wa.me/?text=${beides}`],
   ["E-Mail", `mailto:?subject=${ti}&body=${beides}`],
 ];
@@ -41,9 +38,10 @@ const zitatHtml = `${attribut(vorTitel)}<i>${attribut(titel)}</i>${attribut(nach
 
 <div class="teilen" data-kopiert={g.kopiert} data-fehler={g.kopierenFehler} data-teilen-fehler={g.teilenFehler}>
   <div class="reihe">
+    <button type="button" class="knopf haupt" data-kopieren={seite} hidden>{g.linkKopieren}</button>
     <button
       type="button"
-      class="knopf haupt"
+      class="knopf"
       data-geraet
       data-titel={titel}
       data-seite={seite}
@@ -51,7 +49,6 @@ const zitatHtml = `${attribut(vorTitel)}<i>${attribut(titel)}</i>${attribut(nach
       data-dateiname={dateiname}
       hidden>{g.teilenGeraet}</button
     >
-    <button type="button" class="knopf" data-kopieren={seite} hidden>{g.linkKopieren}</button>
     <button type="button" class="knopf" data-bild={bildPfad} hidden>{g.bildKopieren}</button>
   </div>
 
@@ -60,13 +57,11 @@ const zitatHtml = `${attribut(vorTitel)}<i>${attribut(titel)}</i>${attribut(nach
     {
       dienste.map(([name, href]) => (
         <a class="knopf" href={href} target={href!.startsWith("mailto:") ? undefined : "_blank"} rel="noopener noreferrer">
+          <svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><path d={symbole[name!]} /></svg>
           {name}
         </a>
       ))
     }
-    <button type="button" class="knopf" data-mastodon={`${titel} ${seite}`} data-frage={g.mastodonFrage} hidden>
-      Mastodon
-    </button>
   </div>
 
   <details>
@@ -159,25 +154,6 @@ const zitatHtml = `${attribut(vorTitel)}<i>${attribut(titel)}</i>${attribut(nach
         });
       });
     }
-
-    const mastodon = kasten.querySelector<HTMLButtonElement>("[data-mastodon]");
-    if (mastodon) {
-      mastodon.hidden = false;
-      mastodon.addEventListener("click", () => {
-        let bisher = "";
-        try {
-          bisher = localStorage.getItem("mastodon") ?? "";
-        } catch {}
-        const eingabe = window.prompt(mastodon.dataset.frage, bisher);
-        const server = eingabe?.trim().replace(/^https?:\/\//, "").replace(/\/.*$/, "");
-        if (!server || !/^[a-z0-9.-]+\.[a-z]{2,}$/i.test(server)) return;
-        try {
-          localStorage.setItem("mastodon", server);
-        } catch {}
-        const ziel = `https://${server}/share?text=${encodeURIComponent(mastodon.dataset.mastodon!)}`;
-        window.open(ziel, "_blank", "noopener,noreferrer");
-      });
-    }
   }
 </script>
 
@@ -187,6 +163,12 @@ const zitatHtml = `${attribut(vorTitel)}<i>${attribut(titel)}</i>${attribut(nach
     flex-wrap: wrap;
     gap: 8px;
     margin-bottom: 14px;
+  }
+  .symbol {
+    width: 1.1em;
+    height: 1.1em;
+    flex: none;
+    fill: currentColor;
   }
   p {
     margin-bottom: 6px;

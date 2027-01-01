@@ -18,7 +18,10 @@ Ist eine Quelle der Grafik im Register data/lizenzen.toml nicht als weitergabef�
 eingetragen, erscheint die Grafik nur als Bild (PNG): ohne CSV-Datei, ohne
 Datentabelle und ohne SVG, aus der sich die Werte ablesen ließen. Einen veröffentlichten Stand ersetzt nur
 --ersetzen zusammen mit --grund "…"; die Gründe werden in meta.json gesammelt
-und auf der Website angezeigt.
+und auf der Website angezeigt. Je Upload gibt es nur einen Eintrag: Wird eine
+Grafik vor dem Hochladen noch einmal geändert, ersetzt --statt-letztem den letzten
+Eintrag; --grund beschreibt dann alle Änderungen seit dem Stand, der online ist.
+export.py lehnt mehr als einen neuen Eintrag ab.
 
 Liegt in output/charts/en eine englische Fassung (grafiken.py --sprache en),
 nimmt der Entwurf sie mit. „uebersetzen“ ergänzt sie bei einer schon
@@ -312,7 +315,7 @@ def _enthaelt_daten(meta: dict) -> bool:
 
 
 def veroeffentliche(slug: str, eintrag: dict, bekannt: dict, ersetzen: bool, grund: str | None = None,
-                    grund_en: str | None = None) -> list:
+                    grund_en: str | None = None, statt_letztem: bool = False) -> list:
     quelle, ziel = ENTWUERFE / slug, VEROEFFENTLICHT / slug
     if ziel.exists() and not ersetzen:
         return [f"{slug}: bereits veröffentlicht; ein neuer Stand braucht --ersetzen"]
@@ -343,9 +346,17 @@ def veroeffentliche(slug: str, eintrag: dict, bekannt: dict, ersetzen: bool, gru
             if not (grund_en or "").strip():
                 return [f"{slug}: auch englisch veröffentlicht; Ersetzen braucht zusätzlich --grund-en \"…\""]
             gruende["en"] = grund_en.strip()
+        bisher = alt.get("korrekturen", [])
+        if statt_letztem:
+            if not bisher:
+                return [f"{slug}: --statt-letztem, aber es gibt noch keinen Eintrag"]
+            bisher = bisher[:-1]
+        elif bisher:
+            print(f"  {slug}: schon ein Eintrag vom {bisher[-1]['datum']}; ist er noch nicht online, "
+                  "mit --statt-letztem zusammenfassen")
         erstmals = alt["veroeffentlicht"]
         meta["geaendert"] = heute
-        meta["korrekturen"] = alt.get("korrekturen", []) + [{"datum": heute, "grund": gruende}]
+        meta["korrekturen"] = bisher + [{"datum": heute, "grund": gruende}]
         shutil.rmtree(ziel)
     shutil.copytree(quelle, ziel)
     meta["veroeffentlicht"] = erstmals
@@ -363,7 +374,11 @@ def main():
     parser.add_argument("--ersetzen", action="store_true", help="veröffentlichten Stand überschreiben")
     parser.add_argument("--grund", help="warum der veröffentlichte Stand ersetzt wird (nur mit --ersetzen)")
     parser.add_argument("--grund-en", help="derselbe Grund auf Englisch, wenn es die Grafik englisch gibt")
+    parser.add_argument("--statt-letztem", action="store_true",
+                        help="letzten, noch nicht hochgeladenen Eintrag ersetzen (nur mit --ersetzen)")
     a = parser.parse_args()
+    if a.statt_letztem and not a.ersetzen:
+        parser.error("--statt-letztem gilt nur zusammen mit --ersetzen")
     eintraege, bekannt = katalog(), register()
     if unbekannt := [s for s in a.slugs if s not in eintraege]:
         parser.error(f"nicht im Katalog: {', '.join(unbekannt)}")
@@ -397,7 +412,7 @@ def main():
         if not a.slugs:
             parser.error("bitte die Grafiken einzeln nennen")
         for slug in a.slugs:
-            probleme += veroeffentliche(slug, eintraege[slug], bekannt, a.ersetzen, a.grund, a.grund_en)
+            probleme += veroeffentliche(slug, eintraege[slug], bekannt, a.ersetzen, a.grund, a.grund_en, a.statt_letztem)
     elif a.befehl == "uebersetzen":
         if not a.slugs:
             parser.error("bitte die Grafiken einzeln nennen")

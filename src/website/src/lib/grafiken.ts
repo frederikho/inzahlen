@@ -174,7 +174,8 @@ function lade(): Grafik[] {
 
     const meta = JSON.parse(readFileSync(path.join(ordner, "meta.json"), "utf-8")) as Meta;
     for (const { slug } of Object.values(meta.texte).flatMap((x) => x.hinweise.flatMap(zerlege))) {
-      if (slug && !slugs.has(slug)) throw new Error(`${eintrag.slug}: Hinweis verweist auf unbekannte Grafik „${slug}“`);
+      // Im öffentlichen Katalog fehlen zurückgezogene Grafiken; der Verweis erscheint dort als Text (Hinweis.astro)
+      if ((VORSCHAU || VORGEMERKT) && slug && !slugs.has(slug)) throw new Error(`${eintrag.slug}: Hinweis verweist auf unbekannte Grafik „${slug}“`);
     }
     const ohneDaten = meta.quellen.filter(
       (q) => !FREI.includes(q.auszuege) || !FREI.includes(register.get(q.id) ?? ""),

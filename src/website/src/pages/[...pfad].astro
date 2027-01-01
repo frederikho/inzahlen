@@ -18,37 +18,61 @@ import Start from "../ansichten/Start.astro";
 import Text from "../ansichten/Text.astro";
 import { sprachen, type Sprache } from "../i18n";
 import { adresse, routenIn, type Route } from "../lib/routen";
+import { UMZUEGE } from "../lib/umzuege";
 
 export function getStaticPaths() {
   return sprachen.flatMap((sprache) =>
     routenIn(sprache).map((route) => ({
       params: { pfad: adresse(sprache, route).replace(/^\/|\/$/g, "") || undefined },
       props: { sprache, route },
-    })),
+    })).concat(
+      routenIn(sprache).flatMap((route) => {
+        if (route.art !== "grafik") return [];
+        const ziel = adresse(sprache, route);
+        return (UMZUEGE[route.slug]?.[sprache] ?? []).map((alt) => ({
+          params: { pfad: ziel.replace(/[^/]+\/$/, alt).replace(/^\//, "") },
+          props: { sprache, route, umzug: ziel },
+        }));
+      }),
+    ),
   );
 }
 
 interface Props {
   sprache: Sprache;
   route: Route;
+  /** neue Adresse, wenn diese Seite nur weiterleitet */
+  umzug?: string;
 }
-const { sprache, route } = Astro.props;
+const { sprache, route, umzug } = Astro.props;
 ---
 
-{route.art === "start" && <Start sprache={sprache} />}
-{route.art === "rubrik" && <Rubrik sprache={sprache} id={route.id} />}
-{route.art === "bereich" && <Bereich sprache={sprache} rubrik={route.rubrik} id={route.id} />}
-{route.art === "grafiken" && <Grafiken sprache={sprache} />}
-{route.art === "grafik" && <Grafik sprache={sprache} slug={route.slug} />}
-{route.art === "einblicke" && <Einblicke sprache={sprache} />}
-{route.art === "einblick" && <Einblick sprache={sprache} id={route.id} />}
-{route.art === "artikelliste" && <Artikelliste sprache={sprache} />}
-{route.art === "artikel" && <Artikel sprache={sprache} id={route.id} />}
-{route.art === "quellen" && <Quellen sprache={sprache} />}
-{route.art === "text" && <Text sprache={sprache} seite={route.seite} />}
-{route.art === "redaktion" && <Redaktion sprache={sprache} />}
-{route.art === "entscheidungen" && <Entscheidungen sprache={sprache} />}
-{route.art === "design" && <Design sprache={sprache} />}
-{route.art === "feedback" && <Feedback sprache={sprache} />}
-{route.art === "newsletter" && <Newsletter sprache={sprache} />}
-{route.art === "newsletterSchritt" && <Newsletter sprache={sprache} schritt={route.schritt} />}
+{umzug && (
+  <html lang={sprache}>
+    <head>
+      <meta charset="utf-8" />
+      <title>{umzug}</title>
+      <meta name="robots" content="noindex" />
+      <link rel="canonical" href={new URL(umzug, Astro.site)} />
+      <meta http-equiv="refresh" content={`0;url=${umzug}`} />
+    </head>
+    <body><a href={umzug}>{umzug}</a></body>
+  </html>
+)}
+{!umzug && route.art === "start" && <Start sprache={sprache} />}
+{!umzug && route.art === "rubrik" && <Rubrik sprache={sprache} id={route.id} />}
+{!umzug && route.art === "bereich" && <Bereich sprache={sprache} rubrik={route.rubrik} id={route.id} />}
+{!umzug && route.art === "grafiken" && <Grafiken sprache={sprache} />}
+{!umzug && route.art === "grafik" && <Grafik sprache={sprache} slug={route.slug} />}
+{!umzug && route.art === "einblicke" && <Einblicke sprache={sprache} />}
+{!umzug && route.art === "einblick" && <Einblick sprache={sprache} id={route.id} />}
+{!umzug && route.art === "artikelliste" && <Artikelliste sprache={sprache} />}
+{!umzug && route.art === "artikel" && <Artikel sprache={sprache} id={route.id} />}
+{!umzug && route.art === "quellen" && <Quellen sprache={sprache} />}
+{!umzug && route.art === "text" && <Text sprache={sprache} seite={route.seite} />}
+{!umzug && route.art === "redaktion" && <Redaktion sprache={sprache} />}
+{!umzug && route.art === "entscheidungen" && <Entscheidungen sprache={sprache} />}
+{!umzug && route.art === "design" && <Design sprache={sprache} />}
+{!umzug && route.art === "feedback" && <Feedback sprache={sprache} />}
+{!umzug && route.art === "newsletter" && <Newsletter sprache={sprache} />}
+{!umzug && route.art === "newsletterSchritt" && <Newsletter sprache={sprache} schritt={route.schritt} />}

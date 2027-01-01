@@ -164,18 +164,11 @@ gruppe = "Herkunft und Länder"
 regel = "nur wenn Länder einzeln unterschieden werden (09)"
 
 [[kategorie]]
-id = "aegypten"
-name = "Ägypten"
-farbe = "rosa"
-gruppe = "Herkunft und Länder"
-regel = "als zweite Staatsbürgerschaft neben einer hervorgehobenen in Orange (51)"
-
-[[kategorie]]
 id = "marokko"
 name = "Marokko"
 farbe = "rosa"
 gruppe = "Herkunft und Länder"
-regel = "nur wenn Länder einzeln unterschieden werden (09)"
+regel = "nur wenn Länder einzeln unterschieden werden (09) oder als zweite Staatsbürgerschaft neben einer hervorgehobenen in Orange (51)"
 
 [[kategorie]]
 id = "gambia"

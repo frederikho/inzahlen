@@ -24,6 +24,11 @@ OFFENCE_TVBZ = {
     "730000": "Rauschgiftdelikte",
 }
 # Hinweis für alle Grafiken, die einzelne Staatsbürgerschaften je Einwohner vergleichen
+STRASSENKRIMINALITAET = (
+    "Straßenkriminalität fasst Taten zusammen, die meist im öffentlichen Raum geschehen: "
+    "Raub, gefährliche Körperverletzung und Sachbeschädigung auf Straßen, Wegen und Plätzen, "
+    "Diebstahl von Fahrrädern und Autos, Diebstahl aus Autos und Automaten, Taschendiebstahl,"
+    " sexuelle Belästigung, Exhibitionismus und Landfriedensbruch.")  # Summenschlüssel 899000, Liste im Bericht zur PKS 2025
 NENNER_REGISTER = ("Die Einwohnerzahlen stammen aus dem Ausländerzentralregister. Mit der amtlichen Bevölkerungsstatistik "
                    "wären die Raten der Ausländer etwa ein Siebtel höher.")
 
@@ -111,15 +116,8 @@ def stufen(jahr: int, straftaten=OFFENCE) -> pd.DataFrame:
     return pd.DataFrame(zeilen)
 
 
-def bereinigt_je_land(jahr: int, schluessel: str) -> pd.Series:
-    """Staatsbürgerschaft: Rate im Verhältnis zu Deutschen gleichen Alters und Geschlechts.
-
-    Tatverdächtige geteilt durch die Zahl, die zu erwarten wäre, wenn in jeder
-    Alters- und Geschlechtsgruppe die Rate der Deutschen gälte (indirekte
-    Standardisierung). Staaten ohne Altersdaten fehlen. Die Raten der Deutschen
-    zählen nur Ansässige, die Tatverdächtigen je Staat alle; deshalb wird durch
-    den ebenso berechneten Wert der Deutschen geteilt.
-    """
+def _deutsche_je_alter(jahr: int, schluessel: str) -> dict:
+    """(Geschlecht, Alter) → Rate der Deutschen, 8 bis 99 Jahre"""
     raten = lies("tvbz")
     raten = raten[(raten.jahr == jahr) & (raten.schluessel == schluessel) & (raten.gruppe == "deutsch")
                   & (raten.geschlecht != "insgesamt") & (raten.altersgruppe != "ab_8")]
@@ -129,25 +127,49 @@ def bereinigt_je_land(jahr: int, schluessel: str) -> pd.Series:
         je_alter |= {(z.geschlecht, alter): z.tvbz for alter in range(von, bis + 1)}
     if len(je_alter) != 2 * (99 - 8 + 1):
         raise ValueError(f"TVBZ {schluessel} {jahr}: Lücken in den Altersgruppen")
+    return je_alter
 
-    def rate(geschlecht, gruppe):  # innerhalb von fünf Jahren gleich verteilt; unter 8 keine Verdächtigen
-        von, bis = (85, 99) if gruppe == "85+" else map(int, gruppe.split("-"))
-        return sum(je_alter.get((geschlecht, a), 0) for a in range(von, bis + 1)) / (bis - von + 1)
 
+def raten_ansaessig(schluessel: str) -> pd.DataFrame:
+    """Je Staat amtliche Rate ab 8 Jahren und Vielfaches der Deutschen. Zähler und Nenner enthalten nur Menschen mit
+    Wohnsitz in Deutschland; aus T62 und dem Ausländerzentralregister lässt sich das nicht berechnen."""
+    t = lies("tvbz_staaten")
+    t = t[(t.schluessel == schluessel) & (t.altersgruppe == "ab_8")].set_index("land")
+    return pd.DataFrame({"rate": t.insgesamt, "faktor": t.insgesamt / t.insgesamt["Deutschland"]})
+
+
+def bereinigt_ansaessig(jahr: int, schluessel: str) -> pd.Series:
+    """Wie raten_ansaessig, im Verhältnis zu Deutschen gleichen Alters und Geschlechts (indirekte Standardisierung).
+
+    Den Altersaufbau je Staat liefert das Ausländerzentralregister, Ende des Vorjahres wie bei den amtlichen Raten;
+    seine Höhe geht nicht ein."""
+    je_alter = _deutsche_je_alter(jahr, schluessel)
     bev = lies("bevoelkerung_alter")
-    bev = bev[(bev.jahr == jahr) & (bev.geschlecht != "insgesamt")]
-    erwartet = pd.Series([z.anzahl * rate(z.geschlecht, z.altersgruppe) / 1e5 for z in bev.itertuples()],
-                         index=bev.land).groupby(level=0).sum()
-    faktor = (nationalitaeten(jahr, schluessel) / erwartet).dropna()
+    bev = bev[(bev.jahr == jahr - 1) & (bev.geschlecht != "insgesamt")]
+    zeilen = []
+    for z in bev.itertuples():
+        von, bis = (85, 99) if z.altersgruppe == "85+" else map(int, z.altersgruppe.split("-"))
+        je_jahr = z.anzahl / (bis - von + 1)  # innerhalb einer Altersgruppe gleich verteilt
+        zeilen += [(z.land, je_jahr, je_jahr * je_alter[z.geschlecht, a]) for a in range(max(von, 8), bis + 1)]
+    summe = pd.DataFrame(zeilen, columns=["land", "einwohner", "verdaechtige"]).groupby("land").sum()
+    faktor = (raten_ansaessig(schluessel).rate / (summe.verdaechtige / summe.einwohner)).dropna()
     return faktor / faktor["Deutschland"]
 
 
-def bereinigt_mehrere_jahre(jahre, schluessel: str) -> pd.Series:
-    """Wie bereinigt_je_land, über mehrere Jahre: Tatverdächtige aller Jahre geteilt durch
-    die erwarteten aller Jahre. Staaten, denen ein Jahr fehlt, entfallen."""
-    beobachtet = pd.DataFrame({j: nationalitaeten(j, schluessel) for j in jahre})
-    erwartet = beobachtet / pd.DataFrame({j: bereinigt_je_land(j, schluessel) for j in jahre})
-    return (beobachtet.sum(axis=1, skipna=False) / erwartet.sum(axis=1, skipna=False)).dropna()
+def abweichung_ohne_wohnsitz(jahr: int, schluessel="222000") -> pd.Series:
+    """Je Staat mit amtlicher Rate: unser Vielfaches der Deutschen (T62 durch Einwohner laut Register, auch Verdächtige
+    ohne Wohnsitz) geteilt durch das amtliche (nur Wohnsitz in Deutschland). 1 = keine Abweichung."""
+    verdacht = nationalitaeten(jahr, schluessel)
+    b = lies("bevoelkerung_alter")
+    rate = verdacht / b[(b.jahr == jahr) & (b.geschlecht == "insgesamt")].groupby("land").anzahl.sum()
+    amtlich = raten_ansaessig(schluessel).faktor.drop("Deutschland")
+    return (rate / rate["Deutschland"]).reindex(amtlich.index) / amtlich
+
+
+def anteil_ohne_wohnsitz(jahr: int, schluessel: str) -> float:
+    """Anteil der ausländischen Tatverdächtigen ab 8 Jahren ohne Wohnsitz in Deutschland"""
+    return 1 - ansaessige(schluessel, jahr)["nichtdeutsch"] / zeitreihe(schluessel, "tatverdaechtige_ab_8").loc[
+        jahr, "nichtdeutsch"]
 
 
 def nationalitaeten(jahr: int, schluessel: str) -> pd.Series:

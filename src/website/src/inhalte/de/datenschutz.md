@@ -15,7 +15,6 @@ E-Mail: kontakt@inzahlen.org
 
 - Sie setzt selbst keine Cookies. Besuche zählen wir mit GoatCounter, siehe unten.
 - Schriften, Bilder und Programme kommen von dieser Website selbst.
-- Wenn Sie über Mastodon teilen, merkt sich Ihr Browser den eingegebenen Servernamen auf Ihrem Gerät. Er wird nicht an uns übertragen.
 
 ## Hosting
 

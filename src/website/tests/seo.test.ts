@@ -14,7 +14,7 @@ const katalog = parse(readFileSync(new URL("../grafiken.toml", import.meta.url),
 test("jede Grafik hat Suchtitel und Beschreibung in passender Länge", () => {
   for (const g of katalog) {
     assert.ok(g.seitentitel && g.seitentitel.length <= 75, `${g.slug}: seitentitel ${g.seitentitel?.length}`);
-    assert.match(g.seitentitel, /Deutschland|USA/, g.slug);
+    assert.match(g.seitentitel, /Deutschland|USA|Schweiz/, g.slug);
     const n = g.beschreibung?.length ?? 0;
     assert.ok(n >= 70 && n <= 160, `${g.slug}: beschreibung ${n}`);
   }

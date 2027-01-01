@@ -3,7 +3,6 @@
 import pandas as pd
 from matplotlib.patches import FancyArrowPatch, Rectangle
 
-import analyse
 import laender
 
 from . import daten as d
@@ -11,6 +10,7 @@ from . import quellen as q
 from . import stil as s
 
 REST = s.farbe("uebrige_auslaender")
+KEINE_NATIONEN = ["Tatverdächtige insgesamt", "Ausländer", "Deutschland"]
 
 
 def prozent(wert, stellen=1):
@@ -163,72 +163,67 @@ def _anteil_ansaessig(jahr) -> float:
     return a["nichtdeutsch"] / (a["deutsch"] + a["nichtdeutsch"])
 
 
-def anteil_gegen_rate(variante="bereinigt", jahr=2025):
-    pks = analyse.baue(variante)
-    pks = pks[(pks.jahr == jahr) & (pks.delikt == "Gefährliche Körperverletzung")].set_index("land")
-    deutsch = pks.rate["Deutschland"]
-    n = d.nationalitaeten(jahr, "222000")
+def anteil_gegen_rate(jahr=2025):
+    n = d.nationalitaeten(jahr, "****00")
     gesamt = n["Tatverdächtige insgesamt"]
-    t = pks[~pks.ist_aggregat & (pks.tatverdaechtige >= 20)]
-    t = pd.DataFrame({"land": t.index, "faktor": t.rate.to_numpy() / deutsch,
-                      "anteil_prozent": 100 * n.reindex(t.index).to_numpy() / gesamt,
-                      "tatverdaechtige": n.reindex(t.index).to_numpy()})
-    anteil_deutsch = 100 * n["Deutschland"] / gesamt
-    algerien = t.set_index("land").loc["Algerien"]
+    t = d.raten_ansaessig("****00").drop("Deutschland")
+    t["anteil_prozent"] = 100 * n.reindex(t.index) / gesamt
+    t["tatverdaechtige"] = n.reindex(t.index)
+    groesste = n.drop([*KEINE_NATIONEN, "Ungeklärt", "Staatenlos", "Ohne Angabe"]).nlargest(len(t))
+    if set(groesste.index) != set(t.index):  # so steht es auf der Grafik
+        raise ValueError(f"Nicht die Gruppen mit den meisten Tatverdächtigen: {set(groesste.index) ^ set(t.index)}")
+    algerien = t.loc["Algerien"]
     g = s.Grafik(
         "10_haeufigkeit_gegen_anteil",
         "Hohe Rate heißt nicht automatisch großer Anteil",
-        f"Kriminalitätsrate und Anteil an den Tatverdächtigen nach Staatsbürgerschaft, gefährliche und schwere "
-        f"Körperverletzung {jahr}.",
-        f"{q.pks(jahr, 'Tabelle T62')}; {q.bevoelkerung_je_staat(jahr)}; eigene Berechnung.",
-        hinweise=[f"Nicht eingezeichnet: Deutsche, {prozent(anteil_deutsch, 0)} der Tatverdächtigen. Staaten mit "
-                  "mindestens 20 Tatverdächtigen. Nicht nach Alter und Geschlecht bereinigt."],
+        f"Diebstahl {jahr}: Kriminalitätsrate und Anteil an den Tatverdächtigen nach Staatsbürgerschaft.",
+        f"{q.pks(jahr, 'Tabelle T62')}; {q.bundestag('21/6365')}; eigene Berechnung.",
+        hinweise=[f"Gezeigt sind die {len(t)} Ausländergruppen mit den meisten Tatverdächtigen. Nicht eingezeichnet: "
+                  f"Deutsche, {prozent(100 * n['Deutschland'] / gesamt, 0)} der Tatverdächtigen. Rate: nur Tatverdächtige "
+                  "mit Wohnsitz in Deutschland, nicht nach Alter und Geschlecht bereinigt."],
         hinweise_website=[
-            f"Lesebeispiel: Algerier haben die {s.zahl(algerien.faktor)}-fache Rate der Deutschen, machen aber nur "
-            f"{prozent(algerien.anteil_prozent)} der Tatverdächtigen aus, weil vergleichsweise wenige Algerier in "
+            f"Lesebeispiel: Algerier haben bei Diebstahl die {s.zahl(algerien.faktor)}-fache Rate der Deutschen, machen "
+            f"aber nur {prozent(algerien.anteil_prozent)} der Tatverdächtigen aus, weil vergleichsweise wenige Algerier in "
             "Deutschland leben.",
-            "Wie sich alle Tatverdächtigen auf Deutsche und Ausländer aus verschiedenen Weltregionen verteilen, zeigt "
-            "[eine andere Grafik](grafik:von-1000-tatverdaechtigen).",
-            "Gezählt sind auch Tatverdächtige ohne Wohnsitz in Deutschland. Alter und Geschlecht sind nicht berücksichtigt; "
-            "für alle Ausländer zusammen gibt es [bereinigte Raten](grafik:alters-und-geschlechtsbereinigte-raten).",
-            d.NENNER_REGISTER],
-        breite=s.SCHMAL, hoehe=860)
+            "Auf der senkrechten Achse verdoppelt sich die Rate von Linie zu Linie.",
+            "Die Rate erfasst nur Menschen ab 8 Jahren, die in Deutschland wohnen. Touristen und andere Tatverdächtige ohne "
+            "Wohnsitz in Deutschland zählen nur beim Anteil mit.",
+            "Alter und Geschlecht sind nicht berücksichtigt; für alle Ausländer zusammen gibt es "
+            "[bereinigte Raten](grafik:alters-und-geschlechtsbereinigte-raten).",
+            "Wie sich die Tatverdächtigen aller Straftaten auf Deutsche und Ausländer aus verschiedenen Weltregionen "
+            "verteilen, zeigt [eine andere Grafik](grafik:von-1000-tatverdaechtigen)."],
+        breite=s.SCHMAL, hoehe=800)
     ax = g.achse(80, g.oben + 28, g.breite - 80 - g.RAND, g.unten - g.oben - 84)
-    # kleine Gruppen mit sehr hoher Rate, als Gegenstück die größte Gruppe und Italien mit niedriger Rate; Textlage in Pixeln neben dem Punkt
-    betont = {"Algerien": (14, 0, "left"), "Gambia": (60, 44, "left"), "Syrien": (12, 34, "right"),
-              "Italien": (91, 111, "left")}
-    linien = {"Gambia": (0.5, 0.5), "Italien": (0.2, 0)}  # Hilfslinie: Ansatz am Text
-    hervor = t.land.isin(list(betont))
+    # Textlage in Pixeln neben dem Punkt; zwei sehr hohe Raten, eine niedrige und der größte Anteil
+    betont = {"Algerien": (14, 0, "left"), "Georgien": (14, 0, "left"), "Türkei": (14, -4, "left"),
+              "Rumänien": (-14, 0, "right")}
+    links = ("Serbien", "Irak")
+    hervor = t.index.isin(list(betont))
     ax.scatter(t.anteil_prozent[~hervor], t.faktor[~hervor], s=s.pt(11) ** 2, color=s.BLASS,
                edgecolors="white", linewidths=s.pt(1.5), zorder=3)
     ax.scatter(t.anteil_prozent[hervor], t.faktor[hervor], s=s.pt(15) ** 2, color=s.NICHTDEUTSCH,
                edgecolors="white", linewidths=s.pt(2), zorder=4)
-    versatz = {"Türkei": (0, 14, "center"), "Polen": (0, -14, "center"), "Rumänien": (8, 6, "left"),
-               "Afghanistan": (0, 14, "center"), "Libyen": (0, 14, "center"), "Marokko": (9, 0, "left"),
-               "Irak": (0, 14, "center"), "Bulgarien": (8, 3, "left"),
-               "Ukraine": (9, -3, "left")}
-    punkte = t.set_index("land")
-    for land, (dx, dy, ha) in {**betont, **versatz}.items():
-        z = punkte.loc[land]
+    for land, z in t.iterrows():
+        ort = (z.anteil_prozent, z.faktor)
         if land in betont:
-            linie = {"arrowstyle": "-", "color": s.TEXT2, "lw": s.pt(1), "shrinkB": 7,
-                     "relpos": linien[land]} if land in linien else None
+            dx, dy, ha = betont[land]
             ax.annotate(f"{land}: {s.zahl(z.faktor, 0 if z.faktor >= 9.5 else 1)}-fache Rate,\n"
-                        f"{prozent(z.anteil_prozent)} der Tatverdächtigen", (z.anteil_prozent, z.faktor),
-                        xytext=s.versatz(dx, dy), textcoords="offset points", va="center", ha=ha,
-                        fontsize=s.pt(13.5), fontweight="bold", arrowprops=linie)
+                        f"{prozent(z.anteil_prozent)} der Tatverdächtigen", ort, xytext=s.versatz(dx, dy),
+                        textcoords="offset points", va="center", ha=ha, fontsize=s.pt(13.5), fontweight="bold", zorder=6)
         else:
-            ax.annotate(land, (z.anteil_prozent, z.faktor), xytext=s.versatz(dx, dy), textcoords="offset points",
-                        va="center", ha=ha, fontsize=s.pt(13), color=s.TEXT2)
+            ax.annotate(land, ort, xytext=s.versatz(-11 if land in links else 11, 0), textcoords="offset points",
+                        va="center", ha="right" if land in links else "left", fontsize=s.pt(13), color=s.TEXT2)
     ax.set_xlim(0, t.anteil_prozent.max() * 1.08)
-    ax.set_ylim(0, t.faktor.max() * 1.1)
+    ax.set_yscale("log", base=2)
+    ax.set_ylim(.8, 80)
+    ax.set_yticks([1, 2, 4, 8, 16, 32, 64])
     ax.xaxis.set_major_formatter(lambda v, _: prozent(v, 0))
     ax.yaxis.set_major_formatter(lambda v, _: f"{s.zahl(v)}×")
     s.gitter(ax, "both")
     ax.axhline(1, color=s.DEUTSCH, lw=s.pt(1.5), zorder=1)
     g.text(g.RAND, g.oben + 8, "Rate im Vergleich zu Deutschen (1× = gleich)", 13, s.TEXT2)
-    g.text(g.breite - g.RAND, g.unten - 12, "Anteil an allen Tatverdächtigen", 13, s.TEXT2, ha="right")
-    g.speichern(t)
+    g.text(g.breite - g.RAND, g.unten - 12, "Anteil an allen Tatverdächtigen bei Diebstahl", 13, s.TEXT2, ha="right")
+    g.speichern(t.rename_axis("land").reset_index())
 
 
 def _altersanteile(jahr):
@@ -334,5 +329,5 @@ def altersaufbau(jahr=2025, mindestens=50_000):
 def alle(variante="bereinigt"):
     deutsch_nichtdeutsch()  # Grafik: 07_anteil_deutsche_nichtdeutsche
     tausend_tatverdaechtige()  # Grafik: 09_von_1000_tatverdaechtigen
-    anteil_gegen_rate(variante)  # Grafik: 10_haeufigkeit_gegen_anteil
+    anteil_gegen_rate()  # Grafik: 10_haeufigkeit_gegen_anteil
     altersaufbau()  # Grafik: 11_altersaufbau

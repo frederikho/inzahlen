@@ -24,7 +24,7 @@ from pfade import PKS_DATEIEN
 GRUPPEN = {name: importlib.import_module(f"charts.{name}") for name in (
     "zeitverlauf", "anteile", "laendervergleich", "usa", "einkommen", "opfer", "europa", "wahrnehmung",
     "dunkelfeld", "verurteilte", "bevoelkerung", "russlanddeutsche",
-    "geschichte") if importlib.util.find_spec(f"charts.{name}")}
+    "geschichte", "schweiz") if importlib.util.find_spec(f"charts.{name}")}
 
 
 def main():

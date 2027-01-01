@@ -14,11 +14,6 @@ from . import stil as s
 AUSWAHL = ["Japan", "Indonesien", "Korea, Republik", "Philippinen", "China", "Indien", "Mexiko",
            "Österreich", "Frankreich", "USA", "Großbritannien/Nordirland", "Italien", "Niederlande",
            "Belgien", "Schweden", "Israel", "Georgien"]
-# Westeuropa (EU-Staaten vor 2004 ohne Deutschland, dazu Schweiz und Großbritannien), USA, Kanada, Australien.
-# Norwegen, Island und Neuseeland fehlen: weniger als 10.000 Menschen in Deutschland, keine Raten
-WESTLICH = ["Belgien", "Dänemark", "Finnland", "Frankreich", "Griechenland", "Großbritannien/Nordirland", "Irland",
-            "Italien", "Luxemburg", "Niederlande", "Österreich", "Portugal", "Schweden", "Schweiz", "Spanien",
-            "USA", "Kanada", "Australien"]
 NAMEN = {"Deutschland": "Deutsche", "Ausländer": "Alle Ausländer", "Korea, Republik": "Südkorea",
          "Großbritannien/Nordirland": "Großbritannien"}
 LESEHILFE = ("Gezählt werden alle Tatverdächtigen, auch Touristen, Pendler, Durchreisende und "
@@ -116,94 +111,6 @@ def raten(daten, delikt, kurz, nummer):
     g.speichern(t[t.land.isin(auswahl.land)][spalten])
 
 
-def westliche(daten, datei, schluessel, titel, straftat, hinweise, hinweis_bild="", skala=4,
-              jahre=(2023, 2024, 2025), andere=""):
-    """Westliche Staaten nach fester Regel, Rate als Vielfaches der Rate Deutscher. Mehrere Jahre werden
-    zusammengezählt (Tatverdächtige und Bevölkerung)."""
-    teile = []
-    for jahr in jahre:
-        bev = daten[(daten.jahr == jahr) & (daten.delikt == "Raub")].set_index("land").bevoelkerung  # je Straftat gleich
-        teile.append(pd.DataFrame({"tatverdaechtige": d.nationalitaeten(jahr, schluessel), "bevoelkerung": bev})
-                     .loc[[*WESTLICH, "Deutschland", "Ausländer"]])
-    t = sum(teile).rename_axis("land")
-    unten, oben = intervall(t.tatverdaechtige)
-    t = t.assign(rate=1e5 * t.tatverdaechtige / t.bevoelkerung, rate_unten=1e5 * unten / t.bevoelkerung,
-                 rate_oben=1e5 * oben / t.bevoelkerung)
-    jahr = str(jahre[0]) if len(jahre) == 1 else f"{jahre[0]}–{jahre[-1]}"
-    if fehlt := set(WESTLICH) - set(t.index[t.rate.notna()]):
-        raise ValueError(f"{datei}: ohne Rate: {fehlt}")
-    deutsch = t.rate["Deutschland"]
-    t = t.assign(faktor=t.rate / deutsch, faktor_unten=t.rate_unten / deutsch, faktor_oben=t.rate_oben / deutsch)
-    west = t.loc[WESTLICH]
-    darueber = int((west.faktor > 1).sum())
-    if darueber < 0.6 * len(west):
-        raise ValueError(f"{datei}: „meist höher“ stimmt nicht mehr: {darueber} von {len(west)}")
-    zusammen = 1e5 * west.tatverdaechtige.sum() / west.bevoelkerung.sum() / deutsch
-    # Modellrechnung: Anteil der Tatverdächtigen ohne Wohnsitz in Deutschland wie bei allen Ausländern
-    alle_tv = d.zeitreihe(schluessel, "tatverdaechtige_ab_8").loc[list(jahre)].sum()
-    mit_wohnsitz = sum(d.ansaessige(schluessel, j) for j in jahre)
-    ohne = {k: 1 - mit_wohnsitz[k] / alle_tv[k] for k in ("deutsch", "nichtdeutsch")}
-    modell = int((west.faktor * (1 - ohne["nichtdeutsch"]) / (1 - ohne["deutsch"]) > 1).sum())
-    # Staaten, deren Unterschied zu Deutschen im 95-%-Bereich des Zufalls liegt; stehen im Bildhinweis
-    offen = [name(x) for x in west.sort_values("faktor").index if west.faktor_unten[x] <= 1 <= west.faktor_oben[x]]
-    offen = " und ".join([", ".join(offen[:-1]), offen[-1]]) if len(offen) > 1 else "".join(offen)
-    zeilen = t.loc[[*WESTLICH, "Deutschland"]].sort_values("faktor")
-    g = s.Grafik(
-        datei,
-        titel,
-        f"{straftat} in Deutschland {jahr} laut Polizeilicher Kriminalstatistik: Tatverdächtige je hier lebende "
-        "Person der jeweiligen Staatsbürgerschaft, im Vergleich zu Deutschen (1×).",
-        f"{q.pks(jahr, 'Tabelle T62')}; {q.bevoelkerung_je_staat(jahr)}; eigene Berechnung.",
-        hinweise=[f"Alle Ausländer zusammen: {s.zahl(t.faktor['Ausländer'], 1)}×. Gezählt sind auch Tatverdächtige ohne "
-                  f"Wohnsitz in Deutschland (bei allen Ausländern {s.zahl(100 * ohne['nichtdeutsch'])}\u00a0%), etwa Touristen. "
-                  + (f"Statistisch nicht gesichert ist der Unterschied zu Deutschen bei {offen}. " if offen else "")
-                  + f"{hinweis_bild}Nicht nach Alter und Geschlecht bereinigt."],
-        hinweise_website=[
-            "Gezeigt sind Westeuropa (die EU-Staaten vor der Erweiterung 2004 ohne Deutschland, dazu die Schweiz und "
-            "Großbritannien) sowie die USA, Kanada und Australien. Für Staaten mit weniger als 10.000 Menschen in "
-            "Deutschland, etwa Norwegen oder Neuseeland, berechnen wir keine Raten.",
-            f"{darueber} der {len(west)} Staaten liegen über dem Wert der Deutschen. Zusammen haben sie das "
-            f"{s.zahl(zusammen, 1)}-Fache der Rate Deutscher, alle Ausländer das "
-            f"{s.zahl(t.faktor['Ausländer'], 1)}-Fache. " + andere,
-            "Gezählt werden alle Tatverdächtigen, auch Touristen, Pendler, Durchreisende und stationierte Soldaten. Sie "
-            "fehlen in der Bevölkerungszahl, das erhöht die Raten. Wie viele es je Staat sind, veröffentlicht das BKA für "
-            f"diese Staaten nicht. Von allen ausländischen Tatverdächtigen hatten {jahr} rund "
-            f"{s.zahl(100 * ohne['nichtdeutsch'])} % keinen bekannten Wohnsitz in Deutschland. Wäre der Anteil überall "
-            f"gleich hoch, lägen ohne diese Personen noch {modell} von {len(west)} Staaten über dem Wert "
-            "der Deutschen.",
-            BEREINIGUNG + " Für alle Ausländer zusammen gibt es "
-            "[nach Alter und Geschlecht bereinigte Raten](grafik:alters-und-geschlechtsbereinigte-raten).",
-            *([f"Statistisch nicht gesichert heißt: Der Unterschied zu Deutschen könnte Zufall sein, weil aus diesen "
-               f"Staaten wenige Tatverdächtige kommen oder der Unterschied klein ist (95-%-Bereich). Das gilt für {offen}."]
-              if offen else []),
-            *hinweise,
-            d.NENNER_REGISTER],
-        breite=s.SCHMAL, hoehe=330 + 30 * len(zeilen),
-        legende=[("Rate", s.NICHTDEUTSCH, "punkt"),
-                 ("wie Deutsche", s.DEUTSCH, "linie")])
-    ax = g.achse(160, g.oben, 654, g.unten - g.oben - 36)
-    ax.axvline(1, color=s.DEUTSCH, lw=s.pt(1.5), zorder=1)
-    for i, z in enumerate(zeilen.itertuples()):
-        ist_deutsch = z.Index == "Deutschland"
-        ax.plot(z.faktor, i, "o", ms=s.pt(14), color=s.DEUTSCH if ist_deutsch else s.NICHTDEUTSCH, mec="white",
-                mew=s.pt(1.5), zorder=4)
-        links = z.faktor < 1  # Zahl auf der Seite, die von der blauen Linie wegzeigt
-        ax.annotate(f"{s.zahl(z.faktor, 1)}×", (z.faktor, i),
-                    xytext=s.versatz(-12 if links else 14, 0), textcoords="offset points",
-                    va="center", ha="right" if links else "left", fontsize=s.pt(13), fontweight="bold")
-    ax.set_yticks(range(len(zeilen)), [name(x) for x in zeilen.index])
-    ax.tick_params(axis="y", labelcolor=s.TEXT, labelsize=s.pt(14))
-    ax.get_yticklabels()[list(zeilen.index).index("Deutschland")].set_fontweight("bold")
-    ax.set_ylim(len(zeilen) - 0.4, -0.6)
-    ax.set_xlim(0, skala)
-    marken = np.arange(0, skala + 0.1, 1 if skala > 2.5 else 0.5)
-    ax.set_xticks(marken, [f"{s.zahl(m, 0 if m == int(m) else 1)}×" for m in marken])
-    if zeilen.faktor.max() > 0.94 * skala:
-        raise ValueError(f"{datei}: Werte passen nicht mehr auf die Skala")
-    s.gitter(ax, "x")
-    g.speichern(t.reset_index().assign(jahre=jahr)[["land", "jahre", "tatverdaechtige", "bevoelkerung", "rate", "faktor"]])
-
-
 def _punktwolke(ax, t, spalte, markiert, versatz=None, px=12.5):
     versatz = versatz or {}
     hervor = t.land.isin(markiert)
@@ -251,53 +158,57 @@ def _merkmale(land, jahr):
         / vollzeit["insgesamt"]}
 
 
-def algerier_und_aegypter(jahre=(2023, 2024, 2025)):
-    jahr = max(jahre)
-    gruppen = {"Deutschland": ("Deutsche", s.DEUTSCH), "Ägypten": ("Ägypter", s.farbe("aegypten")),
+def algerier_und_marokkaner(jahr=2025):
+    gruppen = {"Deutschland": ("Deutsche", s.DEUTSCH), "Marokko": ("Marokkaner", s.farbe("marokko")),
                "Algerien": ("Algerier", s.NICHTDEUTSCH)}
-    raten = d.bereinigt_mehrere_jahre(jahre, "890000")
-    t = pd.DataFrame({land: {"rate_bereinigt": raten[land]} | _merkmale(land, jahr) for land in gruppen}).T
-    aeg, alg = t.loc["Ägypten"], t.loc["Algerien"]
-    if not (alg.rate_bereinigt > 4 * aeg.rate_bereinigt and aeg.junge_maenner > alg.junge_maenner
-            and aeg.lohn > alg.lohn and aeg.studienabschluss > alg.studienabschluss):
+    raten = d.bereinigt_ansaessig(jahr, "899000")
+    merkmale = d.lies("bevoelkerung_merkmale")
+    duldung = 100 * merkmale[merkmale.jahr == jahr].set_index("land").anteil_duldung
+    t = pd.DataFrame({land: {"rate_bereinigt": raten[land]} | _merkmale(land, jahr) | {"geduldet": duldung.get(land)}
+                      for land in gruppen}, dtype=float).T
+    mar, alg = t.loc["Marokko"], t.loc["Algerien"]
+    if not (alg.rate_bereinigt > 3 * mar.rate_bereinigt and abs(alg.junge_maenner - mar.junge_maenner) < 3
+            and abs(alg.lohn / mar.lohn - 1) < .03 and alg.geduldet > 2 * mar.geduldet):
         raise ValueError("Grafik 51: Titel oder Untertitel stimmt nicht mehr")
-    zeitraum = f"{min(jahre)}–{jahr}"
     prozent = (75, lambda v: f"{s.zahl(v)} %")
     zeilen = (
-        ("rate_bereinigt", "Kriminalitätsrate", "bereinigt nach Alter und Geschlecht", 13,
+        ("rate_bereinigt", "Kriminalitätsrate", "bereinigt nach Alter und Geschlecht", 28,
          lambda v: f"{s.zahl(v, 1 if 1.05 < v < 9.95 else 0)}×"),
         ("junge_maenner", "Junge Männer", "15 bis 34 Jahre, an allen", *prozent),
         ("arbeitslose", "Arbeitslose", "an den 15- bis 64-Jährigen", *prozent),
         ("lohn", "Mittlerer Lohn", "brutto im Monat, Vollzeit", 5200, lambda v: f"{s.zahl(v)} €"),
-        ("studienabschluss", "Studienabschluss", "an den Vollzeitbeschäftigten", *prozent))
+        ("studienabschluss", "Studienabschluss", "an den Vollzeitbeschäftigten", *prozent),
+        ("geduldet", "Nur geduldet", "müssten eigentlich ausreisen", *prozent))
     g = s.Grafik(
-        "51_algerier_und_aegypter",
-        "Algerier haben eine viel höhere Kriminalitätsrate als Ägypter",
-        "Dabei sind unter den Ägyptern in Deutschland mehr junge Männer. Sie verdienen aber auch mehr und haben häufiger "
-        "einen Studienabschluss.",
-        f"{q.pks(zeitraum, 'Tabellen T62 und T40')}; {q.bevoelkerung_je_staat(jahr)}; Statistik der Bundesagentur für "
-        f"Arbeit, Dezember {jahr} (statistik.arbeitsagentur.de). Eigene Berechnungen.",
-        hinweise=[f"Kriminalitätsrate: Tatverdächtige je Einwohner {zeitraum}, ohne ausländerrechtliche Verstöße. Die Rate der "
-                  "Algerier ist vermutlich überhöht, weil Tatverdächtige ohne Wohnsitz in Deutschland mitzählen. Übrige "
-                  f"Angaben nach Staatsbürgerschaft, Ende {jahr}."],
+        "51_algerier_und_marokkaner",
+        "Algerier haben eine viel höhere Kriminalitätsrate als Marokkaner",
+        "Dabei verdienen beide Gruppen in Deutschland ähnlich viel, und der Anteil junger Männer ist fast gleich. Algerier "
+        "sind häufiger nur geduldet.",
+        f"{q.pks(jahr, 'Belastungszahlen')}; {q.bundestag('21/6365')}; "
+        f"{q.destatis(q.register(f'{jahr - 1}–{jahr}'), q.fortschreibung(f'{jahr - 1}–{jahr}'))}; Statistik der "
+        f"Bundesagentur für Arbeit, Dezember {jahr} (statistik.arbeitsagentur.de). Eigene Berechnungen.",
+        hinweise=[f"Kriminalitätsrate: Verdacht auf Straßenkriminalität {jahr}, nur Menschen mit Wohnsitz in Deutschland. "
+                  f"Nur geduldet: Abschiebung vorerst ausgesetzt. Übrige Angaben: Ende {jahr}."],
         hinweise_website=[
-            "Der Vergleich zeigt zwei Länder derselben Region mit vielen jungen Männern, aber sehr verschiedenen "
-            "Raten. Ob Lohn, Bildung oder etwas anderes den Unterschied verursacht, lässt sich daraus nicht ableiten.",
-            f"Die beiden Länder sind ausgewählte Beispiele: Von den nordafrikanischen Ländern hat Ägypten die niedrigste und "
-            f"Algerien die höchste Rate. Dazwischen liegen Marokko ({s.zahl(raten['Marokko'], 1)}×), Tunesien "
-            f"({s.zahl(raten['Tunesien'], 1)}×) und Libyen ({s.zahl(raten['Libyen'], 1)}×).",
-            f"In Deutschland sind rund {s.zahl(round(alg.einwohner, -3))} Algerier und {s.zahl(round(aeg.einwohner, -3))} "
-            "Ägypter gemeldet. Tatverdächtige ohne Wohnsitz in Deutschland zählen bei der Rate mit, bei den Einwohnern aber "
-            "nicht. Wie viele es je Staatsbürgerschaft sind, veröffentlicht das Bundeskriminalamt nicht.",
+            "Algerier und Marokkaner in Deutschland ähneln sich bei Alter, Arbeitslosigkeit und Lohn, haben aber sehr "
+            "verschiedene Kriminalitätsraten. Woran das liegt, zeigt die Grafik nicht.",
+            d.STRASSENKRIMINALITAET,
+            "Nur geduldet ist, wer Deutschland eigentlich verlassen müsste, aber vorerst nicht abgeschoben wird, zum Beispiel "
+            "weil Papiere fehlen. Die meisten übrigen Algerier und Marokkaner haben ein Aufenthaltsrecht oder warten auf die "
+            "Entscheidung über ihren Asylantrag. Wie viele der Tatverdächtigen geduldet sind, geht aus den Daten nicht "
+            "hervor. Für Deutsche gibt es keine Duldung, deshalb fehlt dort ihr Punkt.",
+            f"In Deutschland sind rund {s.zahl(round(alg.einwohner, -3))} Algerier und {s.zahl(round(mar.einwohner, -3))} "
+            "Marokkaner gemeldet. Weil die Zahl der Algerier klein ist und sich schnell ändert, ist ihre Rate weniger genau "
+            "als die größerer Gruppen.",
             "Als Studienabschluss zählt ein abgeschlossenes Studium (akademischer Berufsabschluss). Wer noch studiert, ist "
             "damit nicht gemeint.",
             f"Lohn und Abschluss sind nur für Vollzeitbeschäftigte bekannt: rund "
-            f"{s.zahl(round(alg.vollzeitbeschaeftigte, -2))} Algerier und {s.zahl(round(aeg.vollzeitbeschaeftigte, -2))} "
-            f"Ägypter. Bei {s.zahl(alg.abschluss_unbekannt)} % der Algerier, {s.zahl(aeg.abschluss_unbekannt)} % der Ägypter und "
-            f"{s.zahl(t.abschluss_unbekannt['Deutschland'])} % der Deutschen fehlt die Angabe zum Abschluss.",
+            f"{s.zahl(round(alg.vollzeitbeschaeftigte, -2))} Algerier und {s.zahl(round(mar.vollzeitbeschaeftigte, -2))} "
+            f"Marokkaner. Bei {s.zahl(alg.abschluss_unbekannt)} % der Algerier, {s.zahl(mar.abschluss_unbekannt)} % der Marokkaner "
+            f"und {s.zahl(t.abschluss_unbekannt['Deutschland'])} % der Deutschen fehlt die Angabe zum Abschluss.",
             "Der Anteil der Arbeitslosen ist nicht die amtliche Arbeitslosenquote; diese bezieht sich nur auf Erwerbspersonen.",
             "Wer eingebürgert ist, zählt als deutsch."],
-        breite=s.SCHMAL, hoehe=780, legende=[(name, farbe, "punkt") for name, farbe in gruppen.values()])
+        breite=s.SCHMAL, hoehe=840, legende=[(name, farbe, "punkt") for name, farbe in gruppen.values()])
     links, rechts = 300, 790
 
     def linie(x1, x2, y, farbe, dicke):
@@ -311,10 +222,14 @@ def algerier_und_aegypter(jahre=(2023, 2024, 2025)):
         g.text(links - 26, y - 9, name, 15, s.TEXT, ha="right", fett=True)
         g.text(links - 26, y + 10, zusatz, 12, s.LAND, ha="right")
         punkte = sorted((links + (rechts - links) * t.at[land, spalte] / ende, t.at[land, spalte], farbe)
-                        for land, (_, farbe) in gruppen.items())
+                        for land, (_, farbe) in gruppen.items() if pd.notna(t.at[land, spalte]))
         linie(links, rechts, y, s.GITTER, 1)
         linie(punkte[0][0], punkte[-1][0], y, s.BLASS, 4)
-        orte, abstand = [p[0] for p in punkte], 62 if spalte == "lohn" else 38 if spalte == "arbeitslose" else 44
+        for k in range(len(punkte) - 1):  # fast gleiche Werte: Punkte so weit auseinander, dass beide zu sehen sind
+            if (fehlt := 11 - punkte[k + 1][0] + punkte[k][0]) > 0:
+                punkte[k] = (punkte[k][0] - fehlt / 2, *punkte[k][1:])
+                punkte[k + 1] = (punkte[k + 1][0] + fehlt / 2, *punkte[k + 1][1:])
+        orte, abstand = [p[0] for p in punkte], 62 if spalte == "lohn" else 42 if spalte == "arbeitslose" else 44
         for _ in range(50):  # Zahlen auseinanderschieben, bis sie sich nicht überdecken
             for k in range(len(orte) - 1):
                 if (fehlt := abstand - orte[k + 1] + orte[k]) > 0:
@@ -336,15 +251,4 @@ def algerier_und_aegypter(jahre=(2023, 2024, 2025)):
 
 
 def alle(variante="bereinigt"):
-    daten = lade(variante)
-    algerier_und_aegypter()  # Grafik: 51_algerier_und_aegypter
-    westliche(daten, "12_westliche_laender", "890000",  # Grafik: 12_westliche_laender
-              "Auch westliche Ausländer haben meist höhere Kriminalitätsraten als Deutsche", "Alle Straftaten",
-              [],
-              hinweis_bild="Ohne ausländerrechtliche Verstöße. ",
-              andere="Eine weitere Grafik zeigt [nur Sachbeschädigung](grafik:westliche-auslaender-sachbeschaedigung).")
-    westliche(daten, "49_westliche_laender_sachbeschaedigung", "674000",  # Grafik: 49_westliche_laender_sachbeschaedigung
-              "Sachbeschädigung: Westliche Ausländer haben meist höhere Raten als Deutsche", "Sachbeschädigung",
-              ["Drei Jahre sind zusammengezählt, weil aus einigen Staaten nur wenige Tatverdächtige kommen. In einzelnen "
-               "Jahren schwankt das Ergebnis deutlich."],
-              skala=2.5, andere="Eine weitere Grafik zeigt [alle Straftaten zusammen](grafik:westliche-auslaender).")
+    algerier_und_marokkaner()  # Grafik: 51_algerier_und_marokkaner

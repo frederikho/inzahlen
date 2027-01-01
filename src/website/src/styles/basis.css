@@ -153,6 +153,11 @@ main ul:not([class]) > li::before {
   color: var(--text-leise);
 }
 
+/* Ausgeblendetes bleibt ausgeblendet, auch wenn eine Klasse display setzt */
+[hidden] {
+  display: none !important;
+}
+
 .knopf {
   display: inline-flex;
   align-items: center;

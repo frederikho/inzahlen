@@ -61,6 +61,9 @@ def zusammenhang(daten):
     u = t[~t.ist_aggregat].dropna(subset=[spalte])
     if not (m["b"] < 0 and 0.28 < m["r2"] < 0.39):
         raise ValueError(f"Grafik 26: Titel oder „rund ein Drittel“ stimmt nicht mehr: {m}")
+    abweichung = d.abweichung_ohne_wohnsitz(jahr)
+    if len(abweichung) != 10 or not abweichung.between(.75, 1.27).all():
+        raise ValueError(f"Grafik 26: „höchstens etwa ein Viertel“ stimmt nicht mehr: {abweichung}")
     g = s.Grafik(
         "26_einkommen_zusammenhang",
         "Ausländergruppen mit niedrigerem Lohn haben höhere Kriminalitätsraten",
@@ -68,7 +71,8 @@ def zusammenhang(daten):
         f"ermittelte Tatverdächtige je Einwohner, {delikt} {jahr}, im Vergleich zu Deutschen (1×).",
         f"{q.pks(jahr, 'Tabelle T62')}; {q.bevoelkerung_je_staat(jahr)}; {q.entgelte(jahr)}; eigene Berechnung.",
         hinweise=["Ein Zusammenhang belegt keine Ursache. Nicht bereinigt nach Alter, Geschlecht und Arbeitslosigkeit. "
-                  "Lohn: nur Vollzeitbeschäftigte."],
+                  "Lohn: nur Vollzeitbeschäftigte. Auch Tatverdächtige ohne Wohnsitz in Deutschland sind gezählt, einzelne "
+                  "Werte sind deshalb ungenau."],
         hinweise_website=[
             "Auf der senkrechten Achse bedeutet jeder Schritt nach oben eine Verdopplung der Rate.",
             LOHN,
@@ -77,12 +81,14 @@ def zusammenhang(daten):
             "Ein Zusammenhang belegt keine Ursache. Gruppen mit niedrigem Lohn unterscheiden sich auch in "
             "[Alter und Geschlecht](grafik:altersaufbau), Aufenthaltsstatus und Beschäftigung. Ob Menschen mit niedrigem "
             "Lohn innerhalb einer Gruppe häufiger Straftaten begehen, zeigt die Grafik nicht.",
-            "Gezählt sind auch Tatverdächtige ohne Wohnsitz in Deutschland. In der Einwohnerzahl fehlen sie, die Raten sind "
-            "deshalb etwas zu hoch.",
+            "In den Einwohnerzahlen fehlen Menschen ohne Wohnsitz in Deutschland. Bei Körperverletzung sind das rund "
+            f"{s.zahl(100 * d.anteil_ohne_wohnsitz(jahr, '220000'))} % der ausländischen Tatverdächtigen. Für zehn "
+            "Ausländergruppen gibt es bei gefährlicher Körperverletzung amtliche Raten ohne sie. Unsere Werte weichen "
+            "davon höchstens um etwa ein Viertel ab. Am gezeigten Zusammenhang ändert das wenig.",
             f"Bei kleinen Gruppen beruhen die Werte auf wenigen Fällen, bei Japan auf "
             f"{s.zahl(t.tatverdaechtige['Japan'])} Tatverdächtigen.",
             d.NENNER_REGISTER],
-        breite=s.SCHMAL, hoehe=850,
+        breite=s.SCHMAL, hoehe=880,
         legende=[("ausgewählte Staatsbürgerschaften", s.NICHTDEUTSCH, "punkt"), ("übrige", s.BLASS, "punkt"),
                  ("Deutsche", s.DEUTSCH, "punkt")])
     markiert = ["Algerien", "Gambia", "Syrien", "Afghanistan", "Rumänien", "Polen", "Türkei", "Israel", "USA",

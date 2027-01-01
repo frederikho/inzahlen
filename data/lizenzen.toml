@@ -344,3 +344,23 @@ belege = [
     { quelle = "Impressum in strafverfolgung_band_2007.pdf bis _2021.pdf", wortlaut = "Vervielfältigung und Verbreitung, auch auszugsweise, mit Quellenangabe gestattet." },
 ]
 geprueft = 2026-12-30
+
+[[quelle]]
+id = "bundestag_drucksachen"
+anbieter = "Deutscher Bundestag"
+inhalt = "Antworten der Bundesregierung auf Kleine Anfragen, Drucksachen 21/5881 und 21/6365: Belastungszahlen 2025 je Staatsbürgerschaft, nur Tatverdächtige mit Wohnsitz in Deutschland"
+datenseite = "https://dserver.bundestag.de/btd/21/063/2106365.pdf"
+rohdateien = ["bundestag_*.pdf"]
+tabellen = [
+    "data/processed/tvbz_staaten.csv",
+]
+roh = "ja"
+auszuege = "ja"
+lizenz = "amtliches Werk, kein Urheberrechtsschutz (§ 5 UrhG); Quellenangabe nötig"
+begruendung = "Das Impressum des Bundestags nennt Drucksachen amtliche Werke ohne Urheberrechtsschutz. Es gelten das Änderungsverbot und das Gebot der Quellenangabe. Die Dateien liegen unverändert vor; übernommen sind Zahlen, eigene Berechnungen sind gekennzeichnet."
+namensnennung = "Bundesregierung, Bundestagsdrucksache mit Nummer"
+bedingungen = ["Quelle angeben", "Änderungen und eigene Berechnungen kennzeichnen"]
+belege = [
+    { quelle = "https://www.bundestag.de/impressum", wortlaut = "Drucksachen und Plenarprotokolle genießen als amtliche Werke keinen urheberrechtlichen Schutz (§ 5 Absatz 2 in Verbindung mit Absatz 1 des Urheberrechtsgesetzes [UrhG]). Sie unterliegen jedoch dem Änderungsverbot gemäß § 62 Absatz 1 bis 3 UrhG und dem Gebot der Quellenangabe gemäß § 63 Absatz 1 und 2 UrhG." },
+]
+geprueft = 2027-01-01

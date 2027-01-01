@@ -170,12 +170,16 @@ def laender(daten):
     ueber = int((staaten.faktor_opfer > 1).sum())
     alle_ausl = t.loc["Ausländer"]
     jahr = int(t.jahr.max())
+    abweichung = d.abweichung_ohne_wohnsitz(jahr)
+    if len(abweichung) != 10 or not abweichung.between(.75, 1.27).all():
+        raise ValueError(f"Grafik 33: „höchstens etwa ein Viertel“ stimmt nicht mehr: {abweichung}")
     g = s.Grafik(
         "33_opfer_gegen_verdacht",
         "Ausländergruppen mit höherer Kriminalitätsrate werden auch häufiger Opfer",
         f"Opfer und Tatverdächtige bei Körperverletzung {jahr} je Einwohner, im Vergleich zu Deutschen.",
         f"{q.pks(jahr, 'Tabellen T62 und T911')}; {q.bevoelkerung_je_staat(jahr)}; eigene Berechnung.",
-        hinweise=["Zeigt nicht, wer wem etwas antut. Nicht nach Alter, Geschlecht oder Wohnort bereinigt."],
+        hinweise=["Zeigt nicht, wer wem etwas antut. Auch Menschen ohne Wohnsitz in Deutschland sind gezählt, einzelne Werte sind "
+                  "deshalb ungenau. Nicht nach Alter, Geschlecht oder Wohnort bereinigt."],
         hinweise_website=[
                   "Die Grafik zeigt nicht, wer wem etwas antut. Wer bei einer Schlägerei zuschlägt und selbst verletzt "
                   "wird, kann als Opfer und als Tatverdächtiger zählen. Auch "
@@ -186,8 +190,13 @@ def laender(daten):
                   "Bei Gruppen unter der grauen Linie ist der Wert für Tatverdächtige höher als der für Opfer, darüber "
                   "ist es umgekehrt. Kleine Abstände zur Linie sagen wenig aus: Bei Opfern zählt jede Tat, bei "
                   "Tatverdächtigen jede Person nur einmal.",
-                  ZAEHLUNG, d.NENNER_REGISTER],
-        breite=s.SCHMAL, hoehe=860,
+                  ZAEHLUNG,
+                  "In den Einwohnerzahlen fehlen Menschen ohne Wohnsitz in Deutschland. Bei Körperverletzung sind das rund "
+                  f"{s.zahl(100 * d.anteil_ohne_wohnsitz(jahr, '220000'))} % der ausländischen Tatverdächtigen. Für zehn "
+                  "Ausländergruppen gibt es bei gefährlicher Körperverletzung amtliche Raten ohne sie. Unsere Werte weichen "
+                  "davon höchstens um etwa ein Viertel ab. Am gezeigten Zusammenhang ändert das wenig.",
+                  d.NENNER_REGISTER],
+        breite=s.SCHMAL, hoehe=880,
         legende=[("ausgewählte Staatsbürgerschaften", s.NICHTDEUTSCH, "punkt"), ("übrige", s.BLASS, "punkt"),
                  ("wie Deutsche", s.DEUTSCH, "linie"), ("beide Werte gleich", s.BLASS, "linie")])
     ax = g.achse(76, g.oben + 22, 738, g.unten - g.oben - 80)

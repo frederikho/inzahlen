@@ -22,6 +22,7 @@ Hier steht, welche Daten wir öffentlich anbieten und warum. Es ist unsere Einsc
 | [Schwind u. a. (Luchterhand; Reihe Polizei + Forschung des Bundeskriminalamts): Kriminalitätsphänomene im Langzeitvergleich am Beispiel einer deutschen Großstadt, 2001 (PDF); eine Übersicht von Hand übertragen](#schwind_2001) | **nein** | ja | alle Rechte vorbehalten | 2026-12-07 |
 | [Kaiserliches Statistisches Amt und Statistisches Reichsamt: Statistische Jahrbücher für das Deutsche Reich 1903 (S. 206 f.), 1908 (S. 258 f.), 1914 (S. 2, 332 f.), 1934 (S. 42 f.), 1936 (S. 52 f., 56 f.), 1937 (S. 54 f.), 1938 (S. 58 f.), 1939/40 (S. 625) und 1941/42 (S. 84 f., 88 f.), Statistik des Deutschen Reichs Band 451 (Scans der Universitätsbibliothek Mannheim); Zahlen von Hand übertragen](#reichsstatistik) | **ungeklärt** | ja | Schutzfrist abgelaufen (amtliche Werke ohne genannten Urheber, erschienen spätestens 1942) | 2026-12-30 |
 | [Statistisches Bundesamt (Destatis): Fachserie 10 Reihe 3, Strafverfolgung, Jahresbände 2007 bis 2021 (PDF)](#destatis_strafverfolgung_baende) | ja | ja | Weiterverbreitung mit Quellenangabe gestattet | 2026-12-30 |
+| [Deutscher Bundestag: Antworten der Bundesregierung auf Kleine Anfragen, Drucksachen 21/5881 und 21/6365: Belastungszahlen 2025 je Staatsbürgerschaft, nur Tatverdächtige mit Wohnsitz in Deutschland](#bundestag_drucksachen) | ja | ja | amtliches Werk, kein Urheberrechtsschutz (§ 5 UrhG); Quellenangabe nötig | 2027-01-01 |
 
 ## Datentabellen
 
@@ -49,13 +50,14 @@ Tabellen, die nicht im Repository liegen, erzeugt `src/analysis/erheben.py` aus 
 | `data/processed/tatverdaechtige_nationalitaet.csv` | ja | ja | [bka_pks](#bka_pks) |
 | `data/processed/tvbz.csv` | ja | ja | [bka_pks](#bka_pks) |
 | `data/processed/tvbz_bevoelkerung.csv` | ja | ja | [bka_pks](#bka_pks) |
+| `data/processed/tvbz_staaten.csv` | ja | ja | [bundestag_drucksachen](#bundestag_drucksachen) |
 | `data/processed/usa_acs_geschlecht.csv` | ja | ja | [us_census](#us_census) |
 | `data/processed/usa_acs_zellen.csv` | ja | ja | [us_census](#us_census) |
 | `data/processed/verurteilte.csv` | ja | ja | [bka_pks](#bka_pks), [destatis_strafverfolgung](#destatis_strafverfolgung) |
 
 ## Originaldateien, die wir anbieten dürfen
 
-44 von 82 protokollierten Dateien (227 MB). Adressen und Prüfsummen aller Dateien stehen in `data/processed/quellen.csv`.
+46 von 84 protokollierten Dateien (228 MB). Adressen und Prüfsummen aller Dateien stehen in `data/processed/quellen.csv`.
 
 - `bka_bevoelkerung_deutsch.xlsx`
 - `bka_bevoelkerung_nichtdeutsch.xlsx`
@@ -76,6 +78,8 @@ Tabellen, die nicht im Repository liegen, erzeugt `src/analysis/erheben.py` aus 
 - `bka_zeitreihe_tv_deutsch.xlsx`
 - `bka_zeitreihe_tv_insgesamt.xlsx`
 - `bka_zeitreihe_tv_nichtdeutsch.xlsx`
+- `bundestag_21_5881.pdf`
+- `bundestag_21_6365.pdf`
 - `destatis_azr_2023.xlsx`
 - `destatis_azr_2024.xlsx`
 - `destatis_azr_2025.xlsx`
@@ -326,3 +330,18 @@ Tabellen, die nicht im Repository liegen, erzeugt `src/analysis/erheben.py` aus 
 - **Belege:**
   - Impressum in strafverfolgung_band_2007.pdf bis _2021.pdf: „Vervielfältigung und Verbreitung, auch auszugsweise, mit Quellenangabe gestattet.“
 - **Geprüft am:** 2026-12-30
+
+<a id="bundestag_drucksachen"></a>
+### Deutscher Bundestag: Antworten der Bundesregierung auf Kleine Anfragen, Drucksachen 21/5881 und 21/6365: Belastungszahlen 2025 je Staatsbürgerschaft, nur Tatverdächtige mit Wohnsitz in Deutschland
+
+- **Originaldateien:** ja
+- **Auszüge:** ja
+- **Lizenz:** amtliches Werk, kein Urheberrechtsschutz (§ 5 UrhG); Quellenangabe nötig
+- **Warum:** Das Impressum des Bundestags nennt Drucksachen amtliche Werke ohne Urheberrechtsschutz. Es gelten das Änderungsverbot und das Gebot der Quellenangabe. Die Dateien liegen unverändert vor; übernommen sind Zahlen, eigene Berechnungen sind gekennzeichnet.
+- **Namensnennung:** Bundesregierung, Bundestagsdrucksache mit Nummer
+- **Bedingungen:**
+  - Quelle angeben
+  - Änderungen und eigene Berechnungen kennzeichnen
+- **Belege:**
+  - https://www.bundestag.de/impressum: „Drucksachen und Plenarprotokolle genießen als amtliche Werke keinen urheberrechtlichen Schutz (§ 5 Absatz 2 in Verbindung mit Absatz 1 des Urheberrechtsgesetzes [UrhG]). Sie unterliegen jedoch dem Änderungsverbot gemäß § 62 Absatz 1 bis 3 UrhG und dem Gebot der Quellenangabe gemäß § 63 Absatz 1 und 2 UrhG.“
+- **Geprüft am:** 2027-01-01

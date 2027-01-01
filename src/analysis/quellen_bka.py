@@ -31,6 +31,7 @@ SCHLUESSEL = {
     "220000": "Körperverletzung",
     "222000": "Gefährliche und schwere Körperverletzung",
     "674000": "Sachbeschädigung",
+    "****00": "Diebstahl insgesamt",
     "892000": "Gewaltkriminalität",  # Summenschlüssel des BKA (Grafik 60)
     "892500": "Mord, Totschlag und Tötung auf Verlangen",
 }
@@ -38,10 +39,10 @@ SCHLUESSEL = {
 SCHLUESSEL_WEITERE = {
     "100000": "Straftaten gegen die sexuelle Selbstbestimmung insgesamt",  # 110000 ist nur ein Teil davon
     "143000": "Verbreitung pornografischer Inhalte",  # Teil von 100000, für den Hinweis in Grafik 59
-    "****00": "Diebstahl insgesamt",
     "510000": "Betrug",
     "673000": "Beleidigung",
     "730000": "Rauschgiftdelikte",
+    "899000": "Straßenkriminalität",  # Summenschlüssel des BKA (Grafik 24)
 }
 # verständliche einzelne Straftaten je Staatsangehörigkeit (Grafik 50). Nicht dabei: ausländerrechtliche Verstöße,
 # das Luftsicherheitsgesetz (vor allem Flugreisende) und Cannabis (Erfassung 2024 geändert)

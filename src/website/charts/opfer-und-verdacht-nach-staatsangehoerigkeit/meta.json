@@ -1,29 +1,29 @@
 {
   "slug": "opfer-und-verdacht-nach-staatsangehoerigkeit",
   "name": "33_opfer_gegen_verdacht",
-  "stand": "2026-12-31",
+  "stand": "2027-01-01",
   "veroeffentlicht": "2026-12-31",
   "breite": 1700,
-  "hoehe": 1746,
+  "hoehe": 1790,
   "vorschau": {
     "breite": 1100,
-    "hoehe": 791
+    "hoehe": 794
   },
   "ausschnitt": [
-    0.1632,
-    0.8637
+    0.1592,
+    0.8449
   ],
   "masse": {
     "en": {
       "breite": 1700,
-      "hoehe": 1710,
+      "hoehe": 1754,
       "vorschau": {
         "breite": 1100,
-        "hoehe": 768
+        "hoehe": 771
       },
       "ausschnitt": [
-        0.1666,
-        0.8608
+        0.1624,
+        0.8417
       ]
     }
   },
@@ -36,6 +36,7 @@
         "Gezeigt sind 91 Staatsbürgerschaften mit mindestens 20 Opfern und 20 Tatverdächtigen. 77 davon haben mehr Opfer je Einwohner als Deutsche.",
         "Bei Gruppen unter der grauen Linie ist der Wert für Tatverdächtige höher als der für Opfer, darüber ist es umgekehrt. Kleine Abstände zur Linie sagen wenig aus: Bei Opfern zählt jede Tat, bei Tatverdächtigen jede Person nur einmal.",
         "Wer mehrmals Opfer wird, zählt mehrmals. Enthalten sind auch Menschen ohne Wohnsitz in Deutschland, aber nur Taten, von denen die Polizei weiß.",
+        "In den Einwohnerzahlen fehlen Menschen ohne Wohnsitz in Deutschland. Bei Körperverletzung sind das rund 9 % der ausländischen Tatverdächtigen. Für zehn Ausländergruppen gibt es bei gefährlicher Körperverletzung amtliche Raten ohne sie. Unsere Werte weichen davon höchstens um etwa ein Viertel ab. Am gezeigten Zusammenhang ändert das wenig.",
         "Die Einwohnerzahlen stammen aus dem Ausländerzentralregister. Mit der amtlichen Bevölkerungsstatistik wären die Raten der Ausländer etwa ein Siebtel höher."
       ],
       "quelle": "PKS Bundeskriminalamt, Berichtsjahr 2025, V1.0, Tabellen T62 und T911 (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); Statistisches Bundesamt (Destatis), Ausländische Bevölkerung (Ausländerzentralregister), Berichtsjahr 2025 und Bevölkerungsfortschreibung auf Basis Zensus 2022, Berichtsjahr 2025; eigene Berechnung."
@@ -48,6 +49,7 @@
         "The chart shows 91 citizenships with at least 20 victims and 20 suspects. 77 of them have more victims per resident than Germans.",
         "For groups below the grey line, the value for suspects is higher than the one for victims; above it, the reverse is true. Small distances from the line mean little: for victims every offence counts, while each suspect is counted only once.",
         "Anyone who becomes a victim several times is counted several times. People not resident in Germany are included, but only offences known to the police.",
+        "The population figures do not include people who are not resident in Germany. They make up around 9% of foreign assault suspects. For ten groups of foreigners there are official rates for dangerous bodily harm that exclude them. Our values differ from these by about a quarter at most. This changes little about the pattern shown.",
         "Population figures come from the Central Register of Foreigners. Using the official population statistics, the rates for foreigners would be about one seventh higher."
       ],
       "quelle": "PKS Bundeskriminalamt (police crime statistics), reporting year 2025, V1.0, tables T62 and T911 (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); Federal Statistical Office of Germany (Destatis), Ausländische Bevölkerung (Central Register of Foreigners), reporting year 2025 and Bevölkerungsfortschreibung (population estimates based on the 2022 census), reporting year 2025; own calculation.",
@@ -175,9 +177,24 @@
       "datenseite": "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
     },
     {
+      "id": "bundestag_drucksachen",
+      "anbieter": "Deutscher Bundestag",
+      "inhalt": "Antworten der Bundesregierung auf Kleine Anfragen, Drucksachen 21/5881 und 21/6365: Belastungszahlen 2025 je Staatsbürgerschaft, nur Tatverdächtige mit Wohnsitz in Deutschland",
+      "lizenz": "amtliches Werk, kein Urheberrechtsschutz (§ 5 UrhG); Quellenangabe nötig",
+      "auszuege": "ja",
+      "bedingungen": [
+        "Quelle angeben",
+        "Änderungen und eigene Berechnungen kennzeichnen"
+      ],
+      "links": [
+        "https://www.bundestag.de/impressum"
+      ],
+      "datenseite": "https://dserver.bundestag.de/btd/21/063/2106365.pdf"
+    },
+    {
       "id": "destatis",
       "anbieter": "Statistisches Bundesamt (Destatis)",
-      "inhalt": "Ausländerzentralregister und Bevölkerungsfortschreibung (statistische Berichte)",
+      "inhalt": "Ausländerzentralregister und Bevölkerungsfortschreibung (statistische Berichte), Wanderungsstatistik (Tabelle der Website)",
       "lizenz": "Weiterverbreitung mit Quellenangabe gestattet",
       "auszuege": "ja",
       "bedingungen": [
@@ -207,13 +224,23 @@
   },
   "pruefsummen": {
     "opfer-und-verdacht-nach-staatsangehoerigkeit.csv": "e943cb8569bf739f1b80b8701ad5caf79c464b19f457f268fac7194fc0ee7da6",
-    "opfer-und-verdacht-nach-staatsangehoerigkeit.png": "19a4909a6b7a034495f874165e78a7354dbebced90b86df4d5a94e24e6b813b6",
-    "opfer-und-verdacht-nach-staatsangehoerigkeit.svg": "5b893988e13903ef3920cf70d3723e9696bbfb75f9b69984b7d9b0caf866d9c8",
-    "opfer-und-verdacht-nach-staatsangehoerigkeit_en.png": "eebda2e9eb6f42d78bb2055e2df54fa766f8c79a5618cbd6d7ee938348db668c",
-    "opfer-und-verdacht-nach-staatsangehoerigkeit_en.svg": "6077cf532f927df985e05c7e408dd338384539c98139aca6137f9786e7fe2e05",
-    "opfer-und-verdacht-nach-staatsangehoerigkeit_en_teilen.png": "8563afb8abc9bd8b2aff29f6e521cf8135bbac938537cd0bc860e6759f1fa0b6",
-    "opfer-und-verdacht-nach-staatsangehoerigkeit_en_vorschau.webp": "4e7ac444ed836277988e5dcc3ec9945244b09b6cf7bb9b95c99b410f5c4f172a",
-    "opfer-und-verdacht-nach-staatsangehoerigkeit_teilen.png": "a182b318f56afca117bb49e0b8834cb30ac6321d77adf4236750d6ae9772a6c8",
-    "opfer-und-verdacht-nach-staatsangehoerigkeit_vorschau.webp": "c5f6685fed907cae95a5e00f674cc17f2eccff1cceb96261291d6e3f6d2b6a23"
-  }
+    "opfer-und-verdacht-nach-staatsangehoerigkeit.png": "c851e4dddfeba3b8d37fdd9440abf0316f6f60f4bf45de24a496550ccb305180",
+    "opfer-und-verdacht-nach-staatsangehoerigkeit.svg": "43c4a17bed4dd73aa7a873b9136aa1786ae6b31a01ee2e4c5c0a6d4bb54c7810",
+    "opfer-und-verdacht-nach-staatsangehoerigkeit_en.png": "7cfef6b30a3245cc85294d3a796629ebdfb4a022c24770424449bb376a304558",
+    "opfer-und-verdacht-nach-staatsangehoerigkeit_en.svg": "3d525b9d3e1dbfbd49b7dca2079770c89ddffd5d412856ef9c5f5c3962736ed4",
+    "opfer-und-verdacht-nach-staatsangehoerigkeit_en_teilen.png": "7e91cef8b330e9d917ca6e8cef541745557d970cd2910cd9dcf8050498c8f3df",
+    "opfer-und-verdacht-nach-staatsangehoerigkeit_en_vorschau.webp": "9413c8baac3cebec8f023c9a21394d1db740a86722f81fdd9fd8b468c79ada84",
+    "opfer-und-verdacht-nach-staatsangehoerigkeit_teilen.png": "3515c869a092f8517706cc180d75634a7bbff4a58527a0f99bdb3e03fbf15a9e",
+    "opfer-und-verdacht-nach-staatsangehoerigkeit_vorschau.webp": "0e86595a0e33e13601b5b1f39eac7389eea758f8ee383b8c3bc1c5919905d11a"
+  },
+  "geaendert": "2027-01-01",
+  "korrekturen": [
+    {
+      "datum": "2027-01-01",
+      "grund": {
+        "de": "Hinweis unter der Grafik ergänzt: Auch Menschen ohne Wohnsitz in Deutschland sind gezählt, einzelne Werte sind deshalb ungenau. In den Hinweisen steht jetzt, wie groß die Abweichung ist. Die Zahlen sind unverändert.",
+        "en": "Note added below the chart: people not resident in Germany are also counted, so individual values are imprecise. The notes now explain how large the difference is. The figures are unchanged."
+      }
+    }
+  ]
 }

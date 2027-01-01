@@ -1,141 +1,76 @@
 {
   "slug": "rate-und-anteil",
   "name": "10_haeufigkeit_gegen_anteil",
-  "stand": "2026-12-31",
+  "stand": "2027-01-01",
   "veroeffentlicht": "2026-12-31",
   "breite": 1700,
-  "hoehe": 1742,
+  "hoehe": 1578,
   "vorschau": {
     "breite": 1100,
-    "hoehe": 787
+    "hoehe": 740
   },
   "ausschnitt": [
-    0.142,
-    0.8406
+    0.1251,
+    0.8492
   ],
   "masse": {
     "en": {
       "breite": 1700,
-      "hoehe": 1706,
+      "hoehe": 1622,
       "vorschau": {
         "breite": 1100,
-        "hoehe": 765
+        "hoehe": 711
       },
       "ausschnitt": [
-        0.167,
-        0.8605
+        0.1757,
+        0.8533
       ]
     }
   },
   "texte": {
     "de": {
       "titel": "Hohe Rate heißt nicht automatisch großer Anteil",
-      "untertitel": "Kriminalitätsrate und Anteil an den Tatverdächtigen nach Staatsbürgerschaft, gefährliche und schwere Körperverletzung 2025.",
+      "untertitel": "Diebstahl 2025: Kriminalitätsrate und Anteil an den Tatverdächtigen nach Staatsbürgerschaft.",
       "hinweise": [
-        "Lesebeispiel: Algerier haben die 32-fache Rate der Deutschen, machen aber nur 0,7 % der Tatverdächtigen aus, weil vergleichsweise wenige Algerier in Deutschland leben.",
-        "Wie sich alle Tatverdächtigen auf Deutsche und Ausländer aus verschiedenen Weltregionen verteilen, zeigt [eine andere Grafik](grafik:von-1000-tatverdaechtigen).",
-        "Gezählt sind auch Tatverdächtige ohne Wohnsitz in Deutschland. Alter und Geschlecht sind nicht berücksichtigt; für alle Ausländer zusammen gibt es [bereinigte Raten](grafik:alters-und-geschlechtsbereinigte-raten).",
-        "Die Einwohnerzahlen stammen aus dem Ausländerzentralregister. Mit der amtlichen Bevölkerungsstatistik wären die Raten der Ausländer etwa ein Siebtel höher."
+        "Lesebeispiel: Algerier haben bei Diebstahl die 56-fache Rate der Deutschen, machen aber nur 1,3 % der Tatverdächtigen aus, weil vergleichsweise wenige Algerier in Deutschland leben.",
+        "Auf der senkrechten Achse verdoppelt sich die Rate von Linie zu Linie.",
+        "Die Rate erfasst nur Menschen ab 8 Jahren, die in Deutschland wohnen. Touristen und andere Tatverdächtige ohne Wohnsitz in Deutschland zählen nur beim Anteil mit.",
+        "Alter und Geschlecht sind nicht berücksichtigt; für alle Ausländer zusammen gibt es [bereinigte Raten](grafik:alters-und-geschlechtsbereinigte-raten).",
+        "Wie sich die Tatverdächtigen aller Straftaten auf Deutsche und Ausländer aus verschiedenen Weltregionen verteilen, zeigt [eine andere Grafik](grafik:von-1000-tatverdaechtigen)."
       ],
-      "quelle": "PKS Bundeskriminalamt, Berichtsjahr 2025, V1.0, Tabelle T62 (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); Statistisches Bundesamt (Destatis), Ausländische Bevölkerung (Ausländerzentralregister), Berichtsjahr 2025 und Bevölkerungsfortschreibung auf Basis Zensus 2022, Berichtsjahr 2025; eigene Berechnung."
+      "quelle": "PKS Bundeskriminalamt, Berichtsjahr 2025, V1.0, Tabelle T62 (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); Raten: Bundesregierung, Bundestagsdrucksache 21/6365; eigene Berechnung."
     },
     "en": {
       "titel": "A high crime rate does not automatically mean a large share of suspects",
-      "untertitel": "Crime rate and share of suspects in Germany by citizenship, aggravated assault, 2025.",
+      "untertitel": "Theft in Germany, 2025: crime rate and share of suspects by citizenship.",
       "hinweise": [
-        "Example: Algerians have 32 times the rate of Germans but make up only 0.7% of suspects, because comparatively few Algerians live in Germany.",
-        "[Another chart](grafik:von-1000-tatverdaechtigen) shows how all suspects are divided between Germans and foreigners from different regions of the world.",
-        "Suspects not resident in Germany are also counted. Age and sex are not taken into account; [adjusted rates](grafik:alters-und-geschlechtsbereinigte-raten) are available for all foreigners combined.",
-        "Population figures come from the Central Register of Foreigners. Using the official population statistics, the rates for foreigners would be about one seventh higher."
+        "Example: for theft, Algerians have 56 times the rate of Germans but make up only 1.3% of suspects, because comparatively few Algerians live in Germany.",
+        "On the vertical axis, the rate doubles from one line to the next.",
+        "The rate covers only people aged 8 and over who live in Germany. Tourists and other suspects not resident in Germany are counted only in the share.",
+        "Age and sex are not taken into account; [adjusted rates](grafik:alters-und-geschlechtsbereinigte-raten) are available for all foreigners combined.",
+        "[Another chart](grafik:von-1000-tatverdaechtigen) shows how suspects for all offences are divided between Germans and foreigners from different regions of the world."
       ],
-      "quelle": "PKS Bundeskriminalamt (police crime statistics), reporting year 2025, V1.0, table T62 (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); Federal Statistical Office of Germany (Destatis), Ausländische Bevölkerung (Central Register of Foreigners), reporting year 2025 and Bevölkerungsfortschreibung (population estimates based on the 2022 census), reporting year 2025; own calculation.",
+      "quelle": "PKS Bundeskriminalamt (police crime statistics), reporting year 2025, V1.0, table T62 (dl-de/by-2-0, www.govdata.de/dl-de/by-2-0); Rates: German Federal Government, Bundestag printed paper (Bundestagsdrucksache) 21/6365; own calculation.",
       "adresse": "crime-rate-and-share",
       "seitentitel": "Crime rate and share of suspects by citizenship in Germany",
-      "beschreibung": "Aggravated assault in 2025: crime rate of each citizenship group in Germany and its share of all suspects.",
+      "beschreibung": "Theft in 2025: crime rate of 15 citizenship groups in Germany and their share of all suspects.",
       "stichworte": [
         "Afghanistan",
-        "Albania",
         "Algeria",
-        "Armenia",
-        "Austria",
-        "Azerbaijan",
-        "Bangladesh",
-        "Belarus",
-        "Belgium",
-        "Bosnia and Herzegovina",
-        "Brazil",
         "Bulgaria",
-        "Cameroon",
-        "Chile",
-        "China",
-        "Colombia",
-        "Croatia",
-        "Czech Republic",
-        "Côte d'Ivoire",
-        "Democratic Republic of the Congo",
-        "Denmark",
-        "Egypt",
-        "Eritrea",
-        "Ethiopia",
-        "France",
         "Georgia",
-        "Ghana",
-        "Greece",
-        "Guinea",
-        "Hungary",
-        "India",
-        "Iran",
         "Iraq",
-        "Ireland",
-        "Israel",
         "Italy",
-        "Jordan",
-        "Kazakhstan",
-        "Kenya",
         "Kosovo",
-        "Kyrgyzstan",
-        "Latvia",
-        "Lebanon",
-        "Libya",
-        "Lithuania",
-        "Luxembourg",
         "Moldova",
-        "Montenegro",
         "Morocco",
-        "Netherlands",
-        "Nigeria",
-        "North Macedonia",
-        "Pakistan",
-        "Peru",
-        "Philippines",
         "Poland",
-        "Portugal",
         "Romania",
-        "Russia",
         "Serbia",
-        "Share of all suspects",
-        "Slovakia",
-        "Slovenia",
-        "Somalia",
-        "Spain",
-        "Sri Lanka",
-        "Sudan",
-        "Sweden",
-        "Switzerland",
+        "Share of all theft suspects",
         "Syria",
-        "Tajikistan",
-        "Thailand",
-        "The Gambia",
-        "Togo",
-        "Tunisia",
         "Turkey",
-        "USA",
-        "Ukraine",
-        "United Kingdom",
-        "Uzbekistan",
-        "Venezuela",
-        "Vietnam",
-        "Yemen"
+        "Ukraine"
       ]
     }
   },
@@ -156,18 +91,19 @@
       "datenseite": "https://www.bka.de/DE/AktuelleInformationen/StatistikenLagebilder/PolizeilicheKriminalstatistik/PKS2025/pksTabellen_Interpretationshilfen/pksTabellen_Interpretationshilfen_node.html"
     },
     {
-      "id": "destatis",
-      "anbieter": "Statistisches Bundesamt (Destatis)",
-      "inhalt": "Ausländerzentralregister und Bevölkerungsfortschreibung (statistische Berichte)",
-      "lizenz": "Weiterverbreitung mit Quellenangabe gestattet",
+      "id": "bundestag_drucksachen",
+      "anbieter": "Deutscher Bundestag",
+      "inhalt": "Antworten der Bundesregierung auf Kleine Anfragen, Drucksachen 21/5881 und 21/6365: Belastungszahlen 2025 je Staatsbürgerschaft, nur Tatverdächtige mit Wohnsitz in Deutschland",
+      "lizenz": "amtliches Werk, kein Urheberrechtsschutz (§ 5 UrhG); Quellenangabe nötig",
       "auszuege": "ja",
       "bedingungen": [
-        "Änderungen, Kürzungen und eigene Berechnungen kennzeichnen"
+        "Quelle angeben",
+        "Änderungen und eigene Berechnungen kennzeichnen"
       ],
       "links": [
-        "https://www.destatis.de/DE/Service/Impressum/copyright-allgemein.html"
+        "https://www.bundestag.de/impressum"
       ],
-      "datenseite": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/_inhalt.html"
+      "datenseite": "https://dserver.bundestag.de/btd/21/063/2106365.pdf"
     }
   ],
   "dateien": {
@@ -187,14 +123,24 @@
     }
   },
   "pruefsummen": {
-    "rate-und-anteil.csv": "17ddf3a2a4f04ef4b106e0185cdb603d6ecea6ba0ad99d29767a32817c7377dd",
-    "rate-und-anteil.png": "21020794aab7c1ba5e8e789b2f64b5e65896cdd2e5d2657c75b83a4327cff14c",
-    "rate-und-anteil.svg": "d84cbd37eb5c99eed9eacf2ed3594c7419a3fee7e4381571da0dc2b644aa6258",
-    "rate-und-anteil_en.png": "1799cecf7197f0e8a49495fbc6e44b15ba638c48ff2c400367510ff2ebb01dac",
-    "rate-und-anteil_en.svg": "2d51d8221532673576d8a70e002b075a23b976d74fb2c2e97f82444363de7dcc",
-    "rate-und-anteil_en_teilen.png": "418d3e627e40e451dacad639314776a424c1fc11d2738eee30df6d26dded6bbe",
-    "rate-und-anteil_en_vorschau.webp": "092ba7e29e97c0146c17f04659978bcc7c566dc9f2a4b0c23cdc34ebd3afd574",
-    "rate-und-anteil_teilen.png": "4c8ac1af565e0a36bd92373806ee7240253cd4c4c15573055734cc6df28ab31a",
-    "rate-und-anteil_vorschau.webp": "bf87fe59d6d8847364d6dfd4d822ce639994cb5be825dabb68a857223f769083"
-  }
+    "rate-und-anteil.csv": "d4f59114699352221dd8b4695c96407b95a33033b08cdbf59185513bb960a7e5",
+    "rate-und-anteil.png": "5f678c57233c07ca6ad8f631c21ad3230e02b45a86aeb995f71d452f158d1756",
+    "rate-und-anteil.svg": "ee363673aa0ab5f00053eed70b4719a4712c64b2473578a7771647f7dbd5541f",
+    "rate-und-anteil_en.png": "0f64a6bedf07cd46b8976a73c2de4895b28aefb73662f84f1c6604d19a93b256",
+    "rate-und-anteil_en.svg": "b50dea44205fe6bb707fdedf05732f7c406c03ccf87b401e6e360e239839cd7f",
+    "rate-und-anteil_en_teilen.png": "b059c4f4a5c383f29b29a12bdaa14490d61f0b433d52372761aeecf8e8492434",
+    "rate-und-anteil_en_vorschau.webp": "ee55444d1d09ce28fb1213c60fb4fcd435cab565d865d1b81e69a9a8ea885153",
+    "rate-und-anteil_teilen.png": "4c575b60b936e56bbc03e209eae8410dc56ad3d092a3e50b814657f58ebb64c4",
+    "rate-und-anteil_vorschau.webp": "46ab3fb22d3f59a348e2bda21c9e91b35340442686f1febc1602518935355dd5"
+  },
+  "geaendert": "2027-01-01",
+  "korrekturen": [
+    {
+      "datum": "2027-01-01",
+      "grund": {
+        "de": "Die bisherigen Raten waren je nach Land zu hoch oder zu niedrig: Sie zählten auch Tatverdächtige ohne Wohnsitz in Deutschland und nutzten andere Einwohnerzahlen als die amtlichen Raten. Jetzt zeigt die Grafik amtliche Raten, für Diebstahl statt Körperverletzung.",
+        "en": "The previous rates were too high or too low, depending on the country: they also counted suspects not resident in Germany and used different population figures from the official rates. The chart now shows official rates, for theft instead of assault."
+      }
+    }
+  ]
 }

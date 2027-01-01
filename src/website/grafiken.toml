@@ -56,9 +56,9 @@ status = "freigegeben"
 name = "10_haeufigkeit_gegen_anteil"
 slug = "rate-und-anteil"
 seitentitel = "Kriminalitätsrate und Anteil je Staatsbürgerschaft in Deutschland"
-beschreibung = "Gefährliche Körperverletzung 2025: Kriminalitätsrate je Staatsbürgerschaft und Anteil an allen Tatverdächtigen."
+beschreibung = "Diebstahl 2025: Kriminalitätsrate von 15 Ausländergruppen in Deutschland und ihr Anteil an allen Tatverdächtigen."
 thema = "anteile"
-quellen = ["bka_pks", "destatis"]
+quellen = ["bka_pks", "bundestag_drucksachen"]
 status = "freigegeben"
 
 [[grafik]]
@@ -104,6 +104,7 @@ thema = "einordnung"
 quellen = ["bka_pks"]
 verwandt = ["straftaten-der-deutschen-nach-alter", "altersaufbau", "alters-und-geschlechtsbereinigte-raten"]
 status = "freigegeben"
+start = 5
 
 [[grafik]]
 name = "59_deutsche_nach_straftat_und_alter"
@@ -132,40 +133,18 @@ slug = "einkommen-und-verdachtsrate"
 seitentitel = "Einkommen und Kriminalität von Ausländern in Deutschland"
 beschreibung = "Kriminalitätsrate bei Körperverletzung 2025 und mittlerer Lohn je Staatsbürgerschaft: Zusammenhang und Streuung."
 thema = "einordnung"
-quellen = ["bka_pks", "destatis", "arbeitsagentur"]
-verwandt = ["algerier-und-aegypter", "alters-und-geschlechtsbereinigte-raten", "westliche-auslaender"]
-start = 5
+quellen = ["bka_pks", "bundestag_drucksachen", "destatis", "arbeitsagentur"]
+verwandt = ["algerier-und-marokkaner", "alters-und-geschlechtsbereinigte-raten"]
 status = "freigegeben"
 
 [[grafik]]
-name = "51_algerier_und_aegypter"
-slug = "algerier-und-aegypter"
-seitentitel = "Algerier und Ägypter in Deutschland: Kriminalität, Lohn, Bildung"
-beschreibung = "Zwei Gruppen aus Nordafrika im Vergleich zu Deutschen: Kriminalitätsrate, Anteil junger Männer, Arbeitslose, Lohn und Studienabschluss."
+name = "51_algerier_und_marokkaner"
+slug = "algerier-und-marokkaner"
+seitentitel = "Algerier und Marokkaner in Deutschland: Kriminalität, Lohn, Bildung"
+beschreibung = "Zwei Gruppen aus Nordafrika im Vergleich zu Deutschen: Kriminalitätsrate, Anteil junger Männer, Arbeitslose, Lohn, Abschluss und Duldung."
 thema = "staatsangehoerigkeiten"
-quellen = ["bka_pks", "destatis", "arbeitsagentur"]
+quellen = ["bka_pks", "bundestag_drucksachen", "destatis", "arbeitsagentur"]
 verwandt = ["einkommen-und-verdachtsrate"]
-status = "freigegeben"
-
-[[grafik]]
-name = "12_westliche_laender"
-slug = "westliche-auslaender"
-seitentitel = "Kriminalität westlicher Ausländer in Deutschland 2023–2025"
-beschreibung = "Kriminalitätsraten in Deutschland: Menschen aus Westeuropa, den USA, Kanada und Australien im Vergleich zu Deutschen."
-thema = "staatsangehoerigkeiten"
-quellen = ["bka_pks", "destatis"]
-verwandt = ["westliche-auslaender-sachbeschaedigung", "opfer-und-verdacht-nach-staatsangehoerigkeit"]
-status = "freigegeben"
-start = 6
-
-[[grafik]]
-name = "49_westliche_laender_sachbeschaedigung"
-slug = "westliche-auslaender-sachbeschaedigung"
-seitentitel = "Sachbeschädigung: westliche Ausländer in Deutschland 2023–2025"
-beschreibung = "Tatverdächtige bei Sachbeschädigung: Menschen aus Westeuropa, den USA, Kanada und Australien im Vergleich zu Deutschen."
-thema = "staatsangehoerigkeiten"
-quellen = ["bka_pks", "destatis"]
-verwandt = ["westliche-auslaender"]
 status = "freigegeben"
 
 [[grafik]]
@@ -195,7 +174,7 @@ slug = "opfer-und-verdacht-nach-staatsangehoerigkeit"
 seitentitel = "Opfer von Körperverletzung in Deutschland nach Staatsbürgerschaft"
 beschreibung = "Opfer- und Kriminalitätsraten bei Körperverletzung 2025 je Staatsbürgerschaft im Vergleich zu Deutschen."
 thema = "opfer"
-quellen = ["bka_pks", "destatis"]
+quellen = ["bka_pks", "bundestag_drucksachen", "destatis"]
 verwandt = ["opfer-von-straftaten"]
 status = "freigegeben"
 
@@ -215,8 +194,8 @@ slug = "gleiche-herkunft-deutschland-und-usa"
 seitentitel = "Kriminalität nach Religion des Herkunftslands: Deutschland und USA"
 beschreibung = "Einwanderer aus muslimisch und christlich geprägten Ländern in Deutschland und den USA, jeweils im Vergleich zu Einheimischen."
 thema = "staatsangehoerigkeiten"
-quellen = ["bka_pks", "destatis", "us_census", "pew_religion"]
-verwandt = ["algerier-und-aegypter", "rate-und-anteil", "ueberrepraesentation-schrittweise"]
+quellen = ["bka_pks", "bundestag_drucksachen", "destatis", "us_census", "pew_religion"]
+verwandt = ["algerier-und-marokkaner", "rate-und-anteil", "ueberrepraesentation-schrittweise"]
 start = 4
 status = "freigegeben"
 
@@ -251,6 +230,7 @@ stichworte = ["Kaiserreich", "Geschichte", "Verurteilte", "Deutsches Reich"]
 thema = "geschichte"
 quellen = ["reichsstatistik"]
 status = "freigegeben"
+start = 6
 
 [[grafik]]
 name = "57_straftaten_im_kaiserreich"
